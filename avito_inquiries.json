@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T05:23:22+03:00",
-  "updated_at_msk": "01.12.2026 05:23",
+  "updated_at": "2026-12-01T06:23:35+03:00",
+  "updated_at_msk": "01.12.2026 06:23",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3536,
+  "total": 3537,
   "unique_games": 1133,
   "in_demand": 258,
   "one_off": 700,
@@ -981,7 +981,7 @@
       "title": "NHL 27 PS5",
       "item_id": "8355713865",
       "url": "https://avito.ru",
-      "count": 98,
+      "count": 99,
       "demand": "high",
       "avg_price": 257,
       "min_price": 257,
@@ -1193,7 +1193,7 @@
         98,
         98,
         98,
-        98
+        99
       ],
       "hourly": [
         0,
@@ -1379,7 +1379,7 @@
         0,
         0,
         0,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -1568,7 +1568,7 @@
         257
       ],
       "first_at": "2026-09-05T21:51:28+03:00",
-      "last_at": "2026-11-27T08:14:23+03:00"
+      "last_at": "2026-12-01T05:36:25+03:00"
     },
     {
       "id": "ea-sports-fctm-27-ps4-ps5",
@@ -653604,6 +653604,12 @@
   ],
   "recent": [
     {
+      "title": "NHL 27 PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-01T05:36:25+03:00"
+    },
+    {
       "title": "Call of Duty: Modern Warfare II PS4/PS5",
       "price": 287,
       "price_string": "287 ₽",
@@ -653836,12 +653842,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-11-29T14:38:38+03:00"
-    },
-    {
-      "title": "Monster Hunter Stories 3: Twisted Reflection PS5",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-11-29T13:34:28+03:00"
     }
   ]
 }
