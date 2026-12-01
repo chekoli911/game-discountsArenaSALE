@@ -1,171 +1,9 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-01T04:37:01Z",
-  "generated_at": "2026-12-01T04:40:59Z",
-  "count": 11570,
+  "catalog_id": "2026-12-01T04:45:32Z",
+  "generated_at": "2026-12-01T04:50:41Z",
+  "count": 11572,
   "items": [
-    {
-      "id": "grand-theft-auto-vi",
-      "slug": "grand-theft-auto-vi",
-      "sku": "rent-grand-theft-auto-vi",
-      "title": "Grand Theft Auto VI PS5",
-      "platform": "PS5",
-      "prices": {
-        "p2": {
-          "1": 2898,
-          "7": 2998,
-          "14": 3998,
-          "21": 4998,
-          "28": 5998,
-          "56": 10796
-        },
-        "p3": {
-          "1": 2899,
-          "7": 2999,
-          "14": 3999,
-          "21": 4999,
-          "28": 5999,
-          "56": 10798
-        }
-      },
-      "prices_p2": {
-        "1": 2898,
-        "7": 2998,
-        "14": 3998,
-        "21": 4998,
-        "28": 5998,
-        "56": 10796
-      },
-      "prices_p3": {
-        "1": 2899,
-        "7": 2999,
-        "14": 3999,
-        "21": 4999,
-        "28": 5999,
-        "56": 10798
-      },
-      "price_min": 2898,
-      "lang_label": "На русском языке! (субтитры)",
-      "genre": "Экшен",
-      "categories": [
-        "Новинка главная шапка",
-        "Все игры",
-        "Новинки",
-        "Только PS5",
-        "Приключения",
-        "Предзаказы"
-      ],
-      "publisher": "Rockstar Games",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 0.0,
-      "release_date": "18.11.2026",
-      "is_preorder": true,
-      "is_new": true,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/c9f078c260d79339cb581054ce5ca49f2b56ab943d1beb20.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/b9230c74f83827391d528e54dc521a744e820bc27da6a511.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/a3d626ccae5d05b34fb6b749be574dca91fa1bb3366ef847.jpg"
-      ],
-      "store_url": "https://store.playstation.com/en-tr/concept/10000730",
-      "description": "Представьте, что вы живете в Лас-Вегасе и Сан-Анджелесе на полную катушку. Это не просто игра, а целая вселенная с новыми персонажами, сюжетом и миром.",
-      "seo_title": "Grand Theft Auto VI PS5 аренда игры",
-      "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
-      "external_id": "",
-      "catalog_added_at": "2026-12-01T04:40:03Z",
-      "rent_days": [
-        1,
-        7,
-        14,
-        21,
-        28,
-        56
-      ],
-      "lock_prices": true,
-      "skip_edition_mult": true
-    },
-    {
-      "id": "grand-theft-auto-vi-ultimate-edition",
-      "slug": "grand-theft-auto-vi-ultimate-edition",
-      "sku": "rent-grand-theft-auto-vi-ultimate-edition",
-      "title": "Grand Theft Auto VI: Ultimate Edition PS5",
-      "platform": "PS5",
-      "prices": {
-        "p2": {
-          "1": 3198,
-          "7": 3998,
-          "14": 4998,
-          "21": 5998,
-          "28": 6998,
-          "56": 12596
-        },
-        "p3": {
-          "1": 3199,
-          "7": 3999,
-          "14": 4999,
-          "21": 5999,
-          "28": 6999,
-          "56": 12598
-        }
-      },
-      "prices_p2": {
-        "1": 3198,
-        "7": 3998,
-        "14": 4998,
-        "21": 5998,
-        "28": 6998,
-        "56": 12596
-      },
-      "prices_p3": {
-        "1": 3199,
-        "7": 3999,
-        "14": 4999,
-        "21": 5999,
-        "28": 6999,
-        "56": 12598
-      },
-      "price_min": 3198,
-      "lang_label": "",
-      "genre": "Экшен",
-      "categories": [
-        "Все игры",
-        "Новинка главная шапка",
-        "Новинки",
-        "Только PS5",
-        "Шутеры",
-        "Приключения",
-        "Боевики",
-        "Предзаказы"
-      ],
-      "publisher": "Rockstar Games",
-      "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
-      "release_date": "18.11.2026",
-      "is_preorder": true,
-      "is_new": true,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1819/f73cd287d6bbf6a95aa5a93f5a294a2614288a00af4dcdba.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/1b1bb3a94bbd1a8a4e7514763d016f510e24247b4d864ff6.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/fc25469bbd7e674c1db234296d0697f77ab10dbd28174aba.jpg"
-      ],
-      "store_url": "https://store.playstation.com/en-tr/product/EP1004-PPSA01547_00-GTAVIULTIMATE001",
-      "description": "Grand Theft Auto VI Ultimate Edition — расширенное издание с доп. контентом. Аренда на выбранный срок, П2 или П3.",
-      "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
-      "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
-      "external_id": "",
-      "catalog_added_at": "2026-12-01T04:40:03Z",
-      "rent_days": [
-        1,
-        7,
-        14,
-        21,
-        28,
-        56
-      ],
-      "lock_prices": true,
-      "skip_edition_mult": true
-    },
     {
       "id": "the-eminence-in-shadow-phantom-echoes",
       "slug": "the-eminence-in-shadow-phantom-echoes",
@@ -3025,6 +2863,269 @@
       "seo_descr": "Аренда DRAGON QUEST MONSTERS: The Withered World PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-08-24T15:39:18Z"
+    },
+    {
+      "id": "oh-demon-fix-my-tv",
+      "slug": "oh-demon-fix-my-tv",
+      "sku": "rent-oh-demon-fix-my-tv",
+      "title": "OH DEMON! Fix my TV PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Хоррор, Головоломка",
+      "categories": [],
+      "publisher": "SELECTAVISION, S.L.U.",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "01.12.2026",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0808/6efe14148c4147e49127f200fbfab3221af3d7d533873d87.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/0606/843c9a87fd1c72aff37abdac1602492fd8811cabb7fd6a35.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/0606/9e1db218c76c03f08d5c929ac3134355e7a5a87f4f28d1a2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/0606/49e40a292794709c47e3ba257691c26afe25600fec80857f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/0606/5320a733cbc1110cc36990716deec83c3440cfdbd21e752a.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10018975",
+      "description": "Представь себе сценарий из плохого хоррор-фильма, где ты не герой, а просто еще один призрак в доме ужасов.\n\nВ этой игре твоя задача - не побеждать монстров, а выживать среди них. Ты – «демон», которого призвали люди, чтобы тот починил их телевизор. Как только он заговорит с вами, начинается настоящая паника: из стены выходят демоны, которые хотят вас всех съесть.\n\nСюжет завязан на классическом трогерском мифе о телевидении, а атмосфера будет давить так сильно, что вы просто захотите выбраться на улицу и дышать свежим воздухом.",
+      "seo_title": "OH DEMON! Fix my TV PS5 аренда игры",
+      "seo_descr": "Аренда OH DEMON! Fix my TV PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-01T04:44:50Z"
+    },
+    {
+      "id": "mothergraft",
+      "slug": "mothergraft",
+      "sku": "rent-mothergraft",
+      "title": "Mothergraft PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Стратегия",
+      "categories": [],
+      "publisher": "Kanuni games oyun YAZILIM VE Pazarlama Ticaret limited Sirketi",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "01.12.2026",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2019/e7814cd23b67e49394ce01b233de90acb1cf06ddd7ff7bf7.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2019/7a70e45ad186f4743c7357deb975ff3218613053b8728fe5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2019/0f88eca83e182fe3ab0aac3d79c256062e8973b550c667ad.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2019/83ac558d20cdaba0206788d440aa93276cb7043828075645.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2019/68e6a5ecd42919470bb56a028a795d4bbcffe8f261ed7570.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2019/957f63707410a4aa1616b851511105ac443f758675ec81a2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2019/8c4cc4c1229b3781f94685a26857dd4d70b0b8c63a07a971.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021699",
+      "description": "Кто сказал, что игра должна быть скучной? Mothergraft - это именно тот случай, когда сюжет захватывает с первого ракурса. История о любви и жертве подана так, что в тебя укалывают слезы ещё до того, как ты даже понял сюжетную линию.\n\nВизуальная составляющая просто завораживает. Графика на PS5 раскрывается полностью: свет, тени, детализация каждой детали создают атмосферу, будто ты находишься внутри фильма. Каждый кадр хочется сохранять и пересматривать бесконечно.\n\nА геймплей? Отличная смесь классики и инноваций. Здесь нет лишних механик, всё работает на погружение. Это игра для тех, кто любит думать над решениями и ценить глубокий сценарий выше всего остального.",
+      "seo_title": "Mothergraft PS5 аренда игры",
+      "seo_descr": "Аренда Mothergraft PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-01T04:44:28Z"
+    },
+    {
+      "id": "climber-animals-together",
+      "slug": "climber-animals-together",
+      "sku": "rent-climber-animals-together",
+      "title": "Climber Animals: Together PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Казуальная, Приключение",
+      "categories": [],
+      "publisher": "LUDU ENTERTAINMENT TEKNOLOJI ANONIM SIRKETI",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "01.12.2026",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2811/e457f959eb6153512d2aba5c7f53eb92b3e3afc08f96906f.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2811/9f884364c2885485b6d8fb81607772ac85a1d2a8f832feed.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2811/9c86d9ec67da15cfa6bd9278b868f4d2af116249115b129e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2811/ead72dfa6d227eca6d4f0cc13cce2029e2b573c7b8e825b3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2811/8acccaab80a51790820390efbfb3b31de936bf98cf54338c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2811/02356942ace6f751957ac383fdb7b75ed5f5a04e880d4cbc.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019320",
+      "description": "В этой игре две собаки решают спасать друг друга от ледяных врагов. Один - веселый и беззаботный, второй - серьезный и готов на все ради товарища. Они постоянно бросаются в самые опасные подъемы и используют свои уникальные способности, чтобы помочь друг другу выжить.\n\nИгра выполнена в очень ярком и динамичном стиле. Реализация физики отличная: можно застрять на льду или соскользнуть вниз, а это добавляет весело хаотичного настроения к приключениям.",
+      "seo_title": "Climber Animals: Together PS5 аренда игры",
+      "seo_descr": "Аренда Climber Animals: Together PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-01T04:44:04Z"
+    },
+    {
+      "id": "arrowstorm-ascendant",
+      "slug": "arrowstorm-ascendant",
+      "sku": "rent-arrowstorm-ascendant",
+      "title": "Arrowstorm Ascendant PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Стратегия, Экшен",
+      "categories": [],
+      "publisher": "Leonardo Prado Cosenza trading as Synnergy Circle Games",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "01.12.2026",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2002/0612c233074eacba6f693d17beb1f560ef8e30e77421647a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2002/82f920bb5f232778edb919573e9be1042d8e9e91bdc02e6e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2002/0295ece028bf5b953c2fc9dc41e814ab5f55cd2770ddc8da.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2002/348f44ef2430b4552fd5a1a4ef59094141f1da7cc8d46ad3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2002/4446cc737d80fe6706c0dcf5111340af28febd3ee3df30df.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10014743",
+      "description": "Arrowstorm Ascendant на PlayStation 4 и 5 - это не просто игра, а полноценное приключение в открытом мире. Ты попадаешь в страну Релленд, где с каждым днем меняется погода, создавая уникальные условия для каждого похода.\n\nЗдесь ты будешь сражаться с огромными волнами боссов, решать сложные квесты и выживать в постоянно угрожающем шторме. Каждое решение влияет на сюжет, а разнообразие оружия и магии позволит тебе подбирать свой идеальный стиль игры.",
+      "seo_title": "Arrowstorm Ascendant PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Arrowstorm Ascendant PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-01T04:45:13Z"
     },
     {
       "id": "freestyle-football-2-ultimate-edition",
