@@ -1,171 +1,9 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-01T16:22:30Z",
-  "generated_at": "2026-12-01T16:27:44Z",
+  "catalog_id": "2026-12-01T16:48:41Z",
+  "generated_at": "2026-12-01T16:53:21Z",
   "count": 11577,
   "items": [
-    {
-      "id": "grand-theft-auto-vi",
-      "slug": "grand-theft-auto-vi",
-      "sku": "rent-grand-theft-auto-vi",
-      "title": "Grand Theft Auto VI PS5",
-      "platform": "PS5",
-      "prices": {
-        "p2": {
-          "1": 2898,
-          "7": 2998,
-          "14": 3998,
-          "21": 4998,
-          "28": 5998,
-          "56": 10796
-        },
-        "p3": {
-          "1": 2899,
-          "7": 2999,
-          "14": 3999,
-          "21": 4999,
-          "28": 5999,
-          "56": 10798
-        }
-      },
-      "prices_p2": {
-        "1": 2898,
-        "7": 2998,
-        "14": 3998,
-        "21": 4998,
-        "28": 5998,
-        "56": 10796
-      },
-      "prices_p3": {
-        "1": 2899,
-        "7": 2999,
-        "14": 3999,
-        "21": 4999,
-        "28": 5999,
-        "56": 10798
-      },
-      "price_min": 2898,
-      "lang_label": "На русском языке! (субтитры)",
-      "genre": "Экшен",
-      "categories": [
-        "Новинка главная шапка",
-        "Все игры",
-        "Новинки",
-        "Только PS5",
-        "Приключения",
-        "Предзаказы"
-      ],
-      "publisher": "Rockstar Games",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 0.0,
-      "release_date": "18.11.2026",
-      "is_preorder": true,
-      "is_new": true,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/c9f078c260d79339cb581054ce5ca49f2b56ab943d1beb20.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/b9230c74f83827391d528e54dc521a744e820bc27da6a511.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/a3d626ccae5d05b34fb6b749be574dca91fa1bb3366ef847.jpg"
-      ],
-      "store_url": "https://store.playstation.com/en-tr/concept/10000730",
-      "description": "Представьте, что вы живете в Лас-Вегасе и Сан-Анджелесе на полную катушку. Это не просто игра, а целая вселенная с новыми персонажами, сюжетом и миром.",
-      "seo_title": "Grand Theft Auto VI PS5 аренда игры",
-      "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
-      "external_id": "",
-      "catalog_added_at": "2026-12-01T16:26:45Z",
-      "rent_days": [
-        1,
-        7,
-        14,
-        21,
-        28,
-        56
-      ],
-      "lock_prices": true,
-      "skip_edition_mult": true
-    },
-    {
-      "id": "grand-theft-auto-vi-ultimate-edition",
-      "slug": "grand-theft-auto-vi-ultimate-edition",
-      "sku": "rent-grand-theft-auto-vi-ultimate-edition",
-      "title": "Grand Theft Auto VI: Ultimate Edition PS5",
-      "platform": "PS5",
-      "prices": {
-        "p2": {
-          "1": 3198,
-          "7": 3998,
-          "14": 4998,
-          "21": 5998,
-          "28": 6998,
-          "56": 12596
-        },
-        "p3": {
-          "1": 3199,
-          "7": 3999,
-          "14": 4999,
-          "21": 5999,
-          "28": 6999,
-          "56": 12598
-        }
-      },
-      "prices_p2": {
-        "1": 3198,
-        "7": 3998,
-        "14": 4998,
-        "21": 5998,
-        "28": 6998,
-        "56": 12596
-      },
-      "prices_p3": {
-        "1": 3199,
-        "7": 3999,
-        "14": 4999,
-        "21": 5999,
-        "28": 6999,
-        "56": 12598
-      },
-      "price_min": 3198,
-      "lang_label": "",
-      "genre": "Экшен",
-      "categories": [
-        "Все игры",
-        "Новинка главная шапка",
-        "Новинки",
-        "Только PS5",
-        "Шутеры",
-        "Приключения",
-        "Боевики",
-        "Предзаказы"
-      ],
-      "publisher": "Rockstar Games",
-      "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
-      "release_date": "18.11.2026",
-      "is_preorder": true,
-      "is_new": true,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1819/f73cd287d6bbf6a95aa5a93f5a294a2614288a00af4dcdba.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/1b1bb3a94bbd1a8a4e7514763d016f510e24247b4d864ff6.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/fc25469bbd7e674c1db234296d0697f77ab10dbd28174aba.jpg"
-      ],
-      "store_url": "https://store.playstation.com/en-tr/product/EP1004-PPSA01547_00-GTAVIULTIMATE001",
-      "description": "Grand Theft Auto VI Ultimate Edition — расширенное издание с доп. контентом. Аренда на выбранный срок, П2 или П3.",
-      "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
-      "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
-      "external_id": "",
-      "catalog_added_at": "2026-12-01T16:26:45Z",
-      "rent_days": [
-        1,
-        7,
-        14,
-        21,
-        28,
-        56
-      ],
-      "lock_prices": true,
-      "skip_edition_mult": true
-    },
     {
       "id": "the-eminence-in-shadow-phantom-echoes",
       "slug": "the-eminence-in-shadow-phantom-echoes",
@@ -3094,6 +2932,75 @@
       "catalog_added_at": "2026-12-01T11:33:11Z"
     },
     {
+      "id": "technocide",
+      "slug": "technocide",
+      "sku": "rent-technocide",
+      "title": "Technocide PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Шутер",
+      "categories": [],
+      "publisher": "Dextrous Games Oy",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "01.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0918/1da727f94cda28d0b6794d5d8c035b42f21bdb00b9ddea0a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1619/066b099a7435e9593362d6777a6ae1f68617e3fa7aaf7b0b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1619/4fad73f557bdcdfca88c5701f42628c96dc829f9962e59cb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1619/0368bd27cdcda7eb7687c09a166e6050b73eb1c18614fe7a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1619/d2e03edc2d9958a5af03ceb94dbef028eeadc590c0908110.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1619/6b78fb9a51ee210976b1e63fed084f61fb1736e4273197f7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1619/e948dfa99a13bad4ac57b148369a7412f2a97b0444387e03.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1619/2b1393f4666c3983346cd950c39727b7e4f6b860a83d9881.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1619/154eadd097cdf81eacdaf322d47a2f3425c5a32e366fcfc9.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10014375",
+      "description": "Представь, ты заперт в доме, где каждую секунду что-то гаснет: огни, тепло и даже сама жизнь. В этой мрачной игре от Studio 2049 твоя цель - не просто выжить, а спасти близких, пока мир медленно уходит в темноту.\n\nТы управляешь двумя персонажами с уникальными способностями, но настоящая магия приходит, когда они объединяются. Вместе можно разбить стены, поджечь врагов и найти выход из самых пугающих лабиринтов.\n\nПогрузись в атмосферу полного безумия и ужаса. Technocide - это история о любви, жертве и той цене, которую приходится платить за спасение того, кого ты любишь больше всего.",
+      "seo_title": "Technocide PS5 аренда игры",
+      "seo_descr": "Аренда Technocide PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-01T16:48:17Z"
+    },
+    {
       "id": "pictaku-christmas",
       "slug": "pictaku-christmas",
       "sku": "rent-pictaku-christmas",
@@ -3289,6 +3196,74 @@
       "seo_descr": "Аренда Mothergraft PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-01T05:30:19Z"
+    },
+    {
+      "id": "laundering-simulator",
+      "slug": "laundering-simulator",
+      "sku": "rent-laundering-simulator",
+      "title": "Laundering Simulator PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Simulator",
+      "categories": [],
+      "publisher": "Ritual Interactive S.A.",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "01.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1013/50153185c7d2d12a2c90da8152ac2f47ab382b55fe83c079.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2509/8e5fb29c864e2c1c0b42d1188534a153e4151890606ac38e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2509/028315e043c500449c67086e16ee8f4d5b7f9a0aa422b3ad.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2509/e751241268a3d69d68e18759e7fceb6463bc7f7beab16471.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2509/efd7e8b19eb41d4d5111ee54f3f5516db85b528f686a2f7d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2509/83f038f1aaf833c1e74a122f5ca272c26675ffe88da1215d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2509/9dcbb47775c6e9cc8d75074530874e5c366ff273658a91e9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2509/70b26e27ef1077d3bdadc64e38019c57ef0012d8616dbd9b.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10018959",
+      "description": "Вот текст поста:\n\nИгра Laundering Simulator для PlayStation 5 уже доступна в аренде! Это уникальный симулятор, где ты сможешь погрузиться в мир легализации нелегально полученных средств.\n\nТы будешь работать на крупную наркокартельную организацию, пытаясь превратить криминальные доходы в «чистые» деньги через сложную систему отмывания. Процесс выглядит как настоящая шахматная разминка: нужно перемещать огромные суммы по разным юрисдикциям, обходить банковские фильтры и уворачиваться от правоохранителей.\n\nГлавное здесь - не столько киллеры или взрывы, сколько умножение денег и соблюдение тончайших правил игры. С каждым днем твои счета будут расти, а сложность операций только увеличиваться.",
+      "seo_title": "Laundering Simulator PS5 аренда игры",
+      "seo_descr": "Аренда Laundering Simulator PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-01T16:47:51Z"
     },
     {
       "id": "hela-of-mice-magic",
