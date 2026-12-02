@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T02:06:10Z",
-  "server_time_utc": "2026-12-01T02:06:10Z",
+  "updated_at": "2026-12-02T02:02:56Z",
+  "server_time_utc": "2026-12-02T02:02:56Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-02T02:00:00Z",
-  "expires_at": "2026-12-02T02:00:00Z",
+  "next_rotation_at": "2026-12-03T02:00:00Z",
+  "expires_at": "2026-12-03T02:00:00Z",
   "prices_p2": {
     "7": 100,
     "14": 100,
@@ -21,10 +21,61 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-02T02:00:00Z"
+    "next_rotation_at": "2026-12-03T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "batman-rytsar-arkhema-ps4-ps5",
+      "title": "Batman: Рыцарь Аркхема PS4/PS5",
+      "description": "В этом грандиозном финале вы снова встретитесь с Пугалом, вернувшимся в город, чтобы объединить самых отъявленных суперзлодеев: Пингвина, Двуликого и Харли Квинн. Это не просто ещё один босс - это настоящий кайф для фанатов серии.\n\nИспытайте новый стиль игры с уникальным бэтмобилем от создателей Rocksteady. Наслаждайтесь кульминацией приключений, где каждый выбор имеет значение, а враги готовятся к яростной битве.",
+      "image_url": "https://static.tildacdn.com/stor3538-3432-4331-b364-343837356239/48921692.jpg",
+      "screenshots": [
+        "https://static.tildacdn.com/stor3538-3432-4331-b364-343837356239/48921692.jpg",
+        "https://static.tildacdn.com/stor6530-3434-4666-b733-656161633566/23908107.jpg",
+        "https://static.tildacdn.com/stor3066-3436-4638-a137-613736343635/94621614.jpg",
+        "https://static.tildacdn.com/stor6435-6361-4566-b334-373230613732/10210822.jpg",
+        "https://static.tildacdn.com/stor6566-3335-4866-b130-336635353362/44299402.jpg"
+      ],
+      "release_date": "",
+      "publisher": "",
+      "platforms": "",
+      "voice": "",
+      "text_translation": "",
+      "rating": null,
+      "store_url": "",
+      "tilda_uid": "927565750322",
+      "sku": "",
+      "external_id": "AH6OioNXxvOv5iNFa41A",
+      "url": "http://arenapsgm.ru/tproduct/927565750322-batman-ps4-ps5",
+      "expires_at": "2026-12-03T02:00:00Z",
+      "published_at": "2026-12-02T02:02:56Z",
+      "prices": {
+        "p2": {
+          "7": 100,
+          "14": 100,
+          "21": 100,
+          "28": 100
+        },
+        "p3": {
+          "7": 200,
+          "14": 200,
+          "21": 200,
+          "28": 200
+        }
+      },
+      "prices_p2": {
+        "7": 100,
+        "14": 100,
+        "21": 100,
+        "28": 100
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Пугал вернулся в город, чтобы собрать команду из Пингвина, Двуликого и Харли Квинн для финальной битвы. Игра получила новый стиль с уникальным бэтмобилем от создателей Rocksteady, где каждый выбор влияет на сюжет."
+    }
+  ],
+  "history": [
     {
       "slug": "system-shock-ps4-ps5",
       "title": "System Shock PS4/PS5",
@@ -48,34 +99,31 @@
       "sku": "",
       "external_id": "DD8OvfU3Rrg1eO84MFxe",
       "url": "http://arenapsgm.ru/tproduct/311165428762-system-shock-ps4-ps5",
-      "expires_at": "2026-12-02T02:00:00Z",
       "published_at": "2026-12-01T02:06:10Z",
       "prices": {
         "p2": {
-          "7": 100,
-          "14": 100,
-          "21": 100,
-          "28": 100
+          "7": 0,
+          "14": 0,
+          "21": 0,
+          "28": 0
         },
         "p3": {
-          "7": 200,
-          "14": 200,
-          "21": 200,
-          "28": 200
+          "7": 0,
+          "14": 0,
+          "21": 0,
+          "28": 0
         }
       },
       "prices_p2": {
-        "7": 100,
-        "14": 100,
-        "21": 100,
-        "28": 100
+        "7": 0,
+        "14": 0,
+        "21": 0,
+        "28": 0
       },
-      "p3_extra": 100,
-      "is_game_day": true,
+      "p3_extra": 0,
+      "is_game_day": false,
       "short_description": "Сожми текст до 2-3 очень коротких предложений для Telegram-поста про игру дня. Итог должен быть примерно в два раза короче обычного анонса.\nСделай 2 коротких абзаца: в первом одно главное предложение, во втором остальные.\nБез HTML, без markdown, без цен и призывов писать админу. Живой тон."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "ghostwire-tokyo-deluxe-ps5",
       "title": "Ghostwire Tokyo Deluxe PS5",
@@ -2986,54 +3034,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Фrostpunk - город без тепла, где каждый выбор стоит жизни.  \nВы не просто строите город - вы выбираете, кем будете сами, когда всё идёт по краю."
-    },
-    {
-      "slug": "lego-marvel-super-heroes-2-ps4-ps5",
-      "title": "LEGO Marvel Super Heroes 2 PS4/PS5",
-      "description": "Время действий! В LEGO® Marvel Super Heroes 2 вы - не просто игрок, а супергерой в своём праве.  \n\nПогружайтесь в космическую битву в Хронополисе и летайте во времени: от Древнего Египта до Нью-Йорка 2099 года - всё на одном экране!  \n\nСражайтесь с Кангом Завоевателем, перемещайтесь по эпохам и переносите героев и предметы сквозь века. А друзьям - просто включать и драться в тематических боях!  \n\nИграйте вместе - везде, где волшебство встречается с штурмом. 🚀",
-      "image_url": "https://static.tildacdn.com/stor3935-3537-4835-a366-303063373936/85632254.png",
-      "screenshots": [
-        "https://image.api.playstation.com/cdn/EP1018/CUSA08476_00/FREE_CONTENTXKVSmyWXeOX01qSekFFM/LM2_01.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA08476_00/FREE_CONTENTkNFMIYTDZpa10RGAmLDW/LM2_02.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA08476_00/FREE_CONTENTGg0E2JMdsyXuopvR4kry/LM2_03.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA08476_00/FREE_CONTENTwtU8PrUpn05sg4NMowur/LM2_04.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA08476_00/FREE_CONTENT6gp1wmXfo8a6Sg9eIbOO/LM2_05.jpg"
-      ],
-      "release_date": "17/11/2017",
-      "publisher": "WARNER BROS. INTERACTIVE",
-      "platforms": "PS4",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.28,
-      "store_url": "https://store.playstation.com/en-tr/concept/228783",
-      "tilda_uid": "654040771342",
-      "sku": "",
-      "external_id": "4NFjKb8n8HZGEz7bU2XL",
-      "url": "http://arenapsgm.ru/tproduct/654040771342-lego-marvel-super-heroes-2-ps4ps5",
-      "published_at": "2026-10-05T02:01:25Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "В LEGO® Marvel Super Heroes 2 вы - настоящий супергерой, который летает во времени и сражается на разных эпохах.  \nКанг, древний Египет и будущее Нью-Йорка - всё в одной игре. Драться можно с друзьями, просто включив. 🚀"
     }
   ]
 }
