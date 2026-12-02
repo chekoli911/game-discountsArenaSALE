@@ -1,171 +1,9 @@
 {
   "version": 1,
   "catalog_id": "2026-12-02T01:31:08Z",
-  "generated_at": "2026-12-02T01:34:13Z",
+  "generated_at": "2026-12-02T01:35:30Z",
   "count": 11584,
   "items": [
-    {
-      "id": "grand-theft-auto-vi",
-      "slug": "grand-theft-auto-vi",
-      "sku": "rent-grand-theft-auto-vi",
-      "title": "Grand Theft Auto VI PS5",
-      "platform": "PS5",
-      "prices": {
-        "p2": {
-          "1": 2898,
-          "7": 2998,
-          "14": 3998,
-          "21": 4998,
-          "28": 5998,
-          "56": 10796
-        },
-        "p3": {
-          "1": 2899,
-          "7": 2999,
-          "14": 3999,
-          "21": 4999,
-          "28": 5999,
-          "56": 10798
-        }
-      },
-      "prices_p2": {
-        "1": 2898,
-        "7": 2998,
-        "14": 3998,
-        "21": 4998,
-        "28": 5998,
-        "56": 10796
-      },
-      "prices_p3": {
-        "1": 2899,
-        "7": 2999,
-        "14": 3999,
-        "21": 4999,
-        "28": 5999,
-        "56": 10798
-      },
-      "price_min": 2898,
-      "lang_label": "На русском языке! (субтитры)",
-      "genre": "Экшен",
-      "categories": [
-        "Новинка главная шапка",
-        "Все игры",
-        "Новинки",
-        "Только PS5",
-        "Приключения",
-        "Предзаказы"
-      ],
-      "publisher": "Rockstar Games",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 0.0,
-      "release_date": "18.11.2026",
-      "is_preorder": true,
-      "is_new": true,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/c9f078c260d79339cb581054ce5ca49f2b56ab943d1beb20.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/b9230c74f83827391d528e54dc521a744e820bc27da6a511.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/a3d626ccae5d05b34fb6b749be574dca91fa1bb3366ef847.jpg"
-      ],
-      "store_url": "https://store.playstation.com/en-tr/concept/10000730",
-      "description": "Представьте, что вы живете в Лас-Вегасе и Сан-Анджелесе на полную катушку. Это не просто игра, а целая вселенная с новыми персонажами, сюжетом и миром.",
-      "seo_title": "Grand Theft Auto VI PS5 аренда игры",
-      "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
-      "external_id": "",
-      "catalog_added_at": "2026-12-02T01:33:34Z",
-      "rent_days": [
-        1,
-        7,
-        14,
-        21,
-        28,
-        56
-      ],
-      "lock_prices": true,
-      "skip_edition_mult": true
-    },
-    {
-      "id": "grand-theft-auto-vi-ultimate-edition",
-      "slug": "grand-theft-auto-vi-ultimate-edition",
-      "sku": "rent-grand-theft-auto-vi-ultimate-edition",
-      "title": "Grand Theft Auto VI: Ultimate Edition PS5",
-      "platform": "PS5",
-      "prices": {
-        "p2": {
-          "1": 3198,
-          "7": 3998,
-          "14": 4998,
-          "21": 5998,
-          "28": 6998,
-          "56": 12596
-        },
-        "p3": {
-          "1": 3199,
-          "7": 3999,
-          "14": 4999,
-          "21": 5999,
-          "28": 6999,
-          "56": 12598
-        }
-      },
-      "prices_p2": {
-        "1": 3198,
-        "7": 3998,
-        "14": 4998,
-        "21": 5998,
-        "28": 6998,
-        "56": 12596
-      },
-      "prices_p3": {
-        "1": 3199,
-        "7": 3999,
-        "14": 4999,
-        "21": 5999,
-        "28": 6999,
-        "56": 12598
-      },
-      "price_min": 3198,
-      "lang_label": "",
-      "genre": "Экшен",
-      "categories": [
-        "Все игры",
-        "Новинка главная шапка",
-        "Новинки",
-        "Только PS5",
-        "Шутеры",
-        "Приключения",
-        "Боевики",
-        "Предзаказы"
-      ],
-      "publisher": "Rockstar Games",
-      "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
-      "release_date": "18.11.2026",
-      "is_preorder": true,
-      "is_new": true,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1819/f73cd287d6bbf6a95aa5a93f5a294a2614288a00af4dcdba.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/1b1bb3a94bbd1a8a4e7514763d016f510e24247b4d864ff6.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/fc25469bbd7e674c1db234296d0697f77ab10dbd28174aba.jpg"
-      ],
-      "store_url": "https://store.playstation.com/en-tr/product/EP1004-PPSA01547_00-GTAVIULTIMATE001",
-      "description": "Grand Theft Auto VI Ultimate Edition — расширенное издание с доп. контентом. Аренда на выбранный срок, П2 или П3.",
-      "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
-      "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
-      "external_id": "",
-      "catalog_added_at": "2026-12-02T01:33:34Z",
-      "rent_days": [
-        1,
-        7,
-        14,
-        21,
-        28,
-        56
-      ],
-      "lock_prices": true,
-      "skip_edition_mult": true
-    },
     {
       "id": "the-eminence-in-shadow-phantom-echoes",
       "slug": "the-eminence-in-shadow-phantom-echoes",
@@ -4644,7 +4482,7 @@
       "platform": "PS5",
       "prices": {
         "p2": {
-          "1": 257,
+          "1": 286,
           "7": 357,
           "14": 490,
           "21": 699,
@@ -4652,7 +4490,7 @@
           "56": 1438
         },
         "p3": {
-          "1": 357,
+          "1": 367,
           "7": 459,
           "14": 590,
           "21": 799,
@@ -4661,7 +4499,7 @@
         }
       },
       "prices_p2": {
-        "1": 257,
+        "1": 286,
         "7": 357,
         "14": 490,
         "21": 699,
@@ -4669,14 +4507,14 @@
         "56": 1438
       },
       "prices_p3": {
-        "1": 357,
+        "1": 367,
         "7": 459,
         "14": 590,
         "21": 799,
         "28": 899,
         "56": 1618
       },
-      "price_min": 257,
+      "price_min": 286,
       "lang_label": "Английский",
       "genre": "Аркада, Simulator",
       "categories": [],
@@ -9313,6 +9151,168 @@
       "seo_descr": "Аренда Kitsune Zero PS4/PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-11-21T11:35:35Z"
+    },
+    {
+      "id": "grand-theft-auto-vi-ultimate-edition",
+      "slug": "grand-theft-auto-vi-ultimate-edition",
+      "sku": "rent-grand-theft-auto-vi-ultimate-edition",
+      "title": "Grand Theft Auto VI: Ultimate Edition PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 3198,
+          "7": 3998,
+          "14": 4998,
+          "21": 5998,
+          "28": 6998,
+          "56": 12596
+        },
+        "p3": {
+          "1": 3199,
+          "7": 3999,
+          "14": 4999,
+          "21": 5999,
+          "28": 6999,
+          "56": 12598
+        }
+      },
+      "prices_p2": {
+        "1": 3198,
+        "7": 3998,
+        "14": 4998,
+        "21": 5998,
+        "28": 6998,
+        "56": 12596
+      },
+      "prices_p3": {
+        "1": 3199,
+        "7": 3999,
+        "14": 4999,
+        "21": 5999,
+        "28": 6999,
+        "56": 12598
+      },
+      "price_min": 3198,
+      "lang_label": "",
+      "genre": "Экшен",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5",
+        "Шутеры",
+        "Приключения",
+        "Боевики",
+        "Предзаказы"
+      ],
+      "publisher": "Rockstar Games",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "18.11.2026",
+      "is_preorder": true,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1819/f73cd287d6bbf6a95aa5a93f5a294a2614288a00af4dcdba.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/1b1bb3a94bbd1a8a4e7514763d016f510e24247b4d864ff6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/fc25469bbd7e674c1db234296d0697f77ab10dbd28174aba.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/EP1004-PPSA01547_00-GTAVIULTIMATE001",
+      "description": "Grand Theft Auto VI Ultimate Edition — расширенное издание с доп. контентом. Аренда на выбранный срок, П2 или П3.",
+      "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
+      "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-02T01:33:34Z",
+      "rent_days": [
+        1,
+        7,
+        14,
+        21,
+        28,
+        56
+      ],
+      "lock_prices": true,
+      "skip_edition_mult": true
+    },
+    {
+      "id": "grand-theft-auto-vi",
+      "slug": "grand-theft-auto-vi",
+      "sku": "rent-grand-theft-auto-vi",
+      "title": "Grand Theft Auto VI PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 2898,
+          "7": 2998,
+          "14": 3998,
+          "21": 4998,
+          "28": 5998,
+          "56": 10796
+        },
+        "p3": {
+          "1": 2899,
+          "7": 2999,
+          "14": 3999,
+          "21": 4999,
+          "28": 5999,
+          "56": 10798
+        }
+      },
+      "prices_p2": {
+        "1": 2898,
+        "7": 2998,
+        "14": 3998,
+        "21": 4998,
+        "28": 5998,
+        "56": 10796
+      },
+      "prices_p3": {
+        "1": 2899,
+        "7": 2999,
+        "14": 3999,
+        "21": 4999,
+        "28": 5999,
+        "56": 10798
+      },
+      "price_min": 2898,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Экшен",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Приключения",
+        "Предзаказы"
+      ],
+      "publisher": "Rockstar Games",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 0.0,
+      "release_date": "18.11.2026",
+      "is_preorder": true,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/c9f078c260d79339cb581054ce5ca49f2b56ab943d1beb20.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/b9230c74f83827391d528e54dc521a744e820bc27da6a511.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/a3d626ccae5d05b34fb6b749be574dca91fa1bb3366ef847.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10000730",
+      "description": "Представьте, что вы живете в Лас-Вегасе и Сан-Анджелесе на полную катушку. Это не просто игра, а целая вселенная с новыми персонажами, сюжетом и миром.",
+      "seo_title": "Grand Theft Auto VI PS5 аренда игры",
+      "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-02T01:33:34Z",
+      "rent_days": [
+        1,
+        7,
+        14,
+        21,
+        28,
+        56
+      ],
+      "lock_prices": true,
+      "skip_edition_mult": true
     },
     {
       "id": "darkness-and-flame-3-the-dark-side",
@@ -68099,7 +68099,7 @@
       "release_date": "09.07.2026",
       "is_preorder": false,
       "is_new": true,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2618/ee7d4a20243804f08a3c4a4eb1b4346dbe29dbce0fb59751.png",
+      "image_url": "https://static.tildacdn.com/stor3335-3064-4631-a139-333961646264/9617b41c42173f3e38b5d23dbbc0b235.jpg",
       "screenshots": [],
       "store_url": "https://store.playstation.com/en-tr/concept/10017657",
       "description": "Call of Duty: Black Ops - классика, которая до сих пор включает в себя настоящую атмосферу боев и неожиданные повороты.  \n\nНа PS4 и PS5 ты можешь проникнуть в тайны мира, управлять элитным отрядом и влиять на ход операций - как в кино, только с оружием и пульсом реальных боёв.  \n\nКинематографичные миссии, сетевой режим и полноценный «Зомби» - всё это уже у тебя под рукой.",
@@ -90307,39 +90307,39 @@
       "platform": "PS5",
       "prices": {
         "p2": {
-          "1": 591,
-          "7": 739,
-          "14": 1292,
-          "21": 1444,
-          "28": 1678,
-          "56": 3020
+          "1": 360,
+          "7": 450,
+          "14": 499,
+          "21": 749,
+          "28": 999,
+          "56": 1798
         },
         "p3": {
-          "1": 874,
-          "7": 1092,
-          "14": 1492,
-          "21": 1728,
-          "28": 1933,
-          "56": 3479
+          "1": 440,
+          "7": 550,
+          "14": 599,
+          "21": 849,
+          "28": 1099,
+          "56": 1978
         }
       },
       "prices_p2": {
-        "1": 591,
-        "7": 739,
-        "14": 1292,
-        "21": 1444,
-        "28": 1678,
-        "56": 3020
+        "1": 360,
+        "7": 450,
+        "14": 499,
+        "21": 749,
+        "28": 999,
+        "56": 1798
       },
       "prices_p3": {
-        "1": 874,
-        "7": 1092,
-        "14": 1492,
-        "21": 1728,
-        "28": 1933,
-        "56": 3479
+        "1": 440,
+        "7": 550,
+        "14": 599,
+        "21": 849,
+        "28": 1099,
+        "56": 1978
       },
-      "price_min": 591,
+      "price_min": 360,
       "lang_label": "На русском языке! (субтитры)",
       "genre": "Хоррор, Приключение",
       "categories": [],
@@ -251707,39 +251707,39 @@
       "platform": "PS5",
       "prices": {
         "p2": {
-          "1": 519,
-          "7": 649,
-          "14": 799,
-          "21": 949,
-          "28": 1199,
-          "56": 2158
+          "1": 591,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
         },
         "p3": {
-          "1": 439,
-          "7": 549,
-          "14": 699,
-          "21": 849,
-          "28": 1099,
-          "56": 1978
+          "1": 874,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
         }
       },
       "prices_p2": {
-        "1": 519,
-        "7": 649,
-        "14": 799,
-        "21": 949,
-        "28": 1199,
-        "56": 2158
+        "1": 591,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
       },
       "prices_p3": {
-        "1": 439,
-        "7": 549,
-        "14": 699,
-        "21": 849,
-        "28": 1099,
-        "56": 1978
+        "1": 874,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
       },
-      "price_min": 439,
+      "price_min": 591,
       "lang_label": "На русском языке! (субтитры)",
       "genre": "Приключение",
       "categories": [],
@@ -268470,7 +268470,7 @@
       "platform": "PS4 и PS5",
       "prices": {
         "p2": {
-          "1": 257,
+          "1": 286,
           "7": 357,
           "14": 490,
           "21": 699,
@@ -268478,7 +268478,7 @@
           "56": 1438
         },
         "p3": {
-          "1": 357,
+          "1": 367,
           "7": 459,
           "14": 590,
           "21": 799,
@@ -268487,7 +268487,7 @@
         }
       },
       "prices_p2": {
-        "1": 257,
+        "1": 286,
         "7": 357,
         "14": 490,
         "21": 699,
@@ -268495,14 +268495,14 @@
         "56": 1438
       },
       "prices_p3": {
-        "1": 357,
+        "1": 367,
         "7": 459,
         "14": 590,
         "21": 799,
         "28": 899,
         "56": 1618
       },
-      "price_min": 257,
+      "price_min": 286,
       "lang_label": "На русском языке!",
       "genre": "Экшен",
       "categories": [],
@@ -288663,39 +288663,39 @@
       "platform": "PS5",
       "prices": {
         "p2": {
-          "1": 431,
-          "7": 539,
-          "14": 929,
-          "21": 1094,
-          "28": 1314,
-          "56": 2365
+          "1": 286,
+          "7": 357,
+          "14": 490,
+          "21": 699,
+          "28": 799,
+          "56": 1438
         },
         "p3": {
-          "1": 511,
-          "7": 639,
-          "14": 1029,
-          "21": 1194,
-          "28": 1414,
-          "56": 2545
+          "1": 367,
+          "7": 459,
+          "14": 590,
+          "21": 799,
+          "28": 899,
+          "56": 1618
         }
       },
       "prices_p2": {
-        "1": 431,
-        "7": 539,
-        "14": 929,
-        "21": 1094,
-        "28": 1314,
-        "56": 2365
+        "1": 286,
+        "7": 357,
+        "14": 490,
+        "21": 699,
+        "28": 799,
+        "56": 1438
       },
       "prices_p3": {
-        "1": 511,
-        "7": 639,
-        "14": 1029,
-        "21": 1194,
-        "28": 1414,
-        "56": 2545
+        "1": 367,
+        "7": 459,
+        "14": 590,
+        "21": 799,
+        "28": 899,
+        "56": 1618
       },
-      "price_min": 431,
+      "price_min": 286,
       "lang_label": "На русском языке! (субтитры)",
       "genre": "Экшен, Стратегия, Шутер",
       "categories": [],
@@ -358418,39 +358418,39 @@
       "platform": "PS5",
       "prices": {
         "p2": {
-          "1": 312,
-          "7": 390,
-          "14": 690,
-          "21": 790,
-          "28": 890,
-          "56": 1602
+          "1": 287,
+          "7": 359,
+          "14": 499,
+          "21": 545,
+          "28": 645,
+          "56": 1161
         },
         "p3": {
-          "1": 472,
-          "7": 590,
-          "14": 790,
-          "21": 890,
-          "28": 990,
-          "56": 1782
+          "1": 367,
+          "7": 459,
+          "14": 599,
+          "21": 645,
+          "28": 745,
+          "56": 1341
         }
       },
       "prices_p2": {
-        "1": 312,
-        "7": 390,
-        "14": 690,
-        "21": 790,
-        "28": 890,
-        "56": 1602
+        "1": 287,
+        "7": 359,
+        "14": 499,
+        "21": 545,
+        "28": 645,
+        "56": 1161
       },
       "prices_p3": {
-        "1": 472,
-        "7": 590,
-        "14": 790,
-        "21": 890,
-        "28": 990,
-        "56": 1782
+        "1": 367,
+        "7": 459,
+        "14": 599,
+        "21": 645,
+        "28": 745,
+        "56": 1341
       },
-      "price_min": 312,
+      "price_min": 287,
       "lang_label": "На русском языке! (субтитры)",
       "genre": "Приключение, Экшен",
       "categories": [],
