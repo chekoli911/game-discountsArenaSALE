@@ -1,171 +1,9 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-03T09:53:08Z",
-  "generated_at": "2026-12-03T09:55:36Z",
+  "catalog_id": "2026-12-03T10:28:29Z",
+  "generated_at": "2026-12-03T10:41:28Z",
   "count": 11600,
   "items": [
-    {
-      "id": "grand-theft-auto-vi",
-      "slug": "grand-theft-auto-vi",
-      "sku": "rent-grand-theft-auto-vi",
-      "title": "Grand Theft Auto VI PS5",
-      "platform": "PS5",
-      "prices": {
-        "p2": {
-          "1": 2898,
-          "7": 2998,
-          "14": 3998,
-          "21": 4998,
-          "28": 5998,
-          "56": 10796
-        },
-        "p3": {
-          "1": 2899,
-          "7": 2999,
-          "14": 3999,
-          "21": 4999,
-          "28": 5999,
-          "56": 10798
-        }
-      },
-      "prices_p2": {
-        "1": 2898,
-        "7": 2998,
-        "14": 3998,
-        "21": 4998,
-        "28": 5998,
-        "56": 10796
-      },
-      "prices_p3": {
-        "1": 2899,
-        "7": 2999,
-        "14": 3999,
-        "21": 4999,
-        "28": 5999,
-        "56": 10798
-      },
-      "price_min": 2898,
-      "lang_label": "На русском языке! (субтитры)",
-      "genre": "Экшен",
-      "categories": [
-        "Новинка главная шапка",
-        "Все игры",
-        "Новинки",
-        "Только PS5",
-        "Приключения",
-        "Предзаказы"
-      ],
-      "publisher": "Rockstar Games",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 0.0,
-      "release_date": "18.11.2026",
-      "is_preorder": true,
-      "is_new": true,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/c9f078c260d79339cb581054ce5ca49f2b56ab943d1beb20.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/b9230c74f83827391d528e54dc521a744e820bc27da6a511.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/a3d626ccae5d05b34fb6b749be574dca91fa1bb3366ef847.jpg"
-      ],
-      "store_url": "https://store.playstation.com/en-tr/concept/10000730",
-      "description": "Представьте, что вы живете в Лас-Вегасе и Сан-Анджелесе на полную катушку. Это не просто игра, а целая вселенная с новыми персонажами, сюжетом и миром.",
-      "seo_title": "Grand Theft Auto VI PS5 аренда игры",
-      "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
-      "external_id": "",
-      "catalog_added_at": "2026-12-03T09:54:58Z",
-      "rent_days": [
-        1,
-        7,
-        14,
-        21,
-        28,
-        56
-      ],
-      "lock_prices": true,
-      "skip_edition_mult": true
-    },
-    {
-      "id": "grand-theft-auto-vi-ultimate-edition",
-      "slug": "grand-theft-auto-vi-ultimate-edition",
-      "sku": "rent-grand-theft-auto-vi-ultimate-edition",
-      "title": "Grand Theft Auto VI: Ultimate Edition PS5",
-      "platform": "PS5",
-      "prices": {
-        "p2": {
-          "1": 3198,
-          "7": 3998,
-          "14": 4998,
-          "21": 5998,
-          "28": 6998,
-          "56": 12596
-        },
-        "p3": {
-          "1": 3199,
-          "7": 3999,
-          "14": 4999,
-          "21": 5999,
-          "28": 6999,
-          "56": 12598
-        }
-      },
-      "prices_p2": {
-        "1": 3198,
-        "7": 3998,
-        "14": 4998,
-        "21": 5998,
-        "28": 6998,
-        "56": 12596
-      },
-      "prices_p3": {
-        "1": 3199,
-        "7": 3999,
-        "14": 4999,
-        "21": 5999,
-        "28": 6999,
-        "56": 12598
-      },
-      "price_min": 3198,
-      "lang_label": "",
-      "genre": "Экшен",
-      "categories": [
-        "Все игры",
-        "Новинка главная шапка",
-        "Новинки",
-        "Только PS5",
-        "Шутеры",
-        "Приключения",
-        "Боевики",
-        "Предзаказы"
-      ],
-      "publisher": "Rockstar Games",
-      "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
-      "release_date": "18.11.2026",
-      "is_preorder": true,
-      "is_new": true,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1819/f73cd287d6bbf6a95aa5a93f5a294a2614288a00af4dcdba.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/1b1bb3a94bbd1a8a4e7514763d016f510e24247b4d864ff6.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/fc25469bbd7e674c1db234296d0697f77ab10dbd28174aba.jpg"
-      ],
-      "store_url": "https://store.playstation.com/en-tr/product/EP1004-PPSA01547_00-GTAVIULTIMATE001",
-      "description": "Grand Theft Auto VI Ultimate Edition — расширенное издание с доп. контентом. Аренда на выбранный срок, П2 или П3.",
-      "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
-      "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
-      "external_id": "",
-      "catalog_added_at": "2026-12-03T09:54:58Z",
-      "rent_days": [
-        1,
-        7,
-        14,
-        21,
-        28,
-        56
-      ],
-      "lock_prices": true,
-      "skip_edition_mult": true
-    },
     {
       "id": "the-eminence-in-shadow-phantom-echoes",
       "slug": "the-eminence-in-shadow-phantom-echoes",
@@ -2752,6 +2590,142 @@
       "seo_descr": "Аренда A.O.T. 3 Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-08-24T15:39:18Z"
+    },
+    {
+      "id": "zombie-war",
+      "slug": "zombie-war",
+      "sku": "rent-zombie-war",
+      "title": "Zombie War PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "OCEAN MEDIA LLC",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1715/f10df4145b98e878d46c95b1cff7f53cbe1316f33e540ade.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1715/b5f5a8f51f1731a83dac614c79b63c8f3c824f09c4cf020b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1715/cae9a774a7c8541ddcc0e30909d0c6f2a117a0a9ab84cd3a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1715/b3538f968701476e9e84d59b77472642925eba6a6e878a8d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1715/c2ed217d4e8bcfdd214c8e994a00970fb9dc8a9a0248e2ee.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1715/7748c8f3646bb49fcc107b77407a0aee4917ce0bcf504c03.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1715/853375a1470d9a2bf8d6dc2569edf5b3b5dc55707f7cf40a.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021017",
+      "description": "Внезапная тишина в доме оборвалась первым рыком зомби. Оказывается, они уже здесь, и выжить им не придется - пока вы, конечно, живы.\n\nЭто динамичное шутерное приключение с видом от первого лица, где главное оружие - ваша голова. Включите звук, включите свет и готовьтесь к бесконечной гонке на выживание среди марионеток из плоти и крови.\n\nСобери пули в гранаты, взорви стены и уничтожь всю заразу. Игра славится своей хаотичной атмосферой и постоянным ощущением «почти-то-потерял-жизнь», поэтому долго сидеть за одним диваном точно не выйдет.",
+      "seo_title": "Zombie War PS5 аренда игры",
+      "seo_descr": "Аренда Zombie War PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-03T10:41:02Z"
+    },
+    {
+      "id": "waltz-and-jam",
+      "slug": "waltz-and-jam",
+      "sku": "rent-waltz-and-jam",
+      "title": "Waltz and Jam PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "Flyway Games, Inc.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 4.12,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1404/58fa94c43c990d9acf422408558d5c830319762685ea40f1.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1404/58aa3ac56c6cec27b53cd5f505b04577c0e6599dd4c4d660.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1404/60f65c82cbcf0cfe7aed544fbdbadcba886a6afce5a5a10c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1404/8d8deeecd26da9522ffcba1aee27d60252275a7db64e01fe.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1404/cb082f7dbb8f7fa9ca812ff77d34865ed91eab7472b2aa4b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1404/586660be5237cc17800573c71cabbf742de363727fdfd5bd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1404/1e58d171f84cfeab4881f556e0701e36e66f149f3f7f6c44.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1404/2d874f73c73e9b0dea4d92bef0858fdf1e21b7f30680e904.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1404/64daa009a1bbf8f4571c9e439d0b52a31681a72027a97f6e.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019609",
+      "description": "Две игры в одном корпусе, два совершенно разных настроения для вечеринки. «Waltz» - это классический музыкальный джаз от создателей The Last of Us Part II с интуитивным управлением и бесконечными вариациями ритмов. А «Jam» предлагает более современный подход: синтезаторные мелодии, которые сами генерируются в реальном времени, позволяя создавать уникальные хип-хоп треки прямо на диджейском столе.\n\nИдеально, если у вас есть компания или даже один лучший друг с которым хочется провести время вместе. Управляйте барабанами, басом и ударными одновременно, получая мгновенную обратную связь в виде визуальных эффектов и звуков. Это не просто симулятор диджеев, а настоящая интерактивная музыкальная терапия, где каждый тост может стать хитом нового альбома.\n\nСочетание уютной атмосферы джазового клуба с энергичным вечеринковым настроением делает эту пару игр уникальной находкой для любого дома с консолью PlayStation 5.",
+      "seo_title": "Waltz and Jam PS5 аренда игры",
+      "seo_descr": "Аренда Waltz and Jam PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-03T10:41:02Z"
     },
     {
       "id": "thief-the-dark-project-remastered",
