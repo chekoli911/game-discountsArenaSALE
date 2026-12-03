@@ -1,7 +1,7 @@
 {
-  "version": 2,
-  "catalog_id": "2026-12-03T17:49:28Z",
-  "generated_at": "2026-12-03T18:23:28Z",
+  "version": 1796324948,
+  "catalog_id": "2026-12-03T19:06:41Z",
+  "generated_at": "2026-12-03T19:09:08Z",
   "count": 11607,
   "chunk_size": 100,
   "chunk_count": 117,
@@ -125,5 +125,9 @@
     "rent_catalog_chunk_116.json"
   ],
   "full_catalog": "catalog/rent_catalog.json",
-  "search_index": "rent_catalog_search.json"
+  "search_index": "rent_catalog_search.json",
+  "pinned_slugs": [
+    "grand-theft-auto-vi",
+    "grand-theft-auto-vi-ultimate-edition"
+  ]
 }
