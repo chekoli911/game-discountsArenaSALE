@@ -1,7 +1,7 @@
 {
   "key": "action",
   "title": "Боевики",
-  "updated_at": "2026-12-03T01:52:01Z",
+  "updated_at": "2026-12-03T15:00:00Z",
   "games": [
     {
       "slug": "a-i-l-a-aila-ps5",
@@ -857,6 +857,73 @@
       "store_url": "https://store.playstation.com/en-tr/concept/10008503",
       "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2217/e5833a53529ff9879e87689f1e8b04d45ba7e6c97fa791e2.png",
       "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "clive-barker-s-hellraiser-revival-ps5",
+      "title": "Clive Barker's Hellraiser: Revival PS5",
+      "mark": "NEW",
+      "price_from": 390,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/0f89a79d43273cb7d1e9fd4ae1eeb98c8c7d94cefa21502c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/92674aa9f575ff320e27f0e270eba8158565bdcc4e0c4c08.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/79e6915db174788ec8b3bc235e9ae37ce85e2f5f6a7f2a40.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/263b267728da0edc5575ed6e51cbe05c87a9cb2f92d5ed1d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/39c74b07be6b2d5a7f036fcbece22581648493054aae29cf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/13b4360528be6ce07671e39bb85cf2a66631374bafbf3a38.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/87629723616ca989193c81955ef45e6ef0a3ccd734863cab.jpg"
+      ],
+      "description": "Откройте для себя очередную главу легендарной хоррор-саги в совершенно новом формате. Clive Barker’s Hellraiser: Revival выводит хоррор-выживание от первого лица на новый уровень.\nИграйте за Эйдана, которому предстоит раскрыть силу таинственной головоломки — Конфигурации Генезиса, чтобы спасти свою девушку Санни из преисподней Лабиринта.\nВоспользуйтесь силой шкатулки, чтобы выжить в схватке с легендарным Пинхэдом и сразиться с жутким культом, посвященным сенобитам.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "1": 390,
+          "7": 490,
+          "14": 890,
+          "21": 1190,
+          "28": 1290
+        },
+        "p3": {
+          "1": 490,
+          "7": 590,
+          "14": 990,
+          "21": 1190,
+          "28": 1290
+        }
+      },
+      "tilda_uid": "794197804133",
+      "sku": "",
+      "external_id": "KTdsGndtOh3brMN2KkiZ",
+      "url": "http://arenapsgm.ru/tproduct/794197804133-clive-barker-s-hellraiser-revival-ps5",
+      "seo_title": "Clive Barker's Hellraiser: Revival на PS5 аренда игры",
+      "seo_descr": "Аренда Clive Barker's Hellraiser: Revival на PS5. Откройте для себя очередную главу легендарной хоррор-саги в совершенно новом формате. Clive Barker’s Hellraiser: Revival выводит хоррор-выживание от первого лица на… Быстрый доступ после оплаты.",
+      "rating": null,
+      "release_date": "",
+      "publisher": "",
+      "voice": "",
+      "text_translation": "",
+      "store_url": "",
+      "edition_banner": "",
+      "rent_days": [
+        1,
         7,
         14,
         21,
