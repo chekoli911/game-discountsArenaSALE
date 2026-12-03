@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02T02:02:56Z",
-  "server_time_utc": "2026-12-02T02:02:56Z",
+  "updated_at": "2026-12-03T02:03:08Z",
+  "server_time_utc": "2026-12-03T02:03:08Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-03T02:00:00Z",
-  "expires_at": "2026-12-03T02:00:00Z",
+  "next_rotation_at": "2026-12-04T02:00:00Z",
+  "expires_at": "2026-12-04T02:00:00Z",
   "prices_p2": {
     "7": 100,
     "14": 100,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-03T02:00:00Z"
+    "next_rotation_at": "2026-12-04T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "trek-to-yomi-ps4-ps5",
+      "title": "Trek to Yomi PS4/PS5",
+      "description": "Хироки поклялся умирающему мастеру защитить свой город и дорогих людей, но столкнувшись с трагедией, понял - сил одного юноши недостаточно. Ему теперь придется отправиться в опасное путешествие за гранью жизни и смерти, чтобы преодолеть себя и найти свою судьбу.\n\nВизуал просто на высоте: захватывающие ракурсы и поразительная картинка в духе классических самурайских фильмов сразу поднимут игру на один уровень с настоящим кинематографом.\n\nСражайтесь с жестокими воинами и сверхъестественными существами, используя проработанную боевую систему на основе традиционных оружий самураев, а мрачные моменты сопровождаются запоминающейся музыкой, которая отлично переносит в феодальную Японию.\n\nОткройте захватывающую историю о поражении силам зла и героическом возвращении для искупления вiny за нарушенную клятву и потерянные жизни.",
+      "image_url": "https://static.tildacdn.com/stor3664-3361-4535-a164-326538303563/94059423.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202203/0100/RCQBZZFBR3jUbmVPclaieZOr.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202203/0100/ak2VU3J6PO2SnyaEtLtnWXIE.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202203/0100/UhN9iLEd4lrl1kIevAfzztz6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202203/0100/4NqMeWgslrQMt6EvyyHAsGcG.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202203/0100/234TlFVKRbWHXDg2nd6WD72U.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202203/0100/NFbrO31zD1rS7gtJa9gP0gVl.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202203/0100/6xEcuTLP7utMhlJHu5dJuM7v.jpg"
+      ],
+      "release_date": "5/5/2022",
+      "publisher": "Devolver Digital",
+      "platforms": "PS4, PS5",
+      "voice": "Русский, Английский",
+      "text_translation": "",
+      "rating": 3.92,
+      "store_url": "https://store.playstation.com/en-tr/concept/10002134",
+      "tilda_uid": "738406240832",
+      "sku": "",
+      "external_id": "AGRiENjMkeS6eVBlssJM",
+      "url": "http://arenapsgm.ru/tproduct/738406240832-trek-to-yomi-ps4-ps5",
+      "expires_at": "2026-12-04T02:00:00Z",
+      "published_at": "2026-12-03T02:03:08Z",
+      "prices": {
+        "p2": {
+          "7": 100,
+          "14": 100,
+          "21": 100,
+          "28": 100
+        },
+        "p3": {
+          "7": 200,
+          "14": 200,
+          "21": 200,
+          "28": 200
+        }
+      },
+      "prices_p2": {
+        "7": 100,
+        "14": 100,
+        "21": 100,
+        "28": 100
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Хироки поклялся защитить свой город, но понял, что сил одного юноши недостаточно - теперь он отправляется в опасное путешествие за гранью смерти, чтобы преодолеть себя и найти свою судьбу.\n\nВизуал просто на высоте: захватывающие ракурсы, классическая музыка и проработанная боевая система с традиционными самурайскими оружием сразу поднимут игру на уровень…"
+    }
+  ],
+  "history": [
     {
       "slug": "batman-rytsar-arkhema-ps4-ps5",
       "title": "Batman: Рыцарь Аркхема PS4/PS5",
@@ -48,34 +101,31 @@
       "sku": "",
       "external_id": "AH6OioNXxvOv5iNFa41A",
       "url": "http://arenapsgm.ru/tproduct/927565750322-batman-ps4-ps5",
-      "expires_at": "2026-12-03T02:00:00Z",
       "published_at": "2026-12-02T02:02:56Z",
       "prices": {
         "p2": {
-          "7": 100,
-          "14": 100,
-          "21": 100,
-          "28": 100
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 200,
-          "14": 200,
-          "21": 200,
-          "28": 200
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 100,
-        "14": 100,
-        "21": 100,
-        "28": 100
+        "7": 250,
+        "14": 400,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "Пугал вернулся в город, чтобы собрать команду из Пингвина, Двуликого и Харли Квинн для финальной битвы. Игра получила новый стиль с уникальным бэтмобилем от создателей Rocksteady, где каждый выбор влияет на сюжет."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "system-shock-ps4-ps5",
       "title": "System Shock PS4/PS5",
@@ -2984,56 +3034,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Гонки, дрифт и безумие - всё в одной игре с Hot Wheels™.  \n\nСобирай машины, строй трассы по-своему и соревnuйся до 12 игроков. Победа - когда ты чувствуешь себя настоящим гонщиком."
-    },
-    {
-      "slug": "frostpunk-complete-collection-ps4-ps5",
-      "title": "Frostpunk: Complete Collection PS4/PS5",
-      "description": "Фrostpunk - город, где каждый выбор дороже, чем кажется. Там нет тепла - и без него ни один человек не выживёт. Вы строите паровые машины, управляете людьми и ведёте их через ледяной холод.  \n\nМожно оптимизировать ресурсы - или построить честный мир, где люди ценят друг друга. Город живёт, но каждый шаг требует жертв. И в какой момент вы уже не просто глава государства - а человек, который сам выбирает, на что пойдёт.  \n\nЧто будет с обществом, если дойти до предела? Кем вы станете, когда всё идёт по краю? Всё зависит от ваших решений.  \n\nИгра в коллекции - для тех, кто любит сложные, живые и тяжёлые сценарии.",
-      "image_url": "https://static.tildacdn.com/stor3539-6530-4335-b534-646138306666/89091728.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/img/cfn/113076Crz_8sHSX9IPqLCdNjNQglKfsBFha_u4DXwt2u_phgP6wmRkC5Sk2iiriGRFl846W4vN2Dch4nWDM9lgyYT8YmLDVh.jpg",
-        "https://image.api.playstation.com/vulcan/img/cfn/11307sgE9AbULPIs9TbhufE-Z40ZDfTWh3HWT4zGp_YOGesgC21occ1dTQ_ozJrZlMlDaDKPZd7sOrJ0jVs_nDky8R80Al-U.jpg",
-        "https://image.api.playstation.com/vulcan/img/cfn/11307BHBknJrijthxk3SUrlQDp4USwxDZk8QBufgfMgmyyu4O32NBh0I4xqhS3ILSbUi149ixsN_Br-fAivbw2St38UyoyEB.jpg",
-        "https://image.api.playstation.com/vulcan/img/cfn/11307N44DQT1UmAZhqB7jANTWvUasevE4Fa_f-tQhj5wvHP0N-9SJz2KjdVwilrZgY17mg3UD9OxxTqgT6iFw6IDYloVPDlS.jpg",
-        "https://image.api.playstation.com/vulcan/img/cfn/11307HF8UUOvb92J4isu4T1jEXLSrHQ_gAdYsVja5sNHtYHcZeD81vtFeIytkUb1BqgMvi3aDulsPbiR-q4OS5qS3m0o8AEO.jpg",
-        "https://image.api.playstation.com/vulcan/img/cfn/113077NxBEJi5G1miVkcEhoS2QXpD5X5uO3VWtwYN-hrHJJ0nPyeItO4bxXOIMJufuVyJSKqRtjXzzyy924FSd18a0I1OAXT.jpg",
-        "https://image.api.playstation.com/vulcan/img/cfn/11307AVFgGFWKeUENudwMUOMzTzWeVGeSGTl7PKucz-0fRRQXM6d7dv15XdKflvidtOkFg49kwB2Lv96Lp4mZVJ2BCEitsht.jpg"
-      ],
-      "release_date": "11/10/2019",
-      "publisher": "11 Bit Studios S.A.",
-      "platforms": "PS4",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.59,
-      "store_url": "https://store.playstation.com/en-tr/concept/233993",
-      "tilda_uid": "815311564072",
-      "sku": "",
-      "external_id": "M5zgRkPCNMy79yZPl8ss",
-      "url": "http://arenapsgm.ru/tproduct/815311564072-frostpunk-complete-collection-ps4ps5",
-      "published_at": "2026-10-06T02:01:26Z",
-      "prices": {
-        "p2": {
-          "7": 280,
-          "14": 399,
-          "21": 699,
-          "28": 799
-        },
-        "p3": {
-          "7": 380,
-          "14": 499,
-          "21": 799,
-          "28": 899
-        }
-      },
-      "prices_p2": {
-        "7": 280,
-        "14": 399,
-        "21": 699,
-        "28": 799
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Фrostpunk - город без тепла, где каждый выбор стоит жизни.  \nВы не просто строите город - вы выбираете, кем будете сами, когда всё идёт по краю."
     }
   ]
 }
