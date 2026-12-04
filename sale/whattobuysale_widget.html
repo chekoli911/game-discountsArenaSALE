@@ -706,8 +706,8 @@
     border: 0 !important;
     background: transparent !important;
     box-shadow: none !important;
-    display: grid !important;
-    grid-template-columns: minmax(260px, 1.8fr) repeat(4, minmax(145px, 1fr)) auto;
+    display: flex !important;
+    flex-wrap: wrap !important;
     align-items: end !important;
     gap: 10px !important;
   }
@@ -718,6 +718,8 @@
     color: var(--wtb-sub);
     font-size: 12px;
     font-weight: 700;
+    flex: 1 1 150px;
+    min-width: 150px;
   }
   #discounts-widget .filters-bar input[type="text"],
   #discounts-widget .filters-bar select{
@@ -736,6 +738,7 @@
     position: relative;
     min-width: 260px;
     flex: 1 1 320px;
+    max-width: 100%;
   }
   #discounts-widget .filters-bar input[type="text"]{
     min-width: 0;
@@ -816,6 +819,8 @@
     font-size: 13px;
     font-weight: 800;
     letter-spacing: .02em;
+    flex: 0 0 auto;
+    white-space: nowrap;
     transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
   }
   #discounts-widget .filters-bar button:hover{
@@ -1015,7 +1020,6 @@
     #discounts-widget{padding:6px 8px 24px}
     #discounts-widget .filters-bar{
       gap:8px !important;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     #discounts-widget .filters-bar input[type="text"]{
       max-width:100% !important;
@@ -1025,7 +1029,8 @@
     }
     #discounts-widget .filters-bar .search-wrap{
       min-width: 0;
-      grid-column: 1 / -1;
+      flex: 1 1 100%;
+      width: 100%;
     }
     #discounts-widget .filters-bar label{
       font-size:13px;
@@ -1033,6 +1038,7 @@
       flex-direction:column;
       gap:4px;
       min-width:0;
+      flex: 1 1 calc(50% - 8px);
     }
     #discounts-widget #catalog{
       grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
@@ -1060,9 +1066,7 @@
     #lightbox-overlay .sale-countdown__num{font-size:1rem}
   }
   @media (max-width:560px){
-    #discounts-widget .filters-bar{
-      grid-template-columns: 1fr;
-    }
+    #discounts-widget .filters-bar label{flex: 1 1 100%;}
     #discounts-widget .filters-bar button{
       width: 100%;
     }
