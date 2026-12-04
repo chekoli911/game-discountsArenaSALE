@@ -731,14 +731,79 @@
     transition: border-color .15s ease, box-shadow .15s ease, background .15s ease;
     outline: none;
   }
+  #discounts-widget .filters-bar .search-wrap{
+    position: relative;
+    min-width: 260px;
+    flex: 1 1 320px;
+  }
   #discounts-widget .filters-bar input[type="text"]{
-    min-width: 240px;
-    flex: 1 1 280px;
+    min-width: 0;
+    width: 100%;
+    height: 44px;
+    padding: 0 72px 0 42px;
+    border-radius: 12px !important;
+    background:
+      radial-gradient(circle at 14px 50%, rgba(37,99,235,.18) 0 3px, transparent 4px),
+      linear-gradient(#fff, #fff) !important;
+  }
+  #discounts-widget .filters-bar .search-wrap::before{
+    content: "⌕";
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #64748b;
+    pointer-events: none;
+  }
+  #discounts-widget .filters-bar .search-clear{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    border-radius: 999px;
+    border: 0;
+    background: #e2e8f0;
+    color: #334155;
+    font-size: 16px;
+    line-height: 24px;
+    padding: 0;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    transition: background .15s ease, transform .15s ease;
+  }
+  #discounts-widget .filters-bar .search-clear:hover{
+    background: #cbd5e1;
+    transform: translateY(-50%) scale(1.05);
+  }
+  #discounts-widget .filters-bar .search-clear.is-visible{
+    display: inline-flex;
   }
   #discounts-widget .filters-bar input[type="text"]:focus,
   #discounts-widget .filters-bar select:focus{
     border-color: rgba(37,99,235,.45) !important;
     box-shadow: 0 0 0 3px rgba(37,99,235,.12);
+  }
+  #discounts-widget .filters-bar select{
+    min-width: 150px;
+    padding-right: 34px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image:
+      linear-gradient(45deg, transparent 50%, #64748b 50%),
+      linear-gradient(135deg, #64748b 50%, transparent 50%),
+      linear-gradient(#fff, #fff) !important;
+    background-position:
+      calc(100% - 18px) 18px,
+      calc(100% - 12px) 18px,
+      0 0;
+    background-size: 6px 6px, 6px 6px, 100% 100%;
+    background-repeat: no-repeat;
   }
   #discounts-widget .filters-bar button{
     height: 42px;
@@ -956,6 +1021,11 @@
       max-width:100% !important;
       width:100% !important;
       min-width:0;
+      padding-right: 64px;
+    }
+    #discounts-widget .filters-bar .search-wrap{
+      min-width: 0;
+      flex: 1 1 100%;
     }
     #discounts-widget .filters-bar label{
       font-size:13px;
@@ -1087,8 +1157,10 @@
 </div>
 
 <div id="filters-bar" class="filters-bar" style="margin-bottom: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
-  <input type="text" id="searchInput" placeholder="Поиск по названию игры..."
-    style="width: 100%; max-width: 400px; padding: 12px; font-size: 16px;">
+  <div class="search-wrap">
+    <input type="text" id="searchInput" placeholder="Поиск по названию игры..." style="width: 100%; max-width: 100%; padding: 12px; font-size: 16px;">
+    <button type="button" id="searchClearBtn" class="search-clear" aria-label="Очистить поиск">×</button>
+  </div>
 
   <label>Цена от:
     <select id="minPrice">
@@ -2609,7 +2681,9 @@ function updatePagination(cards) {
 }
 
 function resetFilters() {
-  document.getElementById("searchInput").value = "";
+  const search = document.getElementById("searchInput");
+  search.value = "";
+  search.dispatchEvent(new Event("input"));
   document.getElementById("minPrice").value = "0";
   document.getElementById("maxPrice").value = "999999";
   document.getElementById("platformFilter").value = "all";
@@ -2623,7 +2697,25 @@ function bootWhattobuysale() {
   window.__wtbBooted = true;
   setupLightboxCloseOnTildaCart();
   loadCards();
-  document.getElementById("searchInput").addEventListener("input", filterAndRender);
+  const searchInput = document.getElementById("searchInput");
+  const searchClearBtn = document.getElementById("searchClearBtn");
+  const syncSearchClear = () => {
+    if (!searchClearBtn || !searchInput) return;
+    searchClearBtn.classList.toggle("is-visible", !!searchInput.value);
+  };
+  searchInput.addEventListener("input", () => {
+    syncSearchClear();
+    filterAndRender();
+  });
+  if (searchClearBtn) {
+    searchClearBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      syncSearchClear();
+      searchInput.focus();
+      filterAndRender();
+    });
+  }
+  syncSearchClear();
   document.getElementById("minPrice").addEventListener("change", filterAndRender);
   document.getElementById("maxPrice").addEventListener("change", filterAndRender);
   document.getElementById("platformFilter").addEventListener("change", filterAndRender);
