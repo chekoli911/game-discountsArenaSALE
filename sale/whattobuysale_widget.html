@@ -769,23 +769,38 @@
     position: absolute;
     right: 10px;
     top: 50%;
-    transform: translateY(-50%);
+    transform: translateY(-50%) !important;
     width: 28px;
     height: 28px;
     border-radius: 999px;
-    border: 0;
-    background: #e2e8f0;
-    color: #334155;
-    font-size: 18px;
-    line-height: 1;
-    padding: 0;
+    border: 1px solid rgba(100,116,139,.18);
+    background: #f1f5f9 !important;
+    color: #475569 !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
     cursor: pointer;
     display: none;
     align-items: center;
     justify-content: center;
     z-index: 2;
+    box-shadow: none !important;
+    transition: background .15s ease, color .15s ease, border-color .15s ease;
   }
-  #discounts-widget .filters-bar .search-clear:hover{background:#cbd5e1}
+  #discounts-widget .filters-bar .search-clear svg{
+    display: block;
+    width: 14px;
+    height: 14px;
+  }
+  #discounts-widget .filters-bar .search-clear:hover,
+  #discounts-widget .filters-bar .search-clear:active{
+    transform: translateY(-50%) !important;
+    background: #e2e8f0 !important;
+    color: #1e293b !important;
+    border-color: rgba(100,116,139,.28);
+    box-shadow: none !important;
+  }
   #discounts-widget .filters-bar .search-clear.is-visible{display:inline-flex}
   #discounts-widget .filters-bar select{
     box-sizing: border-box !important;
@@ -1192,7 +1207,11 @@
       </svg>
     </span>
     <input type="text" id="searchInput" placeholder="Поиск по названию игры..." autocomplete="off">
-    <button type="button" id="searchClearBtn" class="search-clear" aria-label="Очистить поиск">×</button>
+    <button type="button" id="searchClearBtn" class="search-clear" aria-label="Очистить поиск">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"></path>
+      </svg>
+    </button>
   </div>
 
   <label>Цена от
