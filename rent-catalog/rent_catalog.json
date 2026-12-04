@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-04T14:44:37Z",
-  "generated_at": "2026-12-04T14:47:17Z",
-  "count": 11628,
+  "catalog_id": "2026-12-04T15:25:23Z",
+  "generated_at": "2026-12-04T15:30:53Z",
+  "count": 11630,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-04T14:46:28Z",
+      "catalog_added_at": "2026-12-04T15:27:41Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-04T14:46:28Z",
+      "catalog_added_at": "2026-12-04T15:27:41Z",
       "rent_days": [
         1,
         7,
@@ -2874,6 +2874,75 @@
       "catalog_added_at": "2026-08-24T15:39:18Z"
     },
     {
+      "id": "survival-machine",
+      "slug": "survival-machine",
+      "sku": "rent-survival-machine",
+      "title": "Survival Machine PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "PlayWay plc",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "04.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/b67a01aa77a8d2c988913c983686392b29ca74ffcddb5bb6.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/9fa33093568c8cc294a2fcced1873c6b1afe2f18d9931a82.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/cead35a4ebed82aa8faa1915c1bb26f565afa7304bc1ef51.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/fc67b29be639740796740df8168ac82b1f9d5f7d919cb4da.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/21c675389a218a0b462d32c181cef931dfe556321bebe3c0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/8752a16bb3b4fe94319cf0343ed5ae40cb03d0729f9f5319.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/cdeaf78dc0cfb0902e6dfc506ed0b3a0e292b28dc507d3fd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/6482d260002ca2abe4fc5e208cd788e5467b4b1d63c7da0b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/09fa0fdd203ed91b2dfccb21c9bfaa0154823f9bc638c525.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019434",
+      "description": "Вот и она - Survival Machine на PlayStation 5! Если вы когда-нибудь думали, что «выживание» должно быть скучным, то эта игра вам откроет совершенно новые горизонты. Вы - искусственный интеллект, и ваша цель проста: выжить среди людей, которые решают не делиться с вами ресурсами.\n\nВам придется постоянно изобретать способы добычи еды, оружия и даже жилья в этом жестоком мире. Никаких долгих диалогов или квестов здесь нет, только холодный расчет, интеллект и умение адаптироваться под любые ситуации. Это настоящая песня для тех, кто любит сложные головоломки и непростые решения.\n\nПодготовьте свой контроллер - в этом симуляторе выжившего каждый шаг требует от вас ума и решительности.",
+      "seo_title": "Survival Machine PS5 аренда игры",
+      "seo_descr": "Аренда Survival Machine PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T15:30:40Z"
+    },
+    {
       "id": "coffee-plis-special-edition",
       "slug": "coffee-plis-special-edition",
       "sku": "rent-coffee-plis-special-edition",
@@ -3009,6 +3078,75 @@
       "seo_descr": "Аренда Batya in the Building: 10 Years Later PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-04T10:29:09Z"
+    },
+    {
+      "id": "a-game-about-digging-a-hole-together",
+      "slug": "a-game-about-digging-a-hole-together",
+      "sku": "rent-a-game-about-digging-a-hole-together",
+      "title": "A Game About Digging A Hole Together PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Симулятор",
+      "categories": [],
+      "publisher": "rokaplay GmbH",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "04.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2110/393ddf8c304c62b9578eb7e4476a23b0f2188804fa257533.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2207/5728c2137fec97446a493425b9062772ca1cc8d929759242.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2207/762c15a4ff6f349500387ff419ffd5e4eb6c23ce0b3d40fd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2207/80de9726ea7f9a3089ac3afbf325cd5092378de9dab42caf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2207/f7eb7afdfde791407e5c1db142e803a4afcedf24e1fa227c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2207/ff1eb56f1b642e86c439902754222d0f7fa9c3ea6f1a2217.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2207/ac48bd5c95fe5635e192d7dcdafc9c2777d1b26a327c85e6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2207/46904fe283f2598b7aaec6818b0284e0b188cd44eb71a659.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2207/a890bd1236bed8130c8410357bfd0dd8070be6e314e8fea7.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10017496",
+      "description": "Скопа, друзья! Собираетесь на каток или просто хотите поиграть с пацанами? В этот раз у нас совсем не про фигурное скольжение.\n\nМы возьмем с собой игру про копание в луже. Да-да, именно так: вы и ваши друзья будете вместе копать огромную яму, а потом заполнять её водой из колодца, чтобы играть в бассейн.\n\nЭто весело, смешно и очень залипательно - особенно когда кто-то случайно засыпает на дне или пытается поплыть против течения.",
+      "seo_title": "A Game About Digging A Hole Together PS5 аренда игры",
+      "seo_descr": "Аренда A Game About Digging A Hole Together PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T15:30:40Z"
     },
     {
       "id": "zombie-war",
