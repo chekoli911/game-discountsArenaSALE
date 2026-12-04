@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-04T21:15:31Z",
-  "generated_at": "2026-12-04T21:19:02Z",
-  "count": 11630,
+  "catalog_id": "2026-12-04T21:38:16Z",
+  "generated_at": "2026-12-04T21:41:30Z",
+  "count": 11634,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-04T21:17:58Z",
+      "catalog_added_at": "2026-12-04T21:40:27Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-04T21:17:58Z",
+      "catalog_added_at": "2026-12-04T21:40:27Z",
       "rent_days": [
         1,
         7,
@@ -2943,6 +2943,207 @@
       "catalog_added_at": "2026-12-04T15:30:40Z"
     },
     {
+      "id": "silly-fox-mini-golf",
+      "slug": "silly-fox-mini-golf",
+      "sku": "rent-silly-fox-mini-golf",
+      "title": "Silly Fox Mini Golf PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Казуальная",
+      "categories": [],
+      "publisher": "Benoit Varasse trading as Pix Arts",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "04.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2401/cd6dbdd5ee2290a2bbe8841c1f32476cfb637481404b610b.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/62d02fc23a81826dbd27b9f876a00cd25836aa611ec7b2cb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/506046129855cbeca264e0016fd7108db342941d7aeaec19.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/2b19faa9cbda431808ae791c62e9d02e322c00d87d675679.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/7589aa6b9b0cc2d0b3ed0afe0ed6f546758684a80c849beb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/0a9ccf87fa0ea3677056e3a41063dcdbc4b903bc8c56d610.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/8b4406f80ff233858ecf5333176c155c925c33db168ef782.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021696",
+      "description": "Возьми на вооружение «Силли Фокс Мини-гольф» - веселая мини-игра для PlayStation 5, где всё строится на смехе и случайных ситуациях.\n\nТы играешь за лису, которая пытается попасть в лунки с помощью удочек, но часто у неё просто не выдерживают нервы. Это отличный способ потренировать реакцию и смекалку в развлекательном формате.\n\nПогрузись в эту забавную историю, проверь свои навыки стрибков и посмейся вместе с лисой - игра обещает быть очень смешной!",
+      "seo_title": "Silly Fox Mini Golf PS5 аренда игры",
+      "seo_descr": "Аренда Silly Fox Mini Golf PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T21:38:02Z"
+    },
+    {
+      "id": "lethal-love",
+      "slug": "lethal-love",
+      "sku": "rent-lethal-love",
+      "title": "Lethal Love PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение, Стратегия, Симулятор",
+      "categories": [],
+      "publisher": "Q&A Sp. z o.o.",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "04.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2415/11247bd32ad42f045a793f9d72621bf968cd3b300b686816.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2415/f0470129949fb7866e3a91b875d182df6117becb52b6e730.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2415/9d3ac4711c9b11ed8a943bdeb5c54421fad942976011099a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2415/7606fe23f727c24a611e9bbb7fca216902de961b4b26428a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2415/d5d2a6f295d80c446118c31f5030ce4874e82ef205979c97.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2415/1cf1e20521eae7053145d2e9cabc4337176c38f7b4b7a1a4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2415/8b9aff8acc014f624b83881acb1e52d2b8a920dbbf6711cc.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021378",
+      "description": "Взрыв эмоций уже в коробке! Lethal Love - это динамичный экшен, где каждый бой превращается в настоящий квест на выживание.\n\nГлавные герои борются за свою жизнь и свободу среди хаоса, с которого невозможно уйти без риска. Графика просто космос: живые персонажи, детальные окружения и реалистичная физика создают по-настоящему погружающую атмосферу.\n\nА если добавить к этому плавную геймплей на PS5 и отличную музыку - получится что-то уникальное. Только не забудь проверить, чтобы у тебя в комплекте была вся необходимая арматура, прежде чем отправляться на арену!",
+      "seo_title": "Lethal Love PS5 аренда игры",
+      "seo_descr": "Аренда Lethal Love PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T21:37:48Z"
+    },
+    {
+      "id": "jungle-shoot",
+      "slug": "jungle-shoot",
+      "sku": "rent-jungle-shoot",
+      "title": "Jungle Shoot PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Аркада",
+      "categories": [],
+      "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "04.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2620/8afd7e330644fb916e4d945c50b22e69bd8e96bdb3b3863c.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2620/242ac5a296bb52b29bcde70382450c7cbc8eccddd81121aa.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2620/b7f15681aa8a563c17dcfa3e780043d7de04c96880931f12.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2620/88c34716051d799da2b1994227e82067bb584dc94f7c0e3d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2620/1be01a369115086f38cedaff4a8f5d8fa43425dd32d2ed2b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2620/368404b8ee60d6f483909c503cc6367173c7bf2a5db9b72d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2620/db45675e6bbce25670101876f399d968c8fbe4e18c3b95c9.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021091",
+      "description": "Представь себе настоящий джунгль, где нужно не просто стрелять, а охотиться на диких зверей с помощью уникальных артефактов. Игра Jungle Shoot - это динамичный экшен, где каждый уровень полон неожиданных угроз и скрытых ловушек.\n\nТы сможешь использовать мощное оружие и магию для защиты своего поселения от налета врагов, которые не дадут тебе спокойно отдохнуть. Это отличная возможность потренировать свои реакции в напряженной атмосфере.",
+      "seo_title": "Jungle Shoot PS5 аренда игры",
+      "seo_descr": "Аренда Jungle Shoot PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T21:37:35Z"
+    },
+    {
       "id": "coffee-plis-special-edition",
       "slug": "coffee-plis-special-edition",
       "sku": "rent-coffee-plis-special-edition",
@@ -3214,6 +3415,75 @@
       "seo_descr": "Аренда Zombie War PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-03T10:41:02Z"
+    },
+    {
+      "id": "you-are-ghost",
+      "slug": "you-are-ghost",
+      "sku": "rent-you-are-ghost",
+      "title": "You Are Ghost PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Семейная, Приключение",
+      "categories": [],
+      "publisher": "Horizon Lab LLP",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 4.33,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/8e4c45f82cac3d775872a2e91a4c24140aa84f297faa5c23.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/1a8294a3513d5d71f53cc2bb75ba85bdeecd9cf62f4f17a5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/a033c995d829b10e7ff95337239509037e0795802ea9c907.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/958ee8c157ba9f3757f548f7617344615e83c5d217768eec.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/0ee1c3d176436771e641851a2477b9e14ac565f77fe5ec56.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/55b46890574e73fa9962612e4fe493828577834ee63b16e2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/52d40edcfc9a75c2a49354281f528c03599d496e501e2888.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/a602562367e2819d53406147991b0568b6f4c9c2de6df6a2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/10f2bfd6bdeb128ad218be569a0806fc255e787745f85293.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020042",
+      "description": "В You Are Ghost ты играешь за призрака, который буквально вырывается из могилы, чтобы мстить своему отцу. Это мрачный хоррор о том, как прошлое не уходит в прошлое и может вернуться к тебе с полной яростью.\n\nИгра построена на классическом жанре «погони», но с пугающей атмосферой. Тебе нужно постоянно двигаться вперед, чтобы не стать жертвой собственной злобы, а убивая врагов, ты получаешь новые способности для защиты и нападения.\n\nНа PlayStation это выглядит очень эффектно: от душного подземелья до открытого мира, где твоя задача - найти ответы на вопросы о своей судьбе, пока из тени не выплывает что-то худшее.",
+      "seo_title": "You Are Ghost PS5 аренда игры",
+      "seo_descr": "Аренда You Are Ghost PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T21:37:13Z"
     },
     {
       "id": "wild-west-miner-simulator",
