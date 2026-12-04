@@ -701,12 +701,13 @@
   }
   #discounts-widget .filters-bar{
     margin: 10px auto 20px !important;
-    padding: 12px !important;
+    padding: 0 !important;
     max-width: 1080px;
-    border-radius: 16px;
-    border: 1px solid rgba(37,99,235,.12);
-    background: rgba(255,255,255,.62);
-    box-shadow: 0 8px 22px rgba(15,23,42,.06);
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    display: grid !important;
+    grid-template-columns: minmax(260px, 1.8fr) repeat(4, minmax(145px, 1fr)) auto;
     align-items: end !important;
     gap: 10px !important;
   }
@@ -724,7 +725,7 @@
     padding: 0 12px;
     border-radius: 11px !important;
     border: 1px solid rgba(37,99,235,.18) !important;
-    background: #fff !important;
+    background: rgba(255,255,255,.22) !important;
     color: var(--wtb-text) !important;
     font-size: 14px;
     font-weight: 600;
@@ -744,7 +745,7 @@
     border-radius: 12px !important;
     background:
       radial-gradient(circle at 14px 50%, rgba(37,99,235,.18) 0 3px, transparent 4px),
-      linear-gradient(#fff, #fff) !important;
+      linear-gradient(rgba(255,255,255,.22), rgba(255,255,255,.22)) !important;
   }
   #discounts-widget .filters-bar .search-wrap::before{
     content: "⌕";
@@ -797,7 +798,7 @@
     background-image:
       linear-gradient(45deg, transparent 50%, #64748b 50%),
       linear-gradient(135deg, #64748b 50%, transparent 50%),
-      linear-gradient(#fff, #fff) !important;
+      linear-gradient(rgba(255,255,255,.22), rgba(255,255,255,.22)) !important;
     background-position:
       calc(100% - 18px) 18px,
       calc(100% - 12px) 18px,
@@ -810,7 +811,7 @@
     padding: 0 16px !important;
     border-radius: 11px !important;
     border: 1px solid rgba(37,99,235,.18) !important;
-    background: linear-gradient(135deg, #f8fafc, #eef4ff) !important;
+    background: rgba(255,255,255,.22) !important;
     color: #1e293b !important;
     font-size: 13px;
     font-weight: 800;
@@ -819,7 +820,7 @@
   }
   #discounts-widget .filters-bar button:hover{
     transform: translateY(-1px);
-    box-shadow: 0 6px 16px rgba(37,99,235,.14);
+    box-shadow: 0 6px 16px rgba(37,99,235,.12);
     border-color: rgba(37,99,235,.35) !important;
   }
   #discounts-widget .filters-bar button:active{
@@ -1014,8 +1015,7 @@
     #discounts-widget{padding:6px 8px 24px}
     #discounts-widget .filters-bar{
       gap:8px !important;
-      padding:10px !important;
-      border-radius:14px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     #discounts-widget .filters-bar input[type="text"]{
       max-width:100% !important;
@@ -1025,15 +1025,14 @@
     }
     #discounts-widget .filters-bar .search-wrap{
       min-width: 0;
-      flex: 1 1 100%;
+      grid-column: 1 / -1;
     }
     #discounts-widget .filters-bar label{
       font-size:13px;
       display:flex;
       flex-direction:column;
       gap:4px;
-      flex:1 1 42%;
-      min-width:140px;
+      min-width:0;
     }
     #discounts-widget #catalog{
       grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
@@ -1059,6 +1058,14 @@
     #lightbox-overlay .lb-side{padding:14px}
     #lightbox-overlay .lb-side h3{font-size:1.08rem}
     #lightbox-overlay .sale-countdown__num{font-size:1rem}
+  }
+  @media (max-width:560px){
+    #discounts-widget .filters-bar{
+      grid-template-columns: 1fr;
+    }
+    #discounts-widget .filters-bar button{
+      width: 100%;
+    }
   }
   @media (min-width:900px){
     /* Убрали лишние стрелки переключения карточек в открытой карточке на десктопе. */
