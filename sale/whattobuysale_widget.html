@@ -699,6 +699,67 @@
     background:#fff !important; color:var(--wtb-text) !important;
     border:1px solid var(--wtb-line) !important; border-radius:10px !important;
   }
+  #discounts-widget .filters-bar{
+    margin: 10px auto 20px !important;
+    padding: 12px !important;
+    max-width: 1080px;
+    border-radius: 16px;
+    border: 1px solid rgba(37,99,235,.12);
+    background: rgba(255,255,255,.62);
+    box-shadow: 0 8px 22px rgba(15,23,42,.06);
+    align-items: end !important;
+    gap: 10px !important;
+  }
+  #discounts-widget .filters-bar label{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: var(--wtb-sub);
+    font-size: 12px;
+    font-weight: 700;
+  }
+  #discounts-widget .filters-bar input[type="text"],
+  #discounts-widget .filters-bar select{
+    height: 42px;
+    padding: 0 12px;
+    border-radius: 11px !important;
+    border: 1px solid rgba(37,99,235,.18) !important;
+    background: #fff !important;
+    color: var(--wtb-text) !important;
+    font-size: 14px;
+    font-weight: 600;
+    transition: border-color .15s ease, box-shadow .15s ease, background .15s ease;
+    outline: none;
+  }
+  #discounts-widget .filters-bar input[type="text"]{
+    min-width: 240px;
+    flex: 1 1 280px;
+  }
+  #discounts-widget .filters-bar input[type="text"]:focus,
+  #discounts-widget .filters-bar select:focus{
+    border-color: rgba(37,99,235,.45) !important;
+    box-shadow: 0 0 0 3px rgba(37,99,235,.12);
+  }
+  #discounts-widget .filters-bar button{
+    height: 42px;
+    padding: 0 16px !important;
+    border-radius: 11px !important;
+    border: 1px solid rgba(37,99,235,.18) !important;
+    background: linear-gradient(135deg, #f8fafc, #eef4ff) !important;
+    color: #1e293b !important;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .02em;
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+  }
+  #discounts-widget .filters-bar button:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(37,99,235,.14);
+    border-color: rgba(37,99,235,.35) !important;
+  }
+  #discounts-widget .filters-bar button:active{
+    transform: translateY(0);
+  }
 
   /* gamerentps-like cards */
   #discounts-widget .catalog-card{
@@ -888,10 +949,13 @@
     #discounts-widget{padding:6px 8px 24px}
     #discounts-widget .filters-bar{
       gap:8px !important;
+      padding:10px !important;
+      border-radius:14px;
     }
     #discounts-widget .filters-bar input[type="text"]{
       max-width:100% !important;
       width:100% !important;
+      min-width:0;
     }
     #discounts-widget .filters-bar label{
       font-size:13px;
@@ -925,6 +989,10 @@
     #lightbox-overlay .lb-side{padding:14px}
     #lightbox-overlay .lb-side h3{font-size:1.08rem}
     #lightbox-overlay .sale-countdown__num{font-size:1rem}
+  }
+  @media (min-width:900px){
+    /* Убрали лишние стрелки переключения карточек в открытой карточке на десктопе. */
+    #lightbox-overlay .lightbox-nav{display:none !important;}
   }
 
   /* Recommendations under opened card */
