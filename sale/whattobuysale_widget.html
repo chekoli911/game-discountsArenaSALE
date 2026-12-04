@@ -403,6 +403,8 @@
     max-width: none;
     overflow: auto;
     -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
+    overscroll-behavior: contain;
     justify-content: flex-start;
   }
   #lightbox-overlay .lb-pd{
@@ -628,6 +630,8 @@
       height:100%;
       overflow:auto;
       -webkit-overflow-scrolling:touch;
+      touch-action:pan-y;
+      overscroll-behavior:contain;
     }
     #lightbox-overlay .lb-pd{
       width:100%;
@@ -2581,46 +2585,21 @@ function bootWhattobuysale() {
     hideRandomOrderPrompt();
   });
 
-  const isMobileLightbox = () => window.matchMedia("(max-width: 768px)").matches;
+  // Vertical swipe must NEVER switch cards (TikTok-style). Touch = scroll the open card.
+  // Card switching stays on ← → buttons only.
   overlay.addEventListener("touchstart", (e) => {
     if (!overlay.classList.contains("is-open") || !e.touches.length) return;
-    // Mobile: allow natural scroll inside the open card (no TikTok-style next-game swipe).
-    if (isMobileLightbox()) return;
     touchStartY = e.touches[0].clientY;
     touchStartX = e.touches[0].clientX;
-    slideEl.classList.add("dragging");
-    slideEl.style.transition = "none";
   }, { passive: true });
   overlay.addEventListener("touchmove", (e) => {
     if (!overlay.classList.contains("is-open") || !e.touches.length) return;
-    if (isMobileLightbox()) return;
     const deltaY = e.touches[0].clientY - touchStartY;
     const deltaX = e.touches[0].clientX - touchStartX;
-    if (Math.abs(deltaY) > SWIPE_NAV_HIDE_THRESHOLD) {
-      prevBtn.classList.add("hidden-by-swipe");
-      nextBtn.classList.add("hidden-by-swipe");
-    }
-    slideEl.style.transform = `translateY(${deltaY}px)`;
-    if (Math.abs(deltaY) > Math.abs(deltaX) && Math.abs(deltaY) > 8) e.preventDefault();
-  }, { passive: false });
-  overlay.addEventListener("touchend", (e) => {
-    if (!overlay.classList.contains("is-open")) return;
-    if (isMobileLightbox()) return;
-    const deltaY = e.changedTouches[0].clientY - touchStartY;
-    if (Math.abs(deltaY) > SWIPE_THRESHOLD) {
-      lightboxSwipeTo(deltaY < 0 ? "next" : "prev");
-    } else {
-      slideEl.classList.remove("dragging");
-      slideEl.style.transition = "transform 0.35s ease-out";
-      slideEl.style.transform = "translateY(0)";
-      const onBack = () => {
-        slideEl.removeEventListener("transitionend", onBack);
-        slideEl.style.transition = "";
-        slideEl.style.transform = "";
-      };
-      slideEl.addEventListener("transitionend", onBack);
-    }
+    // If the gesture is mostly vertical, keep native scroll — do not translate the slide.
+    if (Math.abs(deltaY) >= Math.abs(deltaX)) return;
   }, { passive: true });
+  // No touchend → lightboxSwipeTo. Vertical swipe between games is disabled.
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeLightbox();
