@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-04T09:29:57Z",
-  "generated_at": "2026-12-04T09:32:53Z",
-  "count": 11609,
+  "catalog_id": "2026-12-04T10:13:42Z",
+  "generated_at": "2026-12-04T10:16:18Z",
+  "count": 11628,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-04T09:32:06Z",
+      "catalog_added_at": "2026-12-04T10:15:37Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-04T09:32:06Z",
+      "catalog_added_at": "2026-12-04T10:15:37Z",
       "rent_days": [
         1,
         7,
@@ -2874,6 +2874,143 @@
       "catalog_added_at": "2026-08-24T15:39:18Z"
     },
     {
+      "id": "coffee-plis-special-edition",
+      "slug": "coffee-plis-special-edition",
+      "sku": "rent-coffee-plis-special-edition",
+      "title": "Coffee Plis Special Edition PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Симулятор, Казуальная",
+      "categories": [],
+      "publisher": "Cube Games",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "04.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/8b2bcafd93a747f3f07580292971e3cacb5efe002ea3bb7c.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/a8d8337b6887b3da18d63f5561c0981cdec52c2451e878c7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/887b65bb09daf937e6b04ebeffc74ef735b85f3badf37652.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/c42ef375caabfdb75c9ed23810a846bfc3f0135fea6febae.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/ff98e1ed0e723175673f3f4f51b31544874d34435e350487.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/41b378b74f07d3ec44bea88eac382251b1c174e64a753532.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/ae8e94876ae9aead35cd3e5f7c087340ee7869baff243b9e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/53fe745593044884cdeb113990060810e68a67e082a95e44.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/40d5481973c7c6d7582c739632b121e6c3ec3699860ca910.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019124",
+      "description": "Классический «кофе-плаз» получил обновку в особом формате! В этой версии от Studio Ghibli вы увидите, как обычные жители Токёка находят себе друзей и новые увлечения, чтобы согреть души.\n\nИграть можно только с контроллером PlayStation 5 - это тот самый полноразмерный палочка-желеzo, которая позволяет почувствовать магию игры на максимум.\n\nПлюс ко всему, внутри уже есть все DLC из оригинала: «Урок по рисованию», «Знакомство с Аю» и даже «Курортная история». Всё готово к погружению.",
+      "seo_title": "Coffee Plis Special Edition PS5 аренда игры",
+      "seo_descr": "Аренда Coffee Plis Special Edition PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:36:55Z"
+    },
+    {
+      "id": "batya-in-the-building-10-years-later",
+      "slug": "batya-in-the-building-10-years-later",
+      "sku": "rent-batya-in-the-building-10-years-later",
+      "title": "Batya in the Building: 10 Years Later PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение, Quiz, Головоломка",
+      "categories": [],
+      "publisher": "Volkov Konstantin Sergeevich",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "04.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2314/9d3708ccc6f429d0eb82db4ffd63f0d3d32cc2eda27581c6.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0617/5b93144e5e5fda4444159c445ca0b876232429e82fface24.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0617/47923ed44a5d39523dd62a1fb4410343938fe5e5abcedf30.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0617/97cee87bdfa6888926eb7b393a472de015501cfdff4ec903.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0617/b52bd1083cbec2fe631ab123e2b922801fa017fb14c30dff.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0617/997a5e5f1089da19554f2b9802a5c857f86d1e73d72fbb38.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0617/bf38cc9d4c70327086d208336bdb975129f7842b39eb18fb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0617/33c9f933ce6a2281e9e50fb16c9f7ce44d2ee2d51e18bb91.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020603",
+      "description": "Батя в здании: через 10 лет уже классика. Эта сатира на быт советского жилья стала настоящим хитом, когда она вышла на PlayStation 5. Игра сохраняет ту же безумную энергию оригинала и добавляет современный геймплей, который приятно удивит даже фанатов первой части.\n\nВас ждет динамичный квест в духе комиксов с юмористическими отсылками ко времени. Команда друзей Бати отправится на поиски пропавшей бабушки по дому-лабиринту, где каждый этаж - это новый вызов и очередная шутка над реалиями нашей жизни.\n\nНастоящее время для этой истории уже наступило. Если вы любите динамичный квест с добрым смыслом и отличной графикой на консоли нового поколения, то Batya in the Building: 10 Years Later стоит взять прямо сейчас.",
+      "seo_title": "Batya in the Building: 10 Years Later PS5 аренда игры",
+      "seo_descr": "Аренда Batya in the Building: 10 Years Later PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:34:53Z"
+    },
+    {
       "id": "zombie-war",
       "slug": "zombie-war",
       "sku": "rent-zombie-war",
@@ -3079,6 +3216,204 @@
       "catalog_added_at": "2026-12-03T10:41:02Z"
     },
     {
+      "id": "w-a-r-p",
+      "slug": "w-a-r-p",
+      "sku": "rent-w-a-r-p",
+      "title": "W.A.R.P. PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен, Аркада",
+      "categories": [],
+      "publisher": "7 RAVEN STUDIOS CO. LTD.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 3.08,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202212/2902/JLytX2pIwVdVPXYJD1YgUZox.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202212/2902/LzAgidcrv10hTDO6fQZOlEOy.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202212/2902/Dmw4V5aR7VbGXrlFLd6YciEJ.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202212/2902/zJr8tYPANXzHQXo9MQa3FWZK.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202212/2902/gJQAavlvB2bqu0NOBengxzAz.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202212/2902/psPe86rKU1LTFSBx9lRvl45F.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10007468",
+      "description": "Вот и оно - W.A.R.P. для PlayStation 5. Это не просто игра, а настоящий экшн-блиц с динамичными боями, где каждый удар отзывается по экрану, будто ты сам вживую. Идеально тем, кто любит активную борьбу и не хочет возиться с унылыми платформерами.",
+      "seo_title": "W.A.R.P. PS5 аренда игры",
+      "seo_descr": "Аренда W.A.R.P. PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:39:30Z"
+    },
+    {
+      "id": "tuesday-morning",
+      "slug": "tuesday-morning",
+      "sku": "rent-tuesday-morning",
+      "title": "TUESDAY MORNING。 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "Fears Ahead Studios",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 3.67,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2316/d1f332541be93cfbbd855689b5250201e1489add0b8be9e9.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2512/16b3df05828db234a3418ae8293b1da94b3e3c93f7fbefd5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2512/653731f042902e0cb4b4d385a872dd321bc19051d90839f2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2711/dcf0ad074951f12e83b9e6d9f4e9d7ed65d543053dc63c86.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2711/94adab162a14ad8fa5975a69fa2e5e003cfd6d391f56ca6b.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021367",
+      "description": "Представь: ты просыпаешься в понедельник утром, а не в пятницу вечером. Включаешь консоль, и сразу начинается этот хлесткий ритм.\n\nУже через пару минут ты находитесь в самом эпицентре битвы - в центре мегаполиса, где за тобой гонится полиция.\n\nТвоя задача проста: собрать как можно больше денег, чтобы купить машину для погони. А главное - не потерять контроль над ситуацией.\n\nНужно ли тебе такое начало недели?",
+      "seo_title": "TUESDAY MORNING。 PS5 аренда игры",
+      "seo_descr": "Аренда TUESDAY MORNING。 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:39:14Z"
+    },
+    {
+      "id": "traumabox",
+      "slug": "traumabox",
+      "sku": "rent-traumabox",
+      "title": "TRAUMABOX PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Шутер, Симулятор",
+      "categories": [],
+      "publisher": "GLACIER LTD",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2411/f5bddc6d4570c682498cf5012f54d4af0c45d272e97dd965.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2321/3becdb71a31bda62d1be7a5f90bfd2699bd676d6a1f4aef1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2408/106220425de8678341e7ec63704a4d31f0ff1cb3f1a119f5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2321/bb1fb8e248d4ebc939503eb35e3ed8c20d45dbd957f60a70.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2408/364fb7108e66eebc3474d673c6915eb3824f70a27032f26e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2321/dfeeeea346f7787f6e06c0f085911e68eaa6ee5d91dd2379.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2321/cc52b89c47d3e4042e4b2ec8bc37006bb74e561f12697aae.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021326",
+      "description": "Погнали в путешествие к границам сна с TraumaBox на PS5! Это игра-головоломка, где тебе предстоит пройти через кошмары и найти выход из бесконечного подземелья.\n\nВсё строится на классической механике «нажми кнопку для прохода», но здесь каждый поворот может стать ловушкой или привести к смерти героя. Твоя задача - не просто выжить, а собрать все ключи и выбраться из этой логично-смешной психоделической рутины.\n\nПодготовься к напряжённым головоломкам, неожиданным поворотам сюжета и уникальной атмосфере, которая затянет с головой.",
+      "seo_title": "TRAUMABOX PS5 аренда игры",
+      "seo_descr": "Аренда TRAUMABOX PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:38:55Z"
+    },
+    {
       "id": "thief-the-dark-project-remastered",
       "slug": "thief-the-dark-project-remastered",
       "sku": "rent-thief-the-dark-project-remastered",
@@ -3217,6 +3552,74 @@
       "catalog_added_at": "2026-11-22T00:17:43Z"
     },
     {
+      "id": "the-skylia-prophecy",
+      "slug": "the-skylia-prophecy",
+      "sku": "rent-the-skylia-prophecy",
+      "title": "The Skylia Prophecy PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Приключение, Экшен",
+      "categories": [],
+      "publisher": "7 RAVEN STUDIOS CO. LTD.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 3.17,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202101/1811/DrRCW0KYbSyS6wmoLkh1nW6t.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202101/1811/hdA3cMazIZOo4YHDtrkPXo89.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202101/1811/reVW0OcwTG5UEP5PNNfK3g97.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202101/1811/mfRnV521HimjFi8BxY5lspZx.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202101/1811/2cFShJxCb7uKDkWfZOpQNLjS.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202101/1811/Tq3pL7orw5XexFonPHU0Cd9h.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202101/1811/dSszx3pcpmLU3cHV2cgdI5p6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202101/1811/C6M2t4Js51WUDvAJCBKXqAQT.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10002459",
+      "description": "The Skylia Prophecy на PlayStation 5 ждет тебя в этой мрачной истории о битве между светом и тьмой, где судьба всего мира висит на волоске.\n\nГлавная героиня - одержимая пророчествами женщина, которая должна выбрать цену за свою жизнь ради спасения человечества от древнего зла, которое сгустило туман над небесами.\n\nЭто не просто экшен, а глубокая драма в атмосфере мрачной фэнтези-апокалипсиса, где каждое решение стоит очень дорого и может изменить ход истории навсегда.",
+      "seo_title": "The Skylia Prophecy PS5 аренда игры",
+      "seo_descr": "Аренда The Skylia Prophecy PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:38:33Z"
+    },
+    {
       "id": "space-mechanic-simulator",
       "slug": "space-mechanic-simulator",
       "sku": "rent-space-mechanic-simulator",
@@ -3284,6 +3687,279 @@
       "seo_descr": "Аренда Space Mechanic Simulator PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-03T17:29:02Z"
+    },
+    {
+      "id": "sort-them-cars-sorting-simulator",
+      "slug": "sort-them-cars-sorting-simulator",
+      "sku": "rent-sort-them-cars-sorting-simulator",
+      "title": "Sort Them Cars: Sorting Simulator PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Казуальная, Simulator, Головоломка",
+      "categories": [],
+      "publisher": "Q&A Sp. z o.o.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2418/71243e77dabee9152a2acd9fcc4a4432d1ec5cfe9e59602b.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2418/7b476f951afe6df54af4b1b203c300d949fbf0c3237c7ef7.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2418/e2c90c92ec76b892989ee68bc1e4c1617ea09b59fc89f4c2.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2418/b6be1c7c5f8d6330c0c1415d59f1198e9777222e38a2dec0.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2418/57b45869bea5c04a19fe2c54d663b885489d2c15278b6ad7.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2418/a32d0b4d5d512fff0a0e303d7f64a87b2c6fe0acfe90c913.jpeg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021503",
+      "description": "Сортировка машин на PlayStation стала настоящей развлекательной классикой! Это не просто простая игра, а уникальный симулятор, где тебе предстоит упорядочить потоки автомобилей разных цветов и размеров.\n\nТы управляешь конвейером, в который едут сотни машин с каждой стороны - от минивэнов до огромных грузовиков. Главная задача: не пропустить ни одной машины и отправить их все на свою очередь через узкую горловину сортировочного комплекса.\n\nБезумные скорости, хаос в потоке и постоянное давление от новых прибывающих машин делают этот процесс настоящим вызовом. Разбери потоки, развивай стратегию и преврати эту безумную гонку в идеально отсортированный порядок!",
+      "seo_title": "Sort Them Cars: Sorting Simulator PS5 аренда игры",
+      "seo_descr": "Аренда Sort Them Cars: Sorting Simulator PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:38:16Z"
+    },
+    {
+      "id": "sombras-negative-frames",
+      "slug": "sombras-negative-frames",
+      "sku": "rent-sombras-negative-frames",
+      "title": "SOMBRAS: negative frames PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Хоррор, Приключение",
+      "categories": [],
+      "publisher": "Entalto Games SL",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 3.7,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1613/00a619407cdaf91b608ba511f34e1e6a61288635651a1e9a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1613/29c081b5e8cc3d1a7c79c4172bf48a270a90acc4dc7075d3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1613/9027ed2e7ff167a3b8c5bdb03b0ca66bb1f7b5ff30672224.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1613/b690cd1b1820291090b39fa363aec24d3bbec108254c6e49.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1613/dcbac3e7937954cf964dd0f1fcec05373bde383a4495286a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1613/6d822d78676975fd14d83e1df55f80fb5754b5efb1c3a44e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1613/d1425304fd30462991a1bb007663a316383c7fa7ec36ce03.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1613/937e82184a838ddf0be10402c8dc618ba5460ac926e4de2a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1613/0289daac4df8f730e707b485c7a381eba67da5e61e807132.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019862",
+      "description": "В игре SOMBRAS ты живешь в мире, где тени живут своей жизнью. Сильный контраст света и мрака создает атмосферу ночного города, готового заснуть.\n\nСюжет развивается через короткие эпизоды, каждый из которых раскрывает свою тайну. Игра предлагает непростой выбор: что ты сделаешь, когда увидишь то, что видел только ты?",
+      "seo_title": "SOMBRAS: negative frames PS5 аренда игры",
+      "seo_descr": "Аренда SOMBRAS: negative frames PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:38:05Z"
+    },
+    {
+      "id": "santa-s-quest",
+      "slug": "santa-s-quest",
+      "sku": "rent-santa-s-quest",
+      "title": "Santa s Quest PS4",
+      "platform": "PS4",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "THOMAS CLAUS UND FRANK MENZEL",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 1.0,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2214/e12515d5bcdd7c3c7f8dd833461877b864307d71cd69dc0f.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2214/b015fb4d4906029d4dd2351b745e60a0ee60502dd3659444.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2214/444b2a144a531baa5ea63f4ac1cdb2ed612cd000a51e13a7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2214/74719fcf8e63665dd63a008894b0e6908619f5907b6f43c5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2214/c89e3ecd0a8736b18d0ed259d7a47a30e30f8c41e7add048.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2214/c47bb3ebff73ffa72d4a3bf3eb900eab3d747de086d1d31b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2214/5e60b595dae46349a41dac12aa4f541238ce9afcf27a74bd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2214/d60332fc4ba94c91080f165b555df62815cf1dcf8c81522a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2214/066edf1e979d7750e9a491ccc3249595ed58309be6532ffb.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021315",
+      "description": "Классическая рождественская сказка в интерактивном формате для всей семьи! В «Санта-квест» ты сможешь самостоятельно собрать и отправить подарки всем обитателям волшебной деревни, пока Санта готовится к своему летнему отдыху.\n\nИгра полностью адаптирована под приставку PlayStation 4, с удобными элементами управления, которыми легко справятся даже дети. Это отличный способ провести вечер вместе: собрать пазл-головоломку и отправить посылки в ритме веселой музыки.",
+      "seo_title": "Santa s Quest PS4 аренда игры",
+      "seo_descr": "Аренда Santa s Quest PS4 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:37:48Z"
+    },
+    {
+      "id": "rusty-spout-rescue-adventure",
+      "slug": "rusty-spout-rescue-adventure",
+      "sku": "rent-rusty-spout-rescue-adventure",
+      "title": "Rusty Spout Rescue Adventure PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Аркада, Головоломка",
+      "categories": [],
+      "publisher": "7 RAVEN STUDIOS CO. LTD.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 3.12,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1716/rjzWGo1iTtpIv8vZor7nwHr0.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202009/1716/PrqpWeLjgihu7KPbgeg2HgCM.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202009/1716/6qCsXUZiNIiYDiydPXVqnSVe.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202009/1716/egIhnFuELeNjt2RryEiLNNZv.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202009/1716/V3ZTAWiTEOLHqgVWpIlwP9iC.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202009/1716/luQTzB9cznE7HmM8450A1rI5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202009/1716/1ugqTyCX5Iy42tvdsnZuZaZS.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202009/1716/M8CcLtW4ngIlknD7t8l8UrYl.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202009/1716/kgOfuElBewqQ14LGqgIMeVDd.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10001754",
+      "description": "Тысячи лет назад в густых тропиках островов Коралла жил неуклюжий рыцарь по имени Роджер. Его история стала легендой, которую передавали из уст в уста, но никто никогда не видел его живым.\n\nЧтобы узнать правду, вам предстоит отправиться на поиски легендарного Рыцаря Железной Дуги. В путешествии вы встретите самых необычных персонажей: от кожаной богини до древнего дракона и пирата с золотыми зубами.\n\nВам понадобятся не только меч и доспехи, но и смекалка. Решайте загадки, исследуйте тайны и решайте квесты, чтобы стать единственным человеком, кто когда-либо видел Роджера вживую.",
+      "seo_title": "Rusty Spout Rescue Adventure PS5 аренда игры",
+      "seo_descr": "Аренда Rusty Spout Rescue Adventure PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:37:29Z"
     },
     {
       "id": "quadrillion-carrots",
@@ -3493,6 +4169,75 @@
       "catalog_added_at": "2026-12-03T17:29:02Z"
     },
     {
+      "id": "larsgadiel",
+      "slug": "larsgadiel",
+      "sku": "rent-larsgadiel",
+      "title": "LarsGadiel PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен, Экшен, Приключение",
+      "categories": [],
+      "publisher": "COWCAT",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1517/715f8bde067fb37fed0122b2a6202b18cc734241a93a6d29.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0610/d69a63f38508efa2fa33055672b9c5b75b482c61ca7de017.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0610/901da979c46c1417d14c86070d422ba832b730bc0c092316.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0610/1d423365fda470cd95d5bfb4d93a2898c676c33c2838f75f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0610/40b91cfbdca2fc144721bfac5a4e0dbd9a0b1f1734375f74.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0610/6ea6e4b0fcd3a0ac4db646b30098d5ab4e779e430b6b80af.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0610/2071b5798b9bd853ff0916b7e4fadc486af8b4841d390ca0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0610/1f96992324d9676c3f551365a315c9143bc751b87a5dc26a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1517/970a79edff8efcd56c8969d500e13a6e3eef200efc774db1.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021113",
+      "description": "Ларс Гадель с огромным энтузиазмом на твою PlayStation! Это не просто игра, это настоящий шедевр от создателей «Героя» и «Детектива в одном флаконе».\n\nЗдесь твоя любимая героиня Нина и её брат Максим - живые люди со своей историей. Сюжет разворачивается динамично: от глубоких диалогов до напряженных боевых сцен, где каждый выбор имеет значение.\n\nПогрузись в атмосферу 80-х, поиграй в легендарную игру и стань частью этой уникальной истории вместе с Ларсом!",
+      "seo_title": "LarsGadiel PS4/PS5 аренда игры",
+      "seo_descr": "Аренда LarsGadiel PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:37:13Z"
+    },
+    {
       "id": "freestyle-football-2",
       "slug": "freestyle-football-2",
       "sku": "rent-freestyle-football-2",
@@ -3630,6 +4375,277 @@
       "catalog_added_at": "2026-12-03T05:28:47Z"
     },
     {
+      "id": "breath-of-life",
+      "slug": "breath-of-life",
+      "sku": "rent-breath-of-life",
+      "title": "Breath of Life PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Ролевая игра, Экшен",
+      "categories": [],
+      "publisher": "Sometimes You",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 1.67,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/5d995790d7c0b981b68faef9120d336c2e7772a2f7642dae.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/b8276200e01791c42cf7d00ecef3fff2a44f1320c6bdc156.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/da0da44ece998c1fc963004a0f0199c96abf60314347e855.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/c27d27f14e30c89ef84ca57f92ec1e181b2ff42995e200e6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/41488a07253025f1a31caafa16ba693ed5458ffa757553f2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/0d11164f5cdd98bfdf5aa23bbf48c1380effd3dbd8d7ad65.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/f665606561c6c84d7d5472c7428a03d08b23e42446517aba.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/3f873281f4ff613564a980cff679d9ce3c7e6eb8748f710d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/02161906c5393ff2516337cadb4bdc344c3797d00a593eea.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019173",
+      "description": "Вдохни жизнь в свои приключения с новой игрой на PlayStation 5! «Breath of Life» приглашает погрузиться в уникальный мир, где каждый шаг наполнен магией и неожиданными сюрпризами. Здесь вы сможете создавать собственных существ, управляя их дыханием для получения новых способностей - это настоящая головоломка, которая заставляет мозг работать на износ.\n\nОткройте для себя глубокий сюжет и завораживающую графику, созданную специально для консоли нового поколения. Игра предлагает не просто развлекательный контент, а уникальный опыт взаимодействия с миром, где каждое действие имеет значение, а атмосфера затягивает с самого начала.",
+      "seo_title": "Breath of Life PS5 аренда игры",
+      "seo_descr": "Аренда Breath of Life PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:36:40Z"
+    },
+    {
+      "id": "bot-vinnik-chess",
+      "slug": "bot-vinnik-chess",
+      "sku": "rent-bot-vinnik-chess",
+      "title": "BOT.vinnik Chess PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "Cavylabs, LLC",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0923/914a356b4f418c93d97ccdd92d9d213d816b0334256f3a93.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1001/5f143d1cc96d1c0940fba7c8491abe0b70ad9365e0d257dd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1001/e2f7f3eebdf41d631c80f78b578c78e435fd615a3aa38579.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1001/9170c2b1021b03d84789eb4cc93a6fd5a24e082d43840d17.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1001/c4860ee74b568cc169a1610e318a8516b00d6b5c385b9c54.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1001/97e7b0b22f5b523dc96b1bc5bab6515405872a56361eaff5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1001/fa15c993382a9abb4497dea180b5a91fa6d9cd80309ad13e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1001/f725487e3d5d2c163e55986fc95368b8578d95e85f6271c1.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020543",
+      "description": "Представляю вам Bot.vinnik Chess на PlayStation 5! Это уникальная интеллектуальная игра от легендарного чат-бота Бота Винника.\n\nВам предстоит погрузиться в глубокий шахматный мир, где каждая фигура - это не просто камень, а сложный алгоритм и тонкая стратегия. Игра создана для тех, кто любит не только побеждать соперника, но и постоянно совершенствовать свой ум.\n\nУдивительная интеграция с PlayStation 5 делает процесс игры еще удобнее: комфортное управление через джойстик и мгновенный анализ ходов делают шахматы доступными каждому, независимо от уровня подготовки.",
+      "seo_title": "BOT.vinnik Chess PS5 аренда игры",
+      "seo_descr": "Аренда BOT.vinnik Chess PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:35:45Z"
+    },
+    {
+      "id": "bot-vinnik-chess-3",
+      "slug": "bot-vinnik-chess-3",
+      "sku": "rent-bot-vinnik-chess-3",
+      "title": "BOT.vinnik Chess 3 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "Cavylabs, LLC",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1003/e5d424ab4900bc4854ae1a75f7ec587cc04f8f8a4665d33a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/1e315d1d2575e7e1a5728498e798d1a57c5cd72832f3b5ab.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/8013cbd5a709d518e6171274668696c670159f1a7065e112.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/4af719253d8ee0be59cd6e5673015c4b893d449437ff8eee.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/7390d01897cd5d1ce93a5a23dc4cbfe38ab88f7fbd834b58.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/eecbb2389a46637cfc8a40870557cd1486b0afb5c8d72ceb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/41f43f1cc6bdb9f68ecd811a82ab5f05266622579e113464.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020949",
+      "description": "Привет! Хотел бы поиграть в классический шашки на PlayStation, но у меня не хватает времени и места? Вот что тебе нужно.\n\nЭто не просто игра с друзьями, а настоящая энциклопедия шахматная битва от создателей легендарного BOT Chess. Здесь собраны тысячи уровней сложности для тех, кто любит поспорить в одиночку.\n\nВключи игру - ты сразу попадешь в атмосферу старого компьютера из 90-х с его уникальным шрифтом и звуковыми эффектами. Отличный способ провести время, пока ты отдыхаешь или ждешь кого-то.",
+      "seo_title": "BOT.vinnik Chess 3 PS5 аренда игры",
+      "seo_descr": "Аренда BOT.vinnik Chess 3 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:36:23Z"
+    },
+    {
+      "id": "bot-vinnik-chess-2",
+      "slug": "bot-vinnik-chess-2",
+      "sku": "rent-bot-vinnik-chess-2",
+      "title": "BOT.vinnik Chess 2 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "Cavylabs, LLC",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1002/38e176aad31e9ec34c7131ca3d53c6bbb134e62e0a9d045e.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1002/ff1d14657e084c42de07825736f4b4ea336a39d01aa721da.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1002/af0b4cb4283d5fdf04ea464686b5a4a4980ac1ba09c60b60.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1002/53b52a623902047e39eac478923d47b750b0831bc330854b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1002/ac97d04af553b7c3d3140494274cec4ed08316cd13385925.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1002/531ff20317763935af3d6771c66971cea9468806c12e423d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1002/0d41cfecd39d20cf446e299f1385c31a68fc02a60c193daf.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020948",
+      "description": "Привет! Разбираемся с шахматами на PlayStation 5 в стиле будущего. Игра от создателей культового BOT Chess, но теперь с полностью новым геймплеем и новыми правилами.\n\nЗабудь про скучные доски и бумажки - здесь всё по-новому. В BOT.vinnik Chess 2 ты сможешь играть как за человека или за искусственного интеллекта, а в новом режиме даже поиграть с самим собой одновременно на двух консолях.\n\nКто сказал, что шахматы должны быть монотонными? Добавили живых персонажей, интерактивную графику и кучу фишек для настоящего веселья и интеллектуальной битвы.",
+      "seo_title": "BOT.vinnik Chess 2 PS5 аренда игры",
+      "seo_descr": "Аренда BOT.vinnik Chess 2 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:36:01Z"
+    },
+    {
       "id": "bloodrush-undying-wish",
       "slug": "bloodrush-undying-wish",
       "sku": "rent-bloodrush-undying-wish",
@@ -3695,6 +4711,280 @@
       "seo_descr": "Аренда BloodRush: Undying Wish PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-03T17:29:02Z"
+    },
+    {
+      "id": "block-jam",
+      "slug": "block-jam",
+      "sku": "rent-block-jam",
+      "title": "Block Jam PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Головоломка, Казуальная, Brain Training",
+      "categories": [],
+      "publisher": "QUBICGAMES SP. Z O.O.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 4.21,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1813/e8bd903e180458e0e973238665f13b44df214d81e1681392.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1813/a019c3c45ba8aee7569d171940e0aa61a5f17474e9ba6092.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1813/9ccb5bcd384a6d22115c2d7ce3958bfbeadfcf775378e353.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1813/c7bfa21aba0a24e1db824a847f2b38e150d33a5c35f45198.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1813/4b4932ed01fc072ca29a792dfeb76dccbdd8bda4e550d913.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1813/71dc2aa0dae88990397b34aa83702546de225ffe88072e5e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1813/78893809e05f019f18c09210da5a7a4bc15f97ca414c3974.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020622",
+      "description": "Дырка в стене? Или просто желание погонять на скорость? Block Jam на PlayStation - это тот самый динамичный кайф, когда ты стоишь на одной ноге и пытаешься перевернуть гигантскую бетонную плитку. Тут нет сложных головоломок, только чистая реакция: быстро брось блок, он ударит в стену и отлетит в другую сторону - задача выполнена.\n\nИдеально для тех, кто любит резвые гонки с элементами уклонения и хаоса. Игра прокачивает навык предугадывания траектории, потому что плитку нужно не просто бросать, а заставлять лететь туда, где она тебе нужна.\n\nНебольшая физика, веселые звуки и постоянное чувство опасности - этот проект точно запомнится. Берите для вечерней сессии или чтобы разогнаться в выходные вместе с друзьями.",
+      "seo_title": "Block Jam PS5 аренда игры",
+      "seo_descr": "Аренда Block Jam PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:35:25Z"
+    },
+    {
+      "id": "bleeding-nightmare",
+      "slug": "bleeding-nightmare",
+      "sku": "rent-bleeding-nightmare",
+      "title": "Bleeding Nightmare PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "GRIMTALIN SRL",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/26fc9ab6076049fc0c7aa941e1a34c718d1f3b3212497b13.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/ce8a8f8d074ca9724a51805e267d57f5fb475c0a097b634c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/1b54bd7f342aea48855ecc9013eb076fa640a1402b03dc3b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/02eeb5df9c8e345c47c3881f1d2a4636ab423aae6b45230e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/e81f0c097d3c1a3aa63f35ba503d353e1e930e3788d32ebd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/3a313673fe8411bdaa4f9fa25a3a7573027adf7127851465.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/1058d16dbc267649d974ccf73c0fb010dedcf9b6a543268e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/384216af45d241e2383918633cba2284427674bac58c7f3e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/620b3de327537f1be74b76f8e9d9db76fd76b39859f27efb.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020809",
+      "description": "Представь себе хоррор-игры, где ты не просто бежишь от монстров, а полностью погружаешься в их кошмар. Здесь ты - потерявшийся парень в заброшенной больнице, и враги могут быть как зомби, так и обычными людьми, которые вдруг превратились в чудовищ.\n\nАтмосфера здесь давит на психику, а механика требует от тебя не только реакции, но и смекалки, чтобы сбежать из замкнутых коридоров без ранений. Это игра для тех, кто любит напряженные моменты и настоящий страх.",
+      "seo_title": "Bleeding Nightmare PS5 аренда игры",
+      "seo_descr": "Аренда Bleeding Nightmare PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:35:11Z"
+    },
+    {
+      "id": "air-gun-shooter",
+      "slug": "air-gun-shooter",
+      "sku": "rent-air-gun-shooter",
+      "title": "Air Gun Shooter PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Шутер",
+      "categories": [],
+      "publisher": "Benoit Varasse trading as Pix Arts",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2101/a631908f51c8162b037eba40c308029f126fffc20317af27.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2101/74fbf09d8c560142fe2bf3b599e6977d66d04db4e2560d37.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2101/311c7eb546cdfa0c8b0147c767f5752984097840128300e6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2101/b4b8aa94a88ac4a7085fab54a3e08f415add7f1d2dd9ce19.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2101/0113ee43d3a3a61e9c0f994907f0371d468b136451e5fcfc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2101/7c7df5a2d9bb64990a717622bb2a75e2f647b6da5b44fc41.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2101/d09189f4073ead03fe5a0781f67dfbf4f8fab790b67ef029.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2101/b49f930b52278194dc718b2c690cff048d4f18b6039766b1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2101/a08ca8b01b0617262779e7770b79758b100c6f4001c2cee1.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021620",
+      "description": "Взрывная динамичная шутер от первого лица с видом сверху.\n\nЗдесь каждый выстрел имеет значение - будь то точное попадание в цель или красивая раскидка пуль по врагам.\n\nМинимум сложной стрельбы, максимум веселья и захватывающих боев.",
+      "seo_title": "Air Gun Shooter PS5 аренда игры",
+      "seo_descr": "Аренда Air Gun Shooter PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:34:43Z"
+    },
+    {
+      "id": "aeterna-lucis",
+      "slug": "aeterna-lucis",
+      "sku": "rent-aeterna-lucis",
+      "title": "Aeterna Lucis PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение, Экшен",
+      "categories": [],
+      "publisher": "Aeternum Game Studios S.L",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.2,
+      "release_date": "03.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0311/c54c0ab45e0ff59fe318f763c11c05e1cf6adca590c865dc.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2618/7faaf982e0c8c93470f8c6178cbd505eca705f25bafb2306.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2618/d2cf3aad55b73c50edd647a8ab534bba73ac3a005a1de351.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2618/1eab1a468b6ed6f678d9f9d939aaf3609f2cc41f10026512.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2618/a35e2a4ec2fde866a921646194fb28b7f01c04a15d248a7d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2618/6751f56168a7345bc59dc8a7715b072a5f48185a738f6233.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2618/9c48693938cca0c358282c1c86e364bf65f827386ac6d941.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2618/fb08ad32001f6ad22103adb47c1c533c7d50f5bc0cb42e72.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2618/7213b09ff623009f6dbe47e6e0dd9412a1773bd7e66b3f59.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10009959",
+      "description": "В Аетерна Лусис заходит солнце, но оно не просто светит - оно творит чудеса. Каждый луч разбивается на сотни искр и превращается в живого дракона, который может как поджигать леса, так и целовать небо.\n\nЭто динамичная RPG для PlayStation 5, где каждый выстрел меняет реальность вокруг себя. Оружие излучает свет, создавая невероятные визуальные эффекты, а сюжет захватывает с первых минут.",
+      "seo_title": "Aeterna Lucis PS5 аренда игры",
+      "seo_descr": "Аренда Aeterna Lucis PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-04T09:34:24Z"
     },
     {
       "id": "thysiastery",
