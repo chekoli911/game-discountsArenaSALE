@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T02:06:23Z",
-  "server_time_utc": "2026-12-04T02:06:23Z",
+  "updated_at": "2026-12-05T02:03:05Z",
+  "server_time_utc": "2026-12-05T02:03:05Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-05T02:00:00Z",
-  "expires_at": "2026-12-05T02:00:00Z",
+  "next_rotation_at": "2026-12-06T02:00:00Z",
+  "expires_at": "2026-12-06T02:00:00Z",
   "prices_p2": {
     "7": 100,
     "14": 100,
@@ -21,10 +21,62 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-05T02:00:00Z"
+    "next_rotation_at": "2026-12-06T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "marathon-standard-edition-ps5-navsegda",
+      "title": "Marathon Standard Edition PS5 НАВСЕГДА",
+      "description": "Пришло время забыть об очередах и ждать скидок - теперь «Тау-Кита IV» в стандартном издании можно купить навсегда. Это версия с безлимитным доступом: играете когда угодно, а главное - можете удалить или скачать игру в любой момент без лишних вопросов.\n\nУправление работает по принципу «засчитал - забыл». Втянитесь в мрачный мир от создателей Halo и Destiny на заброшенной колонии Тау-Кита IV. Здесь сменяются напряженная разведка в одиночку или с отрядом и молниеносные PvP-перестрелки, где каждый патрон на счету.\n\nВыжившие получают бонусы: сезонный уровень силы, уникальные украшения за достижения и возможность создавать еще мощнее билды из добычи. Затем снова ставьте все на карту ради новых ценных наград в следующем забеге - пока не распродается.",
+      "image_url": "https://static.tildacdn.com/stor3136-3436-4535-b262-393662356165/0cb53c4c5bfc4180bda32b57c475b27a.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/4b20a430a88d929037c030f704cabb7a6ec7a4a924b793b1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/b8dd35fe8413c0e8de86dc003cadf5736a22f09d4b634c8f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/195d9c67dc2eeb659872bd7b98199e2657afd9f0a2767ac0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/d0cad4d6ed7c3b8ea118831e1ee0dc164cc0ccc6b3d43326.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/41267d8311ee650eb87a009578c73d9f09566de706676e8d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/50bf06303eb24c53bc0c9b7366e0e06fb9ed882af02ebf0f.jpg"
+      ],
+      "release_date": "5/3/2026",
+      "publisher": "BUNGIE INC.",
+      "platforms": "PS5",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.54,
+      "store_url": "https://store.playstation.com/en-tr/concept/10008864",
+      "tilda_uid": "451907658242",
+      "sku": "",
+      "external_id": "rtZJbAlaO9eV648BvVK0",
+      "url": "http://arenapsgm.ru/p2p3/tproduct/451907658242-marathon-standard-edition-ps5",
+      "expires_at": "2026-12-06T02:00:00Z",
+      "published_at": "2026-12-05T02:03:05Z",
+      "prices": {
+        "p2": {
+          "7": 100,
+          "14": 100,
+          "21": 100,
+          "28": 100
+        },
+        "p3": {
+          "7": 200,
+          "14": 200,
+          "21": 200,
+          "28": 200
+        }
+      },
+      "prices_p2": {
+        "7": 100,
+        "14": 100,
+        "21": 100,
+        "28": 100
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Вечером можно забыть про очереди и ждать скидок - теперь «Тау-Кита IV» в стандартном издании куплено навсегда с безлимитным доступом, а игру всегда можно убрать или скачать без лишних вопросов.\n\nЖивите мрачной жизнью на заброшенной колонии: от напряженной разведки до молниеносных PvP-перестрелок, где каждый патрон на счету, а выжившие получают бонусы и…"
+    }
+  ],
+  "history": [
     {
       "slug": "battlefront-1-ps4-ps5",
       "title": "Battlefront 1 PS4/PS5",
@@ -48,34 +100,31 @@
       "sku": "",
       "external_id": "D54Xy5JY3HH1nOMfthnp",
       "url": "http://arenapsgm.ru/tproduct/881613135482-battlefront-1-ps4-ps5",
-      "expires_at": "2026-12-05T02:00:00Z",
       "published_at": "2026-12-04T02:06:23Z",
       "prices": {
         "p2": {
-          "7": 100,
-          "14": 100,
-          "21": 100,
-          "28": 100
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 200,
-          "14": 200,
-          "21": 200,
-          "28": 200
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 100,
-        "14": 100,
-        "21": 100,
-        "28": 100
+        "7": 250,
+        "14": 400,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "Игра дня: Battlefield 1 и Star Wars Battlefront ждут вас с новыми кампаниями.\n\nВо время войны Первой мировой почувствуйте напряжение первых дней битв, а в ЗВЕЗДНЫХ ВОЙНАХ пройдите легендарные миссии от шествия на Хот до спидербайков на Эндоре."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "trek-to-yomi-ps4-ps5",
       "title": "Trek to Yomi PS4/PS5",
@@ -2983,55 +3032,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Фрей - нью-йоркская девушка, которая внезапно попала в жестокий и прекрасный мир Атии и должна вернуться домой, бросаясь в пейзажи и сражаясь с чудовищами.  \n\nБескрайние леса, горы и мрачные джунгли - всё живёт, как из сна. Магия + паркур = свобода движения, как в фильме, но реальная."
-    },
-    {
-      "slug": "marathon-standard-edition-ps5",
-      "title": "Marathon Standard Edition PS5",
-      "description": "Мрачный научно-фантастический мир, где бегут не просто по земле - а по космической колонии. Тау Кита IV - заброшенная территория, полна тайн и враждебных сил. С Бегунами, которые гоняются друг за другом, и охраной ОКСЗ, которая не терпит беспокойства.\n\nИграется как соло или в отряде: ты ищешь сокровища, а потом - вдруг - оказываешься в молниеносных бою. Каждый патрон важен. Выживает только тот, кто готов к боям.\n\nПовышай силу, зарабатываешь экипировку и улучшаешь билды из добычи. Потом снова влезаешь на карту - и снова пытаешься выиграть что-то ценное.  \n\nСмотрите в приватную группу → [ссылка]  \nЧат канала → [ссылка]",
-      "image_url": "https://static.tildacdn.com/stor3664-3366-4366-b064-363266376566/df12bb434ff94359a24bb41ff71d78e0.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/4b20a430a88d929037c030f704cabb7a6ec7a4a924b793b1.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/b8dd35fe8413c0e8de86dc003cadf5736a22f09d4b634c8f.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/195d9c67dc2eeb659872bd7b98199e2657afd9f0a2767ac0.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/d0cad4d6ed7c3b8ea118831e1ee0dc164cc0ccc6b3d43326.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/41267d8311ee650eb87a009578c73d9f09566de706676e8d.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202512/2923/50bf06303eb24c53bc0c9b7366e0e06fb9ed882af02ebf0f.jpg"
-      ],
-      "release_date": "5/3/2026",
-      "publisher": "BUNGIE INC.",
-      "platforms": "PS5",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.54,
-      "store_url": "https://store.playstation.com/en-tr/concept/10008864",
-      "tilda_uid": "284203284232",
-      "sku": "",
-      "external_id": "kDdnOgtG8BtcZiecte7e",
-      "url": "http://arenapsgm.ru/tproduct/284203284232-marathon-standard-edition-ps5",
-      "published_at": "2026-10-08T02:01:33Z",
-      "prices": {
-        "p2": {
-          "7": 449,
-          "14": 499,
-          "21": 749,
-          "28": 999
-        },
-        "p3": {
-          "7": 549,
-          "14": 599,
-          "21": 849,
-          "28": 1099
-        }
-      },
-      "prices_p2": {
-        "7": 449,
-        "14": 499,
-        "21": 749,
-        "28": 999
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Бегай по заброшенной колонии, где каждый патрон - это жизнь. Бой, добыча, бег - и снова бой. Смотри в приватную группу → [ссылка]"
     }
   ]
 }
