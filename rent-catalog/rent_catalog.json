@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-05T20:22:54Z",
-  "generated_at": "2026-12-05T20:25:51Z",
-  "count": 11633,
+  "catalog_id": "2026-12-05T21:14:17Z",
+  "generated_at": "2026-12-05T21:17:32Z",
+  "count": 11634,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-05T20:25:13Z",
+      "catalog_added_at": "2026-12-05T21:16:31Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-05T20:25:13Z",
+      "catalog_added_at": "2026-12-05T21:16:31Z",
       "rent_days": [
         1,
         7,
@@ -2872,6 +2872,75 @@
       "seo_descr": "Аренда A.O.T. 3 Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-08-24T15:39:18Z"
+    },
+    {
+      "id": "smartopus-iq-quest",
+      "slug": "smartopus-iq-quest",
+      "sku": "rent-smartopus-iq-quest",
+      "title": "Smartopus: IQ Quest PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Семейная, Казуальная, Brain Training",
+      "categories": [],
+      "publisher": "Dinomore Games Yazilim Oyun Teknolojileri Limited Sirketi",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 3.17,
+      "release_date": "05.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2113/084b8623010260e71513d0353acb551b5151337ef3307d69.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2113/ced0671dc06e69e7447d8eb233b79ebeb1286ed724e64775.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2113/d9f6f8d947a810c7b3709dcfb13ac6abf7745263f7fcb035.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2113/999f58a726062804e00d6adc6f61208822519e4ede0aecda.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2113/c4a93266aa432b56fbb661f4ddfe2eb3fbe5d65069cfa8f1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2113/968731ed0aa861aaf1447eb70d09389e403cc733e660f4a4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2113/fc6eb3739dadfcc0dba113ebc21cae174955d454df314fcd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2113/3312ccab1ea81a8f35cf3462dc4306c5a127ae3380804b7f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2113/99a3f83c121f32676078917dbfe911673813bf4aa4671d83.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021248",
+      "description": "Вот игра для тех, кто хочет потренировать свой мозг не ради удовольствия, а чтобы реально что-то «выучить». Smartopus: IQ Quest - это умная головоломка от компании BrainBashers. Она создана специально для людей с высоким интеллектом, которые устали от скучных квестов и обычных платформеров.\n\nИгровой процесс построен на логике, математике и нестандартном мышлении. Вы будете решать сложные задачи прямо в процессе прохождения уровней, где каждый шаг требует глубокого анализа ситуации. Это не просто клики по экрану - здесь нужно думать, планировать и искать скрытые паттерны.\n\nВ итоге вы получите настоящий ментальный заряд: разведёте мозги от рутинных игр и займетесь чем-то полезным для своего интеллекта.",
+      "seo_title": "Smartopus: IQ Quest PS5 аренда игры",
+      "seo_descr": "Аренда Smartopus: IQ Quest PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-05T21:13:52Z"
     },
     {
       "id": "survival-machine",
