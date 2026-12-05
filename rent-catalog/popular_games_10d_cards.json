@@ -2,7 +2,7 @@
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
   "built_date_msk": "2026-12-05",
-  "updated_at": "2026-12-05T03:00:39.077332+03:00",
+  "updated_at": "2026-12-05T05:11:24.302701+03:00",
   "days": 10,
   "count": 10,
   "items": [
@@ -28,7 +28,7 @@
     },
     {
       "rank": 3,
-      "pct": 13,
+      "pct": 12,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -38,7 +38,7 @@
     },
     {
       "rank": 4,
-      "pct": 10,
+      "pct": 9,
       "title": "Froggy Hates Snow PS5",
       "title_src": "Froggy Hates Snow PS5",
       "slug": "froggy-hates-snow",
@@ -48,7 +48,17 @@
     },
     {
       "rank": 5,
-      "pct": 10,
+      "pct": 9,
+      "title": "Clive Barker's Hellraiser: Revival PS5",
+      "title_src": "Clive Barkers Hellraiser: Revival PS5",
+      "slug": "clive-barker-s-hellraiser-revival",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
+      "price_min": 390,
+      "price_day": 390
+    },
+    {
+      "rank": 6,
+      "pct": 9,
       "title": "Shrek 2 Remastered PS5",
       "title_src": "Shrek 2 Remastered PS5",
       "slug": "shrek-2-remastered",
@@ -57,7 +67,7 @@
       "price_day": 591
     },
     {
-      "rank": 6,
+      "rank": 7,
       "pct": 6,
       "title": "CONTROL Resonant PS5",
       "title_src": "CONTROL Resonant PS5",
@@ -67,7 +77,7 @@
       "price_day": 392
     },
     {
-      "rank": 7,
+      "rank": 8,
       "pct": 6,
       "title": "Assassin's Creed Black Flag Resynced PS5",
       "title_src": "Assassins Creed Black Flag Resynced PS5",
@@ -77,7 +87,7 @@
       "price_day": 286
     },
     {
-      "rank": 8,
+      "rank": 9,
       "pct": 6,
       "title": "God of War Sons of Sparta PS5",
       "title_src": "God of War Sons of Sparta PS5",
@@ -87,7 +97,7 @@
       "price_day": 279
     },
     {
-      "rank": 9,
+      "rank": 10,
       "pct": 6,
       "title": "Outward Definitive Edition PS4/PS5",
       "title_src": "Outward Definitive Edition PS4/PS5",
@@ -95,16 +105,6 @@
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2613/HFOUQfILDi1zwup0ac6wXDH3.png",
       "price_min": 286,
       "price_day": 286
-    },
-    {
-      "rank": 10,
-      "pct": 6,
-      "title": "Clive Barker's Hellraiser: Revival PS5",
-      "title_src": "Clive Barkers Hellraiser: Revival PS5",
-      "slug": "clive-barker-s-hellraiser-revival",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
-      "price_min": 390,
-      "price_day": 390
     }
   ]
 }
