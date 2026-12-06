@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T02:03:05Z",
-  "server_time_utc": "2026-12-05T02:03:05Z",
+  "updated_at": "2026-12-06T02:03:22Z",
+  "server_time_utc": "2026-12-06T02:03:22Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-06T02:00:00Z",
-  "expires_at": "2026-12-06T02:00:00Z",
+  "next_rotation_at": "2026-12-07T02:00:00Z",
+  "expires_at": "2026-12-07T02:00:00Z",
   "prices_p2": {
     "7": 100,
     "14": 100,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-06T02:00:00Z"
+    "next_rotation_at": "2026-12-07T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "dishonored-definitive-edition-ps4-ps5",
+      "title": "Dishonored Definitive Edition PS4/PS5",
+      "description": "Диснодердешница - это не просто игра, это целое произведение искусства от Arkane Studios. В Definitive Edition она вышла со всеми дополнениями: Void Walker's Arsenal добавляет новые бонусы для героев и кучу костяных амулетов для отомщения, а Dunwall City Trials стоит на мастерстве и скрытности.\n\nА если хочется походить легендарным ассасином Даудом - тут уже есть The Knife of Dunwall и The Brigmore Witches. Вечная тень над Дунваллом здесь лишь приветствие, настоящая магия в раскрытии способностей.\n\nИстребляйте врагов при помощи суперспособностей, причудливых устройств или просто сразитесь в ближнем бою - выбор за вами.",
+      "image_url": "https://static.tildacdn.com/stor6531-3835-4033-b863-383366653632/10282755.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/cdn/UP1003/CUSA02218_00/FREE_CONTENTbt8CNB9B3mlwon4Wxk8y/PREVIEW_SCREENSHOT10_88442.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA02218_00/FREE_CONTENTOOiLDb5hSptnv1JeJ9mz/PREVIEW_SCREENSHOT9_88442.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA02218_00/FREE_CONTENTmVaws4Vl7rzHBg3tcsaY/PREVIEW_SCREENSHOT8_88442.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA02218_00/FREE_CONTENTnvPPc9dqFAA46s2QA3It/PREVIEW_SCREENSHOT7_88442.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA02218_00/FREE_CONTENTDueivkx14LSYrvp12OBA/PREVIEW_SCREENSHOT6_88442.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA02218_00/FREE_CONTENTnSZRk3AyrmcBEmTflTz1/PREVIEW_SCREENSHOT5_88442.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA02218_00/FREE_CONTENTRPBmpdIghnbE458vRM0i/PREVIEW_SCREENSHOT4_88442.jpg"
+      ],
+      "release_date": "26/8/2015",
+      "publisher": "Bethesda",
+      "platforms": "PS4",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.66,
+      "store_url": "https://store.playstation.com/en-tr/concept/228538",
+      "tilda_uid": "873664908112",
+      "sku": "",
+      "external_id": "YJhp32c5VGIA0B8hGnIZ",
+      "url": "http://arenapsgm.ru/tproduct/873664908112-dishonored-definitive-edition-ps4-ps5",
+      "expires_at": "2026-12-07T02:00:00Z",
+      "published_at": "2026-12-06T02:03:22Z",
+      "prices": {
+        "p2": {
+          "7": 100,
+          "14": 100,
+          "21": 100,
+          "28": 100
+        },
+        "p3": {
+          "7": 200,
+          "14": 200,
+          "21": 200,
+          "28": 200
+        }
+      },
+      "prices_p2": {
+        "7": 100,
+        "14": 100,
+        "21": 100,
+        "28": 100
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Arkane Studios сделали из диснодердешницы целое произведение искусства с кучей новых способностей и амулетов отомщения. Попробуй стать легендарным ассасином Даудом или просто используй магию скрытности, чтобы истребить врагов."
+    }
+  ],
+  "history": [
     {
       "slug": "marathon-standard-edition-ps5-navsegda",
       "title": "Marathon Standard Edition PS5 НАВСЕГДА",
@@ -49,34 +102,31 @@
       "sku": "",
       "external_id": "rtZJbAlaO9eV648BvVK0",
       "url": "http://arenapsgm.ru/p2p3/tproduct/451907658242-marathon-standard-edition-ps5",
-      "expires_at": "2026-12-06T02:00:00Z",
       "published_at": "2026-12-05T02:03:05Z",
       "prices": {
         "p2": {
-          "7": 100,
-          "14": 100,
-          "21": 100,
-          "28": 100
+          "7": 0,
+          "14": 0,
+          "21": 0,
+          "28": 0
         },
         "p3": {
-          "7": 200,
-          "14": 200,
-          "21": 200,
-          "28": 200
+          "7": 0,
+          "14": 0,
+          "21": 0,
+          "28": 0
         }
       },
       "prices_p2": {
-        "7": 100,
-        "14": 100,
-        "21": 100,
-        "28": 100
+        "7": 0,
+        "14": 0,
+        "21": 0,
+        "28": 0
       },
-      "p3_extra": 100,
-      "is_game_day": true,
+      "p3_extra": 0,
+      "is_game_day": false,
       "short_description": "Вечером можно забыть про очереди и ждать скидок - теперь «Тау-Кита IV» в стандартном издании куплено навсегда с безлимитным доступом, а игру всегда можно убрать или скачать без лишних вопросов.\n\nЖивите мрачной жизнью на заброшенной колонии: от напряженной разведки до молниеносных PvP-перестрелок, где каждый патрон на счету, а выжившие получают бонусы и…"
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "battlefront-1-ps4-ps5",
       "title": "Battlefront 1 PS4/PS5",
@@ -2982,56 +3032,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Ясна - астробиолог, которая оказалась на странной планете, где экипаж исчез и её выборы могут спасти или уничтожить всё.\n\nКаждое решение - как философский вопрос: с кем говорить? С роботами или живыми дикими существами? Природа кажется почти живой, а технологии работают - просто так."
-    },
-    {
-      "slug": "forspoken-ps5",
-      "title": "Forspoken PS5",
-      "description": "Фрей - нью-йоркская девушка, которая вдруг оказывается в жестоком и прекрасном мире Атии. Чтобы вернуться домой, она должна проникнуть в безбрежные пейзажи и сражаться с чудовищами.  \n\nАтей - это не просто мир, а настоящий шедевр: бескрайние леса, горы, мрачные джунгли и здания, вдохновлённые технологиями. Там всё живёт, как будто из сна.  \n\nФрей обладает мощным арсеналом заклинаний - от быстрых ударов до тонких, почти мистических эффектов. Выбирайте стиль боя: динамичный или стратегический - всё под вашим контролем.  \n\nИнтуитивная система паркура позволяет летать, прыгать с высот и скользить по стенам. Магия делает перемещение лёгким - как в фильме, но реальным.  \n\nСмотрите, как игра тянется к сердцу. Аренда доступна - пишите сюда 📩 @ArenaPSGMadmin",
-      "image_url": "https://static.tildacdn.com/stor3162-6135-4434-a636-663866376263/16157834.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202212/0903/ZvBlzsz0cHpGbq4TTz6a7mSe.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202212/0903/80Kkx63Pph9huqXAMMeih7u0.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202212/0903/9qBJMtGQHo4Tz0c9COj4x9gb.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202212/0903/NFTIkgrzody78uEmUDu2VJxG.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202212/0903/hZHixb62Lf4JqHkQlk9XlyfA.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202212/0903/J27MZQsBzWsCyYu1AziHcl0o.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202212/0903/GZNDADGTtdSZR4CNrpeTseoC.jpg"
-      ],
-      "release_date": "24/1/2023",
-      "publisher": "Square Enix LTD",
-      "platforms": "PS5",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 3.44,
-      "store_url": "https://store.playstation.com/en-tr/concept/10000846",
-      "tilda_uid": "969151632492",
-      "sku": "",
-      "external_id": "DJUZs0ZHaGXnNm0oseSD",
-      "url": "http://arenapsgm.ru/tproduct/969151632492-forspoken-ps5",
-      "published_at": "2026-10-09T02:01:45Z",
-      "prices": {
-        "p2": {
-          "7": 280,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 380,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 280,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Фрей - нью-йоркская девушка, которая внезапно попала в жестокий и прекрасный мир Атии и должна вернуться домой, бросаясь в пейзажи и сражаясь с чудовищами.  \n\nБескрайние леса, горы и мрачные джунгли - всё живёт, как из сна. Магия + паркур = свобода движения, как в фильме, но реальная."
     }
   ]
 }
