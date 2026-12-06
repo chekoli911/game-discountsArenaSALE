@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T19:08:15+03:00",
-  "updated_at_msk": "06.12.2026 19:08",
+  "updated_at": "2026-12-06T20:09:08+03:00",
+  "updated_at_msk": "06.12.2026 20:09",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3654,
+  "total": 3655,
   "unique_games": 1177,
   "in_demand": 270,
   "one_off": 727,
@@ -7096,9 +7096,9 @@
       "title": "NBA 2K27 PS5",
       "item_id": "8277318141",
       "url": "https://avito.ru",
-      "count": 38,
+      "count": 39,
       "demand": "high",
-      "avg_price": 550,
+      "avg_price": 551,
       "min_price": 257,
       "max_price": 697,
       "last_price": 591,
@@ -7313,7 +7313,7 @@
         38,
         38,
         38,
-        38
+        39
       ],
       "hourly": [
         0,
@@ -7504,7 +7504,7 @@
         0,
         0,
         0,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -7698,7 +7698,7 @@
         591
       ],
       "first_at": "2026-08-21T22:41:37+03:00",
-      "last_at": "2026-11-29T12:36:57+03:00"
+      "last_at": "2026-12-06T19:22:21+03:00"
     },
     {
       "id": "ufc-3",
@@ -696628,6 +696628,12 @@
   ],
   "recent": [
     {
+      "title": "NBA 2K27 PS5",
+      "price": 591,
+      "price_string": "591 ₽",
+      "at": "2026-12-06T19:22:21+03:00"
+    },
+    {
       "title": "Marvel's Avengers Endgame Edition PS4/PS5",
       "price": 287,
       "price_string": "287 ₽",
@@ -696860,12 +696866,6 @@
       "price": 287,
       "price_string": "287 ₽",
       "at": "2026-12-05T11:12:57+03:00"
-    },
-    {
-      "title": "Disney Dreamlight Valley PS4/PS5",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-05T10:50:31+03:00"
     }
   ]
 }
