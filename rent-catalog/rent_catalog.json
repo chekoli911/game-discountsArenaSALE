@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-06T20:51:57Z",
-  "generated_at": "2026-12-06T20:54:59Z",
-  "count": 11636,
+  "catalog_id": "2026-12-06T21:14:48Z",
+  "generated_at": "2026-12-06T21:19:30Z",
+  "count": 11638,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-06T20:54:08Z",
+      "catalog_added_at": "2026-12-06T21:18:12Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-06T20:54:08Z",
+      "catalog_added_at": "2026-12-06T21:18:12Z",
       "rent_days": [
         1,
         7,
@@ -2803,6 +2803,140 @@
       "seo_descr": "Аренда Guns of Eschaton PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-11-22T04:13:14Z"
+    },
+    {
+      "id": "jeff-run",
+      "slug": "jeff-run",
+      "sku": "rent-jeff-run",
+      "title": "Jeff Run PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Аркада, Экшен",
+      "categories": [],
+      "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "06.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1223/13b4ce3c9d7ab19d0ddce9344546532550c5378c76412c86.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1311/3218eaf8ef5c12819d6ddc6249035fd748f81a8a2d0819c9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1311/2f04f854186ba6f783ad2eabe5b18e6c0c851908d352f628.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1311/f694a4d9d85cb8488dd22ea3a9ffc682df35ec38c4c70a7d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1311/3c4198abe1d5f6a424f1bd45171ed1eb987429784b809103.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1311/fcb5cf24dbaae096e067a11ffb17f27b1b7a0b8bdbeff531.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0618/86720d03a6b132a686d8c03632c70edb8769edfcb20a3dc4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0618/a5bc460d800fbfd1b109f94d70b423fe78efc0185483fd56.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021441",
+      "description": "Дерзкий экшен-платформер на PlayStation 5. Главный герой Джефф вырвался из тюрьмы и теперь должен вернуться в неё, чтобы спасти свою семью от безумных клоунов, которые пытаются украсть его изобретение.\n\nВ игре тебя ждут гениальные трюки с прыжками, невероятные визуальные эффекты и динамичная музыка, которая полностью погружает в атмосферу сумасшествия.\n\nБерите диск и начните бегать от клоунов - это точно того стоит!",
+      "seo_title": "Jeff Run PS5 аренда игры",
+      "seo_descr": "Аренда Jeff Run PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-06T21:14:34Z"
+    },
+    {
+      "id": "chess-morph-the-queen-s-wormholes",
+      "slug": "chess-morph-the-queen-s-wormholes",
+      "sku": "rent-chess-morph-the-queen-s-wormholes",
+      "title": "Chess Morph: The Queen's Wormholes PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "Cavylabs, LLC",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "06.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/831ff91e6598317017b5dc5e7e23163f7522bc80d302bac0.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/91ce1aa48c6ab1d9d712c193012bc8c394a5f5f3a74ac32b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/27fc55be2ffbaa6795bd7e1ee6f5c907bfc2340c830b0572.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/766e2b45222fb711bd05b7a351697f91bb64f3db00eac86a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/17a51eb59176401cf7fb62e6387d39900ee8899801e8740a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/3101/591d5c42d5771d194b392894cfcd11fd907801d3a858b8f2.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019168",
+      "description": "Представьте шахматную доску, где клетки превращаются в порталы между параллельными вселенными. В «Chess Morph» королева - это ваш проводник сквозь эти межгалактические туннели, а противник представляет собой загадочного инопланетянина из будущего.\n\nВаша цель проста и при этом невероятно сложна: с помощью королевских ходов открыть доступы к другим измерениям, собрать всех своих друзей в единый фронт и уничтожить пришельца, угрожающего всему космосу. Это игра про стратегию, тайны и тотальное командование армиями из других миров.",
+      "seo_title": "Chess Morph: The Queen's Wormholes PS5 аренда игры",
+      "seo_descr": "Аренда Chess Morph: The Queen's Wormholes PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-06T21:14:09Z"
     },
     {
       "id": "a-o-t-3-digital-deluxe-edition",
