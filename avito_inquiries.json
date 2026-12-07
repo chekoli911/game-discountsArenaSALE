@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T10:17:22+03:00",
-  "updated_at_msk": "07.12.2026 10:17",
+  "updated_at": "2026-12-07T12:17:41+03:00",
+  "updated_at_msk": "07.12.2026 12:17",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3665,
+  "total": 3666,
   "unique_games": 1179,
   "in_demand": 271,
   "one_off": 728,
@@ -4071,7 +4071,7 @@
       "title": "UFC 6 Ultimate Edition PS5",
       "item_id": "8277145222",
       "url": "https://avito.ru",
-      "count": 55,
+      "count": 56,
       "demand": "high",
       "avg_price": 257,
       "min_price": 257,
@@ -4289,7 +4289,7 @@
         54,
         55,
         55,
-        55
+        56
       ],
       "hourly": [
         0,
@@ -4481,7 +4481,7 @@
         0,
         1,
         0,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -4676,7 +4676,7 @@
         257
       ],
       "first_at": "2026-08-18T10:07:46+03:00",
-      "last_at": "2026-12-05T13:48:59+03:00"
+      "last_at": "2026-12-07T10:36:22+03:00"
     },
     {
       "id": "marvel-s-avengers-endgame-edition-ps4-ps5",
@@ -701352,6 +701352,12 @@
   ],
   "recent": [
     {
+      "title": "UFC 6 Ultimate Edition PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-07T10:36:22+03:00"
+    },
+    {
       "title": "The Entropy Centre PS4/PS5",
       "price": 257,
       "price_string": "257 ₽",
@@ -701584,12 +701590,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-05T17:00:45+03:00"
-    },
-    {
-      "title": "NBA 2K27 Ultra Edition PS5",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-05T16:53:47+03:00"
     }
   ]
 }
