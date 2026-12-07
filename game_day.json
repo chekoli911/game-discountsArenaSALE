@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T02:03:22Z",
-  "server_time_utc": "2026-12-06T02:03:22Z",
+  "updated_at": "2026-12-07T02:03:05Z",
+  "server_time_utc": "2026-12-07T02:03:05Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-07T02:00:00Z",
-  "expires_at": "2026-12-07T02:00:00Z",
+  "next_rotation_at": "2026-12-08T02:00:00Z",
+  "expires_at": "2026-12-08T02:00:00Z",
   "prices_p2": {
     "7": 100,
     "14": 100,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-07T02:00:00Z"
+    "next_rotation_at": "2026-12-08T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "rage-2-ps4-ps5",
+      "title": "RAGE 2 PS4/PS5",
+      "description": "Упавший астероид стер с лица Земли 80% населения, оставив за бортом только жестокие банды и безумное правительство. В такой ситуации единственный выбор - стать последним рейнджером пустошей. Ваш герой Уокер лишился дома и жизни, но теперь он готов к настоящей войне за свободу.\n\nВас ждет бескомпромиссная борьба с видом от первого лица, где каждый момент - это перестрелка на фоне ужасающего открытого мира. К тому же не забудьте взять транспорт с собой: в этой пустоши далеко уехать без него нельзя.",
+      "image_url": "https://static.tildacdn.com/stor6438-3539-4564-b335-303262343733/39602838.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENThfUvdaab5lMPdrhWAQGF/PREVIEW_SCREENSHOT10_172226.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTCmjNWbRcWLr6GmLwNsoh/PREVIEW_SCREENSHOT9_172226.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTaBF8YRkNUQYGRcESN5x2/PREVIEW_SCREENSHOT8_172226.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTjtktJFaasVr15CyNVH8U/PREVIEW_SCREENSHOT7_172226.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTTBwkWovJw6e9UkjShhUU/PREVIEW_SCREENSHOT6_172226.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTnwuN4wWM0GLnvIpWSMQP/PREVIEW_SCREENSHOT5_172226.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTY2OwLIYaGnDObH05oG1B/PREVIEW_SCREENSHOT4_172226.jpg"
+      ],
+      "release_date": "13/5/2019",
+      "publisher": "Bethesda",
+      "platforms": "PS4",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.06,
+      "store_url": "https://store.playstation.com/en-tr/concept/229997",
+      "tilda_uid": "593110150682",
+      "sku": "",
+      "external_id": "epk1ptNGLhnGrgGRLJbi",
+      "url": "http://arenapsgm.ru/tproduct/593110150682-rage-2-ps4-ps5",
+      "expires_at": "2026-12-08T02:00:00Z",
+      "published_at": "2026-12-07T02:03:05Z",
+      "prices": {
+        "p2": {
+          "7": 100,
+          "14": 100,
+          "21": 100,
+          "28": 100
+        },
+        "p3": {
+          "7": 200,
+          "14": 200,
+          "21": 200,
+          "28": 200
+        }
+      },
+      "prices_p2": {
+        "7": 100,
+        "14": 100,
+        "21": 100,
+        "28": 100
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Упавший астероид стер 80% человечества, а выживших осталось всего полторы тысячи человек. Теперь придется стать рейнджером и защищать себя от жестоких банд и безумных правителей.\n\nВас ждет бескомпромиссная борьба в открытом мире с видом от первого лица, где каждый момент - это перестрелка. Не забудьте взять транспорт: далеко уехать в этой пустоши без…"
+    }
+  ],
+  "history": [
     {
       "slug": "dishonored-definitive-edition-ps4-ps5",
       "title": "Dishonored Definitive Edition PS4/PS5",
@@ -50,34 +103,31 @@
       "sku": "",
       "external_id": "YJhp32c5VGIA0B8hGnIZ",
       "url": "http://arenapsgm.ru/tproduct/873664908112-dishonored-definitive-edition-ps4-ps5",
-      "expires_at": "2026-12-07T02:00:00Z",
       "published_at": "2026-12-06T02:03:22Z",
       "prices": {
         "p2": {
-          "7": 100,
-          "14": 100,
-          "21": 100,
-          "28": 100
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 200,
-          "14": 200,
-          "21": 200,
-          "28": 200
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 100,
-        "14": 100,
-        "21": 100,
-        "28": 100
+        "7": 250,
+        "14": 400,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "Arkane Studios сделали из диснодердешницы целое произведение искусства с кучей новых способностей и амулетов отомщения. Попробуй стать легендарным ассасином Даудом или просто используй магию скрытности, чтобы истребить врагов."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "marathon-standard-edition-ps5-navsegda",
       "title": "Marathon Standard Edition PS5 НАВСЕГДА",
@@ -2984,54 +3034,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Гонки без выхода - где полиция соперничает с гонщиками на каждом повороте.  \nТы или защищаешь порядок, или бегу по темным дорогам - выбор в твоих руках."
-    },
-    {
-      "slug": "the-invincible-ps5",
-      "title": "The Invincible PS5",
-      "description": "Ясна - квалифицированный астробиолог, которая вдруг оказывается на Регис III. Планета не похожа на то, что она думала. Экипаж пропал, и теперь её выборы могут спасти или разрушить всё.  \n\nКаждое решение - как философский вопрос: с кем взаимодействовать? Роботы? Живые существа? Спутник или враг? Никто не ожидал, что такие слова могут иметь такой смысл.  \n\nВ атомпанке с датчиками и дальномером вы погружаетесь в мир, где технологии - старые, но работают, а природа кажется почти живой. Вы делаете шаги по фрагментам утраченного, слушая голоса из глубин.  \n\nИгра от первого лица по мотивам знаменитого романа Станислава Лема - где космос не даётся, а идёт вперёд сам собой. Всё может закончиться на одной мёртвой точке.  \n\nПросто решайте - и посмотрите, куда это приведёт.",
-      "image_url": "https://static.tildacdn.com/stor6261-3733-4438-b934-303866333734/56897717.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor6261-3733-4438-b934-303866333734/56897717.jpg",
-        "https://static.tildacdn.com/stor3461-6538-4862-a635-663030363165/4185ef389edc5956b00642e207c92332.jpg",
-        "https://static.tildacdn.com/stor6362-3837-4332-b037-346233656131/85ac1eaf0fcfff3ba97086328fce8dcc.jpg",
-        "https://static.tildacdn.com/stor3064-6137-4133-b061-383463353938/7829a71d677f603675e1e6daec266258.jpg",
-        "https://static.tildacdn.com/stor3233-3966-4538-a139-373038353137/2784847e292c930b403893d41b08b70b.jpg"
-      ],
-      "release_date": "",
-      "publisher": "",
-      "platforms": "",
-      "voice": "",
-      "text_translation": "",
-      "rating": null,
-      "store_url": "",
-      "tilda_uid": "663970434592",
-      "sku": "",
-      "external_id": "oC3PXziahfke09faSlOO",
-      "url": "http://arenapsgm.ru/tproduct/663970434592-the-invincible-ps5",
-      "published_at": "2026-10-10T02:01:47Z",
-      "prices": {
-        "p2": {
-          "7": 350,
-          "14": 390,
-          "21": 590,
-          "28": 790
-        },
-        "p3": {
-          "7": 450,
-          "14": 490,
-          "21": 690,
-          "28": 890
-        }
-      },
-      "prices_p2": {
-        "7": 350,
-        "14": 390,
-        "21": 590,
-        "28": 790
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Ясна - астробиолог, которая оказалась на странной планете, где экипаж исчез и её выборы могут спасти или уничтожить всё.\n\nКаждое решение - как философский вопрос: с кем говорить? С роботами или живыми дикими существами? Природа кажется почти живой, а технологии работают - просто так."
     }
   ]
 }
