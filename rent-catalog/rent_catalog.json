@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-07T03:24:22Z",
-  "generated_at": "2026-12-07T03:27:39Z",
-  "count": 11638,
+  "catalog_id": "2026-12-07T03:52:15Z",
+  "generated_at": "2026-12-07T03:55:07Z",
+  "count": 11639,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-07T03:26:22Z",
+      "catalog_added_at": "2026-12-07T03:54:05Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-07T03:26:22Z",
+      "catalog_added_at": "2026-12-07T03:54:05Z",
       "rent_days": [
         1,
         7,
@@ -2328,6 +2328,72 @@
       "seo_descr": "Аренда Forza Horizon 6 Premium Add-Ons Bundle PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-10-20T13:05:04Z"
+    },
+    {
+      "id": "heidi-s-legacy-mountains-calling",
+      "slug": "heidi-s-legacy-mountains-calling",
+      "sku": "rent-heidi-s-legacy-mountains-calling",
+      "title": "Heidi's Legacy : Mountains Calling PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "Humble Reeds SARL",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "20.01.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0213/03e1c4f543d55c6731e069aba76ea15d1ed3637da40d6351.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0214/d91e3b6809e0aeff7e9f7ef8f5241fdd4db1e0499d34080d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0214/d56225d0909eb64637e87cad4f2fa028dcd262f3c0239513.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0214/19e73079cab831b6896336c5a390a105dcd1f92eec1500d8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0214/ca06fbad5062791713f2ac1cd4c7cff45a14bda44b97b96f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0214/87debcd37567bda4c4b82d4dc6c514b99993521be30d9217.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/UB1249-PPSA39919_00-0391440346325945",
+      "description": "Игра: Heidi's Legacy : Mountains Calling на PS5. Сбегите от городской суеты вместе с Хайди в её родные горы - место силы и красоты, где время течет иначе. Вы не просто наблюдатель, а настоящий помощник дедушки-старостины и его козочек, которые будут верными спутниками в каждом приключении.\n\nИгра предлагает уникальный сюжет про исцеление через природу, дружбу и смелые перемены, где ваши решения напрямую влияют на судьбы жителей альпийской деревни и даже на чувства главных героев. Смена сценариев зависит исключительно от вас: можно выбрать путь спокойного гармонирования с миром или рискнуть ради ярких приключений.\n\nПомимо захватывающего повествования, игра дарит расслабляющий геймплей: гуляйте по цветущим лугам и тихим лесам, пасите козочек на лучших пастбищах, собирайте травы и собирайте трофеи для создания полезных вещей.",
+      "seo_title": "Heidi's Legacy : Mountains Calling PS5 аренда игры",
+      "seo_descr": "Аренда Heidi's Legacy : Mountains Calling PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-07T03:51:45Z"
     },
     {
       "id": "arizona-sunshine-deluxe-edition",
