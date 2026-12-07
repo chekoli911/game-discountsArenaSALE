@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-07T21:15:25Z",
-  "generated_at": "2026-12-07T21:21:54Z",
-  "count": 11639,
+  "catalog_id": "2026-12-07T21:44:40Z",
+  "generated_at": "2026-12-07T21:48:01Z",
+  "count": 11642,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-07T21:17:57Z",
+      "catalog_added_at": "2026-12-07T21:46:54Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-07T21:17:57Z",
+      "catalog_added_at": "2026-12-07T21:46:54Z",
       "rent_days": [
         1,
         7,
@@ -2868,6 +2868,138 @@
       "catalog_added_at": "2026-12-07T04:26:17Z"
     },
     {
+      "id": "redlab",
+      "slug": "redlab",
+      "sku": "rent-redlab",
+      "title": "REDLAB PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Шутер, Симулятор",
+      "categories": [],
+      "publisher": "GLACIER LTD",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "07.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1313/9a809a2d58b66e9511532f797c16484e900bd20a88b7e729.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1423/34563d3c2f9d45b605456ffe2b7b62fe396e20eb760b548b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1423/64d166deacb066cd24f1e4c212f5330c8048ad6172c542ca.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021588",
+      "description": "Представляем вам REDLAB на PlayStation 5 - это не просто игра, а настоящий цифровой комикс от создателей Marvel. Визуальная графика здесь на высоте, каждый кадр хочется сохранить и посмотреть еще раз.\n\nНесмотря на то что в разработке уже прошло много лет, сюжет продолжает удивлять новых читателей своими неожиданными поворотами и глубоким погружением в мир Marvel.\n\nОставьте REDLAB себе - это уникальный опыт от чтения до самого финала, который стоит прочитать прямо сейчас.",
+      "seo_title": "REDLAB PS5 аренда игры",
+      "seo_descr": "Аренда REDLAB PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-07T21:44:24Z"
+    },
+    {
+      "id": "pizza-slice",
+      "slug": "pizza-slice",
+      "sku": "rent-pizza-slice",
+      "title": "Pizza Slice PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Simulator, Казуальная",
+      "categories": [],
+      "publisher": "Gaming Factory S.A.",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "07.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2813/2fe4765fed16aa6f6ad79980da7c28fbf498f26df44cd2c8.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1815/18bca583ea02d3e94d93c20d2d369deab4bd8fbaf010b5bd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1815/6513af179d2e6bbc38a196abb6a353722ac05022f036fd2e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1815/d128b36e9f950012d16606a9dccdc42d71d5a2db5e7edc07.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1815/bc52be03355b7e8b9783b2b9e9cc25afa13bf8e85fc69712.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1815/21d18b9fc8ea8ff013ffd11c90e1656e19cc8d9ea3a74949.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1815/1205e209c42f6374fe57b1045f419a3ddc6069942bcfb95d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1815/4554d9b4060e4ca194ae745884b5484661a8ccc93bd281cc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1815/567461415cd993a181015ad3c4142d565693903d11bd0558.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020838",
+      "description": "У тебя есть свой собственный пастель! 🍕 Это не просто игра-головоломка с геометрией, а настоящий киберпанк-экшен от студии Klei Entertainment.\n\nВампиры пожирают людей в мире, где каждый кусок пиццы - это отдельная карта с уникальными врагами и боссами. Нужно быстро ориентироваться в трехмерном пространстве, вычислять траектории атак и ловить еду, пока монстры не съели тебя первыми.\n\nОтличный выбор для компании: можно соревноваться за чистую карту или просто весело поиграть вдвоем.",
+      "seo_title": "Pizza Slice PS5 аренда игры",
+      "seo_descr": "Аренда Pizza Slice PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-07T21:44:09Z"
+    },
+    {
       "id": "guns-of-eschaton",
       "slug": "guns-of-eschaton",
       "sku": "rent-guns-of-eschaton",
@@ -2935,6 +3067,73 @@
       "seo_descr": "Аренда Guns of Eschaton PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-11-22T04:13:14Z"
+    },
+    {
+      "id": "ghost-keeper",
+      "slug": "ghost-keeper",
+      "sku": "rent-ghost-keeper",
+      "title": "Ghost Keeper PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Стратегия, Приключение, Казуальная",
+      "categories": [],
+      "publisher": "Quest Craft S.A.",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "07.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2518/b51727180e119a042bcbb1b93c4f142d62c6c73522b387da.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2518/351121facee2c2f33030d317c581b8a985391b15bca05376.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2518/7791ef1759b8bbfa25314e8ce85480e7149c2a7b4ac85788.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2518/8c851c0c0e37b6b7d41ea1f28b11beef71e53c7d66ba0df3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2518/4b9cd05a14fa21ba294133373ab8f31c57926125ff851f90.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2518/b43661413f3e43eff876e3551c8b351329ca48dc3ed62dda.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2518/66e7b215ed00c643e24b4c108b87e458f08778ae0929f441.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021430",
+      "description": "Ты ведь знаешь, как здорово иногда отключить голову от мира и просто поиграть? Ghost Keeper - это именно то место, где можно сделать такой шаг назад.\n\nЭто игра про выживание в огромном, мрачном лесу на ПС5. Смотришь на смену дня и ночи через окно своей хижины, управляешь огнем и жадно ищешь еду в темноте.\n\nГлавное здесь - атмосфера и тишина. В этой игре нет лишней болтовни, только твоя история выживания и спокойствие лесной природы.",
+      "seo_title": "Ghost Keeper PS5 аренда игры",
+      "seo_descr": "Аренда Ghost Keeper PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-07T21:43:45Z"
     },
     {
       "id": "jeff-run",
