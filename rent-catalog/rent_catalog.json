@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-07T01:56:45Z",
-  "generated_at": "2026-12-07T01:59:27Z",
-  "count": 11637,
+  "catalog_id": "2026-12-07T03:24:22Z",
+  "generated_at": "2026-12-07T03:27:39Z",
+  "count": 11638,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-07T01:58:39Z",
+      "catalog_added_at": "2026-12-07T03:26:22Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-07T01:58:39Z",
+      "catalog_added_at": "2026-12-07T03:26:22Z",
       "rent_days": [
         1,
         7,
@@ -2734,6 +2734,72 @@
       "seo_descr": "Аренда A.O.T. 3 PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-08-24T15:39:18Z"
+    },
+    {
+      "id": "troll-slayer",
+      "slug": "troll-slayer",
+      "sku": "rent-troll-slayer",
+      "title": "Troll Slayer PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Приключение, Экшен",
+      "categories": [],
+      "publisher": "SOUZA E COSTA DESENVOLVIMENTO DE SISTEMAS LTDA",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "07.12.2026",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2623/409c4cbf169cfd34168ef665376245f5e7c056a95643b3f7.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2700/7430bf26b7d81921477c42b20ab4a1964e624fa25d6f4b37.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2700/065535603b9a8ff542a2c445e660e4bf625afe27c6ac6253.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2700/7766a13e040054ae77eebeed47e037d09717dd59142e528a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2700/22069ce95910422ef4a94c4578a1e7e5df3cf8292a36b22d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2700/e7bdb9431ac0b48734a99536b21b3521442f5dcd46e99fb9.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021273",
+      "description": "Вам наверняка знакомы эти персонажи из комиксов Marvel? Да, именно они являются главными героями этой новинки на консоли. В игре вы сможете создать собственного мутанта и отправиться в приключения по страницам тех самых комиксов.\n\nМечтаете о суперсилах и битвах с монстрами? В Troll Slayer PS5 все эти мечты становятся реальностью прямо у вас дома.",
+      "seo_title": "Troll Slayer PS5 аренда игры",
+      "seo_descr": "Аренда Troll Slayer PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-07T03:24:02Z"
     },
     {
       "id": "guns-of-eschaton",
