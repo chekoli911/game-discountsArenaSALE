@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T01:47:10+03:00",
-  "updated_at_msk": "09.12.2026 01:47",
+  "updated_at": "2026-12-09T02:47:18+03:00",
+  "updated_at_msk": "09.12.2026 02:47",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3689,
+  "total": 3690,
   "unique_games": 1187,
   "in_demand": 274,
   "one_off": 734,
@@ -11527,20 +11527,20 @@
       "title": "Gothic 3 Classic PS5",
       "item_id": "8411326200",
       "url": "https://avito.ru",
-      "count": 27,
+      "count": 28,
       "demand": "high",
-      "avg_price": 293,
+      "avg_price": 291,
       "min_price": 257,
       "max_price": 497,
       "last_price": 257,
       "prices": [
         257,
         257,
+        497,
+        497,
+        497,
+        497,
         257,
-        497,
-        497,
-        497,
-        497,
         257,
         257,
         257,
@@ -11747,7 +11747,7 @@
         27,
         27,
         27,
-        27
+        28
       ],
       "hourly": [
         0,
@@ -11941,7 +11941,7 @@
         0,
         0,
         0,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -12138,7 +12138,7 @@
         257
       ],
       "first_at": "2026-11-24T20:48:43+03:00",
-      "last_at": "2026-11-26T23:32:25+03:00"
+      "last_at": "2026-12-09T02:20:43+03:00"
     },
     {
       "id": "onimusha-wots-deluxe-edition-ps5",
@@ -713234,6 +713234,12 @@
   ],
   "recent": [
     {
+      "title": "Gothic 3 Classic PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-09T02:20:43+03:00"
+    },
+    {
       "title": "Marble Duel PS4",
       "price": 257,
       "price_string": "257 ₽",
@@ -713466,12 +713472,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-06T17:22:53+03:00"
-    },
-    {
-      "title": "Bloodborne PS4",
-      "price": 200,
-      "price_string": "200 ₽",
-      "at": "2026-12-06T16:38:20+03:00"
     }
   ]
 }
