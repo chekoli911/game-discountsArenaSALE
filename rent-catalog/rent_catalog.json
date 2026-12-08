@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-08T03:50:08Z",
-  "generated_at": "2026-12-08T03:53:00Z",
-  "count": 11641,
+  "catalog_id": "2026-12-08T03:54:10Z",
+  "generated_at": "2026-12-08T03:57:01Z",
+  "count": 11642,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-08T03:52:06Z",
+      "catalog_added_at": "2026-12-08T03:55:59Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-08T03:52:06Z",
+      "catalog_added_at": "2026-12-08T03:55:59Z",
       "rent_days": [
         1,
         7,
@@ -2595,6 +2595,66 @@
       "seo_descr": "Аренда Titan Quest II - Ultimate Edition PS4/PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-11-22T02:55:49Z"
+    },
+    {
+      "id": "ananta-f2p-playstation-pre-order-supply-pack",
+      "slug": "ananta-f2p-playstation-pre-order-supply-pack",
+      "sku": "rent-ananta-f2p-playstation-pre-order-supply-pack",
+      "title": "ANANTA (F2P) PlayStation Pre-Order Supply Pack PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Ролевая игра, Приключение, Экшен",
+      "categories": [],
+      "publisher": "NETEASE INTERACTIVE ENTERTAINMENT PTE.LTD",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "15.01.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/f5d13aca8338fc27139fd12cf47b86c7e36609134afc8a79.png",
+      "screenshots": [],
+      "store_url": "https://store.playstation.com/en-tr/product/HP7588-PPSA18051_00-0779737801174498",
+      "description": "Игра ANANTA - это ролевая RPG с открытым миром, где ты сам выбираешь свой путь. В этом огромном городе нет жестких границ и строгих правил: можно построить свою команду друзей или просто потусоваться в неоновых клубах до утра.\n\nГлавная цель - заработать себе репутацию как авторитет и даже спасти мир от угроз. Но не забывай, что у тебя есть дом в другом городе с секретиками. А на улицах Нова-Сити можно покрутить новые боевые искусства на асфальте.\n\nРелиз запланирован на 15 января 2027 года.",
+      "seo_title": "ANANTA (F2P) PlayStation Pre-Order Supply Pack PS5 аренда игры",
+      "seo_descr": "Аренда ANANTA (F2P) PlayStation Pre-Order Supply Pack PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-08T03:53:48Z"
     },
     {
       "id": "stage-tour",
