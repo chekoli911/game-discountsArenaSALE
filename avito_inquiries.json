@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T08:33:51+03:00",
-  "updated_at_msk": "08.12.2026 08:33",
+  "updated_at": "2026-12-08T10:36:03+03:00",
+  "updated_at_msk": "08.12.2026 10:36",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3676,
+  "total": 3677,
   "unique_games": 1182,
   "in_demand": 272,
   "one_off": 730,
@@ -4091,7 +4091,7 @@
       "title": "UFC 6 Ultimate Edition PS5",
       "item_id": "8277145222",
       "url": "https://avito.ru",
-      "count": 56,
+      "count": 57,
       "demand": "high",
       "avg_price": 257,
       "min_price": 257,
@@ -4310,7 +4310,7 @@
         55,
         55,
         56,
-        56
+        57
       ],
       "hourly": [
         0,
@@ -4503,7 +4503,7 @@
         1,
         0,
         1,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -4699,7 +4699,7 @@
         257
       ],
       "first_at": "2026-08-18T10:07:46+03:00",
-      "last_at": "2026-12-07T10:36:22+03:00"
+      "last_at": "2026-12-08T09:12:56+03:00"
     },
     {
       "id": "marvel-s-avengers-endgame-edition-ps4-ps5",
@@ -706685,6 +706685,12 @@
   ],
   "recent": [
     {
+      "title": "UFC 6 Ultimate Edition PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-08T09:12:56+03:00"
+    },
+    {
       "title": "Santa's Shop Tidy Up PS5",
       "price": 257,
       "price_string": "257 ₽",
@@ -706917,12 +706923,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-06T00:37:10+03:00"
-    },
-    {
-      "title": "Fallout 4",
-      "price": 200,
-      "price_string": "200 ₽",
-      "at": "2026-12-06T00:26:23+03:00"
     }
   ]
 }
