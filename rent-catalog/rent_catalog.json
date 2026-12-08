@@ -1,8 +1,8 @@
 {
   "version": 1,
   "catalog_id": "2026-12-08T01:14:55Z",
-  "generated_at": "2026-12-08T01:18:06Z",
-  "count": 11642,
+  "generated_at": "2026-12-08T01:37:21Z",
+  "count": 11643,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72092,7 +72092,7 @@
       "release_date": "09.07.2026",
       "is_preorder": false,
       "is_new": true,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2618/ee7d4a20243804f08a3c4a4eb1b4346dbe29dbce0fb59751.png",
+      "image_url": "https://static.tildacdn.com/stor3335-3064-4631-a139-333961646264/9617b41c42173f3e38b5d23dbbc0b235.jpg",
       "screenshots": [],
       "store_url": "https://store.playstation.com/en-tr/concept/10017657",
       "description": "Call of Duty: Black Ops - классика, которая до сих пор включает в себя настоящую атмосферу боев и неожиданные повороты.  \n\nНа PS4 и PS5 ты можешь проникнуть в тайны мира, управлять элитным отрядом и влиять на ход операций - как в кино, только с оружием и пульсом реальных боёв.  \n\nКинематографичные миссии, сетевой режим и полноценный «Зомби» - всё это уже у тебя под рукой.",
@@ -362439,39 +362439,39 @@
       "platform": "PS5",
       "prices": {
         "p2": {
-          "1": 312,
-          "7": 390,
-          "14": 690,
-          "21": 790,
-          "28": 890,
-          "56": 1602
+          "1": 287,
+          "7": 359,
+          "14": 499,
+          "21": 545,
+          "28": 645,
+          "56": 1161
         },
         "p3": {
-          "1": 472,
-          "7": 590,
-          "14": 790,
-          "21": 890,
-          "28": 990,
-          "56": 1782
+          "1": 367,
+          "7": 459,
+          "14": 599,
+          "21": 645,
+          "28": 745,
+          "56": 1341
         }
       },
       "prices_p2": {
-        "1": 312,
-        "7": 390,
-        "14": 690,
-        "21": 790,
-        "28": 890,
-        "56": 1602
+        "1": 287,
+        "7": 359,
+        "14": 499,
+        "21": 545,
+        "28": 645,
+        "56": 1161
       },
       "prices_p3": {
-        "1": 472,
-        "7": 590,
-        "14": 790,
-        "21": 890,
-        "28": 990,
-        "56": 1782
+        "1": 367,
+        "7": 459,
+        "14": 599,
+        "21": 645,
+        "28": 745,
+        "56": 1341
       },
-      "price_min": 312,
+      "price_min": 287,
       "lang_label": "На русском языке! (субтитры)",
       "genre": "Приключение, Экшен",
       "categories": [],
@@ -783230,6 +783230,72 @@
       "description": "Зомби в деле - и это не просто шутка.  \nCall of Duty: Black Ops III с дополнением Zombies Chronicles - полноценный ужас в каждом движении. У вас есть 8 переработанных карт для зомби-режима, 20 флаконов Liquid Divinium и два новых жевательных перка. Даже оружие можно подключить к камуфляжу «Улучшайзер» - специально для зомби.  \n\nКампания, сетевая игра и режим \"Зомби\" - всё на одном диске. Всё работает с PS4 и PS5, но онлайн-режим требует PlayStation Plus.  \n\nСистема включает DUALSHOCK 4 с вибрацией, поддержку HD-выходов и загрузку по правилам PlayStation Network - просто используйте, если согласны с условиями.",
       "seo_title": "Call of Duty Black Ops IIII PS4/PS5 аренда игры",
       "seo_descr": "Аренда Call of Duty Black Ops IIII PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2020-01-01T00:00:00Z",
+      "from_vserent_cod": true
+    },
+    {
+      "id": "call-of-duty-black-ops-7",
+      "slug": "call-of-duty-black-ops-7",
+      "sku": "rent-call-of-duty-black-ops-7",
+      "title": "Call of Duty Black Ops 7 PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 751,
+          "7": 939,
+          "14": 1690,
+          "21": 1990,
+          "28": 2390,
+          "56": 4302
+        },
+        "p3": {
+          "1": 903,
+          "7": 1129,
+          "14": 1890,
+          "21": 2190,
+          "28": 2590,
+          "56": 4662
+        }
+      },
+      "prices_p2": {
+        "1": 751,
+        "7": 939,
+        "14": 1690,
+        "21": 1990,
+        "28": 2390,
+        "56": 4302
+      },
+      "prices_p3": {
+        "1": 903,
+        "7": 1129,
+        "14": 1890,
+        "21": 2190,
+        "28": 2590,
+        "56": 4662
+      },
+      "price_min": 751,
+      "lang_label": "На языке оригинала",
+      "genre": "Шутер",
+      "categories": [
+        "Call of Duty"
+      ],
+      "publisher": "Activision",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "",
+      "is_preorder": false,
+      "is_new": false,
+      "image_url": "https://static.tildacdn.com/stor3163-6432-4231-b062-663035313662/14161903.jpg",
+      "screenshots": [
+        "https://static.tildacdn.com/stor3035-3235-4263-a264-336339333133/edcb9a4d44395caadd62794c48f31f90.jpg",
+        "https://static.tildacdn.com/stor3562-3439-4231-b865-663965303638/97b9a977df97bad7631d771ec7ad2f0f.jpg"
+      ],
+      "store_url": "",
+      "description": "Представляем тебе Call of Duty: Black Ops 7 для PlayStation 4 и 5! Это культовый шутер, где каждый момент полон адреналина.\n\nВ этой истории ты снова окажешься в центре событий, выполняя самые опасные миссии. От умного вооружения до захватывающего геймплея - здесь всё на высшем уровне.",
+      "seo_title": "Call of Duty Black Ops 7 PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Call of Duty Black Ops 7 PS4/PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2020-01-01T00:00:00Z",
       "from_vserent_cod": true
