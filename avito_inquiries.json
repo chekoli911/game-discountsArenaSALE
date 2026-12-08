@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T13:37:31+03:00",
-  "updated_at_msk": "08.12.2026 13:37",
+  "updated_at": "2026-12-08T15:37:54+03:00",
+  "updated_at_msk": "08.12.2026 15:37",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3679,
+  "total": 3680,
   "unique_games": 1183,
   "in_demand": 273,
   "one_off": 731,
@@ -4706,14 +4706,13 @@
       "title": "Marvel's Avengers Endgame Edition PS4/PS5",
       "item_id": "3893870276",
       "url": "https://avito.ru",
-      "count": 50,
+      "count": 51,
       "demand": "high",
       "avg_price": 309,
       "min_price": 209,
       "max_price": 350,
       "last_price": 287,
       "prices": [
-        209,
         287,
         209,
         287,
@@ -4725,6 +4724,7 @@
         257,
         257,
         257,
+        287,
         287,
         287,
         287,
@@ -4925,7 +4925,7 @@
         49,
         50,
         50,
-        50
+        51
       ],
       "hourly": [
         1,
@@ -5118,7 +5118,7 @@
         1,
         1,
         0,
-        0
+        1
       ],
       "price_series": [
         350,
@@ -5314,7 +5314,7 @@
         287
       ],
       "first_at": "2026-06-01T22:20:43+03:00",
-      "last_at": "2026-12-06T18:51:39+03:00"
+      "last_at": "2026-12-08T13:55:55+03:00"
     },
     {
       "id": "grand-theft-auto-v-playstation5-ps5",
@@ -707282,6 +707282,12 @@
   ],
   "recent": [
     {
+      "title": "Marvel's Avengers Endgame Edition PS4/PS5",
+      "price": 287,
+      "price_string": "287 ₽",
+      "at": "2026-12-08T13:55:55+03:00"
+    },
+    {
       "title": "Big Walk PS5",
       "price": 257,
       "price_string": "257 ₽",
@@ -707514,12 +707520,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-06T11:47:13+03:00"
-    },
-    {
-      "title": "Rayman Legends Retold Deluxe Edition PS5",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-06T08:57:54+03:00"
     }
   ]
 }
