@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-09T21:14:34Z",
-  "generated_at": "2026-12-09T21:17:23Z",
-  "count": 11655,
+  "catalog_id": "2026-12-09T21:37:40Z",
+  "generated_at": "2026-12-09T21:41:29Z",
+  "count": 11662,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-09T21:16:42Z",
+      "catalog_added_at": "2026-12-09T21:39:38Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-09T21:16:42Z",
+      "catalog_added_at": "2026-12-09T21:39:38Z",
       "rent_days": [
         1,
         7,
@@ -2726,6 +2726,142 @@
       "catalog_added_at": "2026-10-20T12:53:33Z"
     },
     {
+      "id": "wish-upon-a-llama",
+      "slug": "wish-upon-a-llama",
+      "sku": "rent-wish-upon-a-llama",
+      "title": "Wish Upon A Llama PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Ролевая игра",
+      "categories": [],
+      "publisher": "Whitethorn Games, Inc.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0619/fa4ef28db5655778d1087706c04e2fbe79e147572a042954.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0619/4395091bb1581d73f096609d1aefb650611fc28a26a88925.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0619/6730fb726b18a35c9b3870ba169efa896cabc72514159044.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0619/cc0345612bd62ca2080a1c442937951ed3b3f1901e8b28a0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0619/db5b8c51bce5ef77e3ebfe53a7b02518e87d9b3437c9b316.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0619/5517dbeec0e7c037a73d68f97fa32222ce642649ccf9cfbf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0619/3ce91f076239dc230399fe5a7fb45bd3517c728cbdf01f73.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0619/fdff94a91f88a92639254b8d6a171e6b43f8266e150806a0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0619/b7b5775b8d443f95086a3f2d77166305894936f156ae4b6c.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019163",
+      "description": "Wish Upon A Llama PS5 - это веселая сказка от создателей Uncharted, в которой ты играешь за львенка по имени Умбру. Парень не просто мечтает о ламе, но и буквально перепрыгивает через головы врагов, чтобы сбить их со своих желаний.\n\nГлавный герой обладает уникальной способностью - он может телепортироваться, пока его задние лапы находятся в воздухе. Это позволяет совершать невероятные скачки по лесу и вступать в схватки в самых неожиданных местах.",
+      "seo_title": "Wish Upon A Llama PS5 аренда игры",
+      "seo_descr": "Аренда Wish Upon A Llama PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T21:37:12Z"
+    },
+    {
+      "id": "shikhondo-blue-pieta",
+      "slug": "shikhondo-blue-pieta",
+      "sku": "rent-shikhondo-blue-pieta",
+      "title": "Shikhondo: Blue Pieta PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Аркада, Экшен, Шутер",
+      "categories": [],
+      "publisher": "CFK Co., Ltd.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/246ff5160e74f4a5abcde1d2f222e694fc08a1522ae4966a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/2e49e17df05dc9ffed200fbb464e570807b26a401ab3a8ee.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/cc2c1b1d77d1d0a6f7a7afc4d9e2f5c7fd736b7ee611d41a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/9942133e465ddd6742ccf0bf00717563a7a8c3ca0b36bbe0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/effa9656d35d45dd6fd71ecb408ca80ba19211e63dbb2f0a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/96a8e3c9a1c0d708db6c3691d1f015351b86a125dceb386f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/a19bd7ac21b3e196feeb3935b17668b2dd9be304c13d272a.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019426",
+      "description": "В Shikhondo: Blue Pieta от создателей легендарной Vampire: The Masquerade мы снова погружаемся в мир мафии с призраками и кровью. Это мрачная ролевая игра, где за каждым убийством скрывается сложная история о власти, лести и вечном поиске себя.\n\nЗдесь нет простого выбора между добром и злом - каждый ваш шаг меняет судьбу клана и самого персонажа. Вам предстоит управлять картами влияния, пророчиями и магией, чтобы выжить в мире, где смерть не ждет никого.",
+      "seo_title": "Shikhondo: Blue Pieta PS5 аренда игры",
+      "seo_descr": "Аренда Shikhondo: Blue Pieta PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T21:36:56Z"
+    },
+    {
       "id": "professor-layton-and-the-new-world-of-steam",
       "slug": "professor-layton-and-the-new-world-of-steam",
       "sku": "rent-professor-layton-and-the-new-world-of-steam",
@@ -2931,6 +3067,75 @@
       "catalog_added_at": "2026-12-09T16:25:43Z"
     },
     {
+      "id": "machine-mind",
+      "slug": "machine-mind",
+      "sku": "rent-machine-mind",
+      "title": "Machine Mind PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "TARGEM GAMES",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2309/642b506e00f49eb9858376f1d72cb4b072570f40c057b905.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/8697edfcf1c609418168639226c8d2afe2a14a96e40c12a5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/bcd0cbd2f96a1bb47a9405d4761d591c0bbb3db773b639fd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/3ce81e78cc0b44f8c655cd0d27651dd8e3ab679af0fbba62.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/2c755fca3e5e61d6d04a197babbea8b1fe536d75dc109089.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/804a50735baa54b826635f508ef982b6f5aa702100252f7e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/6054e844fb5d358ad888920183eab4385f182ef5d666e368.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/301223c81d0976f7b67c0bc4010e8e90ff5d9641d5620026.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/6c39e5a336b02ad013f981bbe6263cb78b903988ade8c2ca.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019449",
+      "description": "В Machine Mind от Sony вы попадаете в пугающий киберпанк-будущий, где каждый шаг может стать последним. Охотник за данными - это не просто работа, а тяжелый труд, за который приходится отдавать часть человеческих прав, и вы быстро понимаете цену своих побед.\n\nИгровой процесс строится на напряженном ритме: вас преследуют враги с искусственным интеллектом, способным подстроиться под любые действия. В каждой миссии нужно балансировать между агрессивной атакой и хитрой стратегией, постоянно анализируя обстановку, чтобы выжить и достичь цели.\n\nЕсли вы любите динамичный экшен в стиле Cyberpunk 2077 с элементами хоррора - эта игра точно вас заинтересует. Ощутите напряжение, которое нарастает к каждому финалу, и поймите, сколько сил стоит удержать свою человечность в мире безжалостной машины.",
+      "seo_title": "Machine Mind PS5 аренда игры",
+      "seo_descr": "Аренда Machine Mind PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T21:36:28Z"
+    },
+    {
       "id": "last-battalion-defense",
       "slug": "last-battalion-defense",
       "sku": "rent-last-battalion-defense",
@@ -2997,6 +3202,282 @@
       "seo_descr": "Аренда Last Battalion Defense PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-09T16:25:43Z"
+    },
+    {
+      "id": "gg-party",
+      "slug": "gg-party",
+      "sku": "rent-gg-party",
+      "title": "GG-Party PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Гонки, Party, Казуальная",
+      "categories": [],
+      "publisher": "Saman Razavi trading as GoraGames",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2222/8e0a942a5ecf5a35bb7d63257d6e51cb0f271104a4ecac91.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2318/fb900c3f06df9b746cf032d34ea4c37713dd5ceec17c8898.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2318/194c6ee1754bc642d5d80ce6a313ed34c5e74aeb3d66bda7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2318/b5ac36c697bbd101cb8672248bb48817618ffc2f44dd6936.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2318/14b391ca856dca84b8fac49557bafa1ba7813b6718944526.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2318/26a868a6ab77681e34668ed80fd37ba9b556d06ba8d7e7a9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2318/423b37e27ef27738e9ba183ed7c44f3d053ee027e33bd7e8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2318/92da48dcba16f77b17dee7da52a6b9fbe1a018e4035d3015.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2318/f7e1a1f46e979bf3092219794ccc5c76accd57660576bbb2.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10016692",
+      "description": "Представь вечеринку, где каждый гость приносит свой любимый жанр - от экшен до хоррора! В GG-Party это реальность.\n\nЗдесь можно поиграть с друзьями в веселые кроссоверы, зацепить жуткие приключения или просто расслабиться в уютной RPG. У каждого найдется место для своих увлечений.\n\nЗаходи и убедись: лучшие игры - те, что играют вместе!",
+      "seo_title": "GG-Party PS5 аренда игры",
+      "seo_descr": "Аренда GG-Party PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T21:37:27Z"
+    },
+    {
+      "id": "console-archives-front-line",
+      "slug": "console-archives-front-line",
+      "sku": "rent-console-archives-front-line",
+      "title": "Console Archives FRONT LINE PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "HAMSTER CORPORATION",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2609/93970c9a9bfc60f8435ae33decde3158357065463abb3c46.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/9164a2ddd42f134bcce15ec39fdcf09ca13f0d6e914c77e7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/aaa22469b5be15d519a53779212f58b66ebd3b583a110181.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/2f169b0068e0253fe986581712aad964c0e5b9146640caef.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/854df63df6c282501a32930cfa76bcc7398d86be76998646.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/202154758572a0279033c331ac395708e7acc1031e1c9067.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/40337215b3fda706021e6e83fb01ed299eaf348e931829e1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/2a50d7d89e9225d7ae9eeb8ef5b5b2930b8f43e9bdc1075d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/4c990dfbdb67b0ed17eb1ecb997bed309f973b0fa2cce6dc.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019777",
+      "description": "Вот она - легенда «Передовой линии», теперь уже на PlayStation 5! Эту игру можно смело назвать эстетическим триумфом, где каждая деталь отрисована с невероятной тщательностью. Визуальная составляющая просто переполняет экран яркими цветами и плавными анимациями, создавая атмосферу настоящего боевика.\n\nИгра построена вокруг одной главной идеи: «не убей - не давай проиграть». Это классическая тактика ближнего боя с глубоким погружением в механику, где каждое движение имеет значение. Анимации атак выглядят настолько реалистично, что кажется, будто ты стоишь прямо на поле битвы вместе со своим персонажем.\n\nЭто идеальный выбор для тех, кто ищет качественную, красивую игру без лишнего шума. FRONT LINE PS5 - это чистый боевой экшн с упором на стиль и атмосферу, которую стоит попробовать обязательно.",
+      "seo_title": "Console Archives FRONT LINE PS5 аренда игры",
+      "seo_descr": "Аренда Console Archives FRONT LINE PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T21:36:04Z"
+    },
+    {
+      "id": "arcade-archives-2-space-chaser",
+      "slug": "arcade-archives-2-space-chaser",
+      "sku": "rent-arcade-archives-2-space-chaser",
+      "title": "Arcade Archives 2 SPACE CHASER PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "HAMSTER CORPORATION",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2608/19c63175aacf715b517e9272f7c299186fb91f1f2c17bc67.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/9683dfbc74fc7c7a77ca5ec6c24324330a701d00d508d726.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/0a89376eb5212679a437ef818b2c4400c4aae468e5b13705.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/8635f6eaae388138ab822a1ccabe4480f78f88b86e5f0ade.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/d5cdde80ac1e5614eea316549febb4b2ddd956296025c9d7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/b6f091e2de7c051ffe4d82406d71df0728d12307487f67db.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/28d71e65a3ceb961c1bc28fbe1d73cb7d7afce35cdeac368.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/a02c5586f6eacc56c517747f5ec0d2be49f1e3f6fad0fded.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/67bf796bcd5695b9a0d6f2e71f710da8e3e2bbee963904b7.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020943",
+      "description": "Мечтаете о настоящих аркадных гонках? Arcades Archives 2 Space Chaser заберет вас прямо в космос с безумной скоростью. Это не просто симулятор, а настоящий ретро-флагман от Sega, который переписан под современные консоли, но сохраняет всю ту самую харизму старых машин.\n\nВам придется управлять грузовиком и спасать планету от метеоритов в стиле 8-битных гонек прошлого. Здесь царят яркие цвета, мощная музыка и динамичный геймплей, где каждая секунда полета на полную катушку.\n\nСоберите коллекцию аркадных шедевров, попробуйте свои силы в этом легендарном приключении и погрузитесь в атмосферу настоящего ретро-космоса прямо у себя дома.",
+      "seo_title": "Arcade Archives 2 SPACE CHASER PS5 аренда игры",
+      "seo_descr": "Аренда Arcade Archives 2 SPACE CHASER PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T21:35:43Z"
+    },
+    {
+      "id": "arcade-archives-2-front-line",
+      "slug": "arcade-archives-2-front-line",
+      "sku": "rent-arcade-archives-2-front-line",
+      "title": "Arcade Archives 2 FRONT LINE PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "HAMSTER CORPORATION",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2610/af4efb66f9af9717ba88ee95736881e015821d21d84ced38.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/899e0ee04a1309f0f367e90673006bb1418846b263da9ef3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/2a7e498a46bdd5a8951397212d05988463db314f933d4faf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/745c0263881fd2ef4b949236204ecd96a110050459cfcb5c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/81762dc10e55f7b601d05064e867ff9cb9d0851cce563e0f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/d7bce107df7d56f9ebca8ba153174a60c5545c2218f3bcd3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/650570ea8b62a311310df630921fd87b3b30b1809b616a3b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/1acb0fab3a284d813344bce9b3a9de1bfb77ffe5db914488.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/bf4e7daffac37426e60da227ff0c65cfd1d3c4d407b80b27.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020511",
+      "description": "Arcade Archives 2: Front Line - это культовый хит-пародия от Sega, которая на PS5 выглядит свежо и детально. В игре собраны главные шедевры аркадного мира 90-х, включая Streets of Rage, OutRun, Double Dragon и другие легенды.\n\nОсобенность серии в том, что современные графики и звук не закрывают оригинальный геймплей, а делают его еще более захватывающим. Отличная полигональная графика и динамичные бои с живучими врагами придают игре настоящий драйв.\n\nЭто идеальный выбор для тех, кто хочет вернуться в лучшие времена аркад или просто оценить, как изменилось качество консолей за последние 25 лет.",
+      "seo_title": "Arcade Archives 2 FRONT LINE PS5 аренда игры",
+      "seo_descr": "Аренда Arcade Archives 2 FRONT LINE PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T21:35:19Z"
     },
     {
       "id": "aeruta",
