@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-09T15:14:23Z",
-  "generated_at": "2026-12-09T15:18:33Z",
-  "count": 11651,
+  "catalog_id": "2026-12-09T15:30:10Z",
+  "generated_at": "2026-12-09T15:34:39Z",
+  "count": 11655,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-09T15:17:06Z",
+      "catalog_added_at": "2026-12-09T15:32:48Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-09T15:17:06Z",
+      "catalog_added_at": "2026-12-09T15:32:48Z",
       "rent_days": [
         1,
         7,
@@ -2791,6 +2791,276 @@
       "seo_descr": "Аренда Professor Layton and the New World of Steam PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-11-21T11:54:33Z"
+    },
+    {
+      "id": "parcel-simulator",
+      "slug": "parcel-simulator",
+      "sku": "rent-parcel-simulator",
+      "title": "Parcel Simulator PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Симулятор",
+      "categories": [],
+      "publisher": "SURPRISE ATTACK PTY LTD",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0706/5fe7c224dfd2cdacb0df5150f3be3e032ce7ed1ff2f2ab45.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2923/f71ae4ed36f6711a82df6d56cd9514de407faeb5e5921a40.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2923/7b9be84eafd63abd3ca3b6489ba3af3731957f1be5b1cd61.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2923/cfb9722161547d27ebd5ec1cf9836eca837770de4432d31f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2923/b803574ba934726db68d146e6dfafd1e2ff4ea51398bf5ab.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2923/29bcc8f5da2332df848df50a5f68abc28320911831270686.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2923/de4f25a9524e8ccdb5c502e2362b5dc03f5744be112d7a4c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2923/dc8b6ff5517a080172e176735b722ee45024a73d12147ad1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2923/f0918765486dbbe93ebf5392ea5453a57ab98b3b01a9b46d.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020079",
+      "description": "Симулятор управления грузовиками от Gran Turismo готов к игре на консоли PlayStation 5! Разработчики перенесли механику из популярного PC-проекта и адаптировали её под мощь нового поколения.\n\nВы управляете реальными грузовыми автомобилями, которые можно увидеть на дорогах Японии. В игре продуманы детальные системы управления: от плавных переключений передач до сложной парковки в тесных кварталах.\n\nОтправляйтесь на работу и доставляйте грузы к клиентам с максимальным уровнем сервиса. Парк автомобилей постоянно расширяется новыми моделями, а динамичная музыка Gran Turismo создаёт идеальный фон для ваших перевозок.",
+      "seo_title": "Parcel Simulator PS5 аренда игры",
+      "seo_descr": "Аренда Parcel Simulator PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T15:29:34Z"
+    },
+    {
+      "id": "ninja-baseball-league-man-bases-loaded",
+      "slug": "ninja-baseball-league-man-bases-loaded",
+      "sku": "rent-ninja-baseball-league-man-bases-loaded",
+      "title": "Ninja Baseball League-Man: Bases Loaded PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "City-Connection Co., Ltd.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0107/16fddf23a7932eda85da9b1b93d517f9167cfe36b9a2a766.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1410/d9079566e9afcad74764582c68d2370a842abf160e968d02.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1410/66d6cf43a80102225fdcf6ed87e2fc803a2e131817c976a6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1410/2ef2844f6864f2e10d2442b4143af66d4acd8c0251ff504c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1410/17048b2cfc36917441c1373141f38c741e4b847551886f52.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1410/00fba4297f61ab78421aeb5a71151b341a88ba6273f9157a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1410/4c859dd0e9616e2f7f9942ebb6d409ada8686bae015bd1cd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1410/55d3f785f5f9e49a3c526e4a8f5bb9cac050283cae218d7e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1410/1e54c3295be9f460fd04318a233997bff357b3e427799f53.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10017335",
+      "description": "Представьте себе гонку в бейсбольном лиге, где каждый игрок - ниндзя. Но вместо катания на мече здесь нужно уметь ловить мяч на высокой скорости и быстро бежать по базам. Это динамичный спорт, полный неожиданных ударов и спринтов.\n\nВас ждут сложные тактические задачи: анализировать позицию соперника, выбирать правильный бросок и организовывать команду в реальном времени. Атмосфера напряженного матча на PS5 заставит вас в полной мере погрузиться в этот мир спорта.",
+      "seo_title": "Ninja Baseball League-Man: Bases Loaded PS5 аренда игры",
+      "seo_descr": "Аренда Ninja Baseball League-Man: Bases Loaded PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T15:29:20Z"
+    },
+    {
+      "id": "last-battalion-defense",
+      "slug": "last-battalion-defense",
+      "sku": "rent-last-battalion-defense",
+      "title": "Last Battalion Defense PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен, Стратегия, Шутер",
+      "categories": [],
+      "publisher": "Dinomore Games Yazilim Oyun Teknolojileri Limited Sirketi",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 1.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1908/f140280efad5208274e0dee452d63e1ef377e6c658682c26.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202601/2016/e370dab225777ef82d134dbd08641d7c1c4d1776b2f7d4cc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202601/2016/5906a50f0c52771a6bd48719d6061a23b075d4e7b684c47b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202601/2016/186c5c7ef864b8a4543c7cec2ca9f0f52bc6e2b0fd1bf984.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202601/2016/1d1315c7dc78b698e5e6d347e673887305c478d27d0e162c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202601/2016/e21a5d98e55fa3e7f9ff9dd6d71fbe101d73d565365b2cec.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202601/2016/3b9f84ae24927777022288568725b324dcbb2fa7f356994c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202601/2016/b4916f35f27000505f156dcf8ae21a0bb7e75a45f7bc02f2.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10018143",
+      "description": "Последний отряд защиты на PlayStation 5 - это мрачная тактическая шутерка с элементами выживания и RPG. Вы играете за солдата в открытом мире, полном зомби-апокалипсиса, где каждая пуля может спасти жизнь или стать последней.\n\nВ игре много прокачиваемого оружия, умного вооружения и уникальных скиллов, которые позволяют выживать в самых опасных локациях. Вы можете строить укрытия, взаимодействовать с миром и объединять силы, чтобы одолеть стаи врагов.\n\nЭто отличная игра для совместной игры с друзьями или одиночки, которому нечего делать дома. Готовы к битве?",
+      "seo_title": "Last Battalion Defense PS5 аренда игры",
+      "seo_descr": "Аренда Last Battalion Defense PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T15:29:49Z"
+    },
+    {
+      "id": "aeruta",
+      "slug": "aeruta",
+      "sku": "rent-aeruta",
+      "title": "Aeruta PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен, Симулятор",
+      "categories": [],
+      "publisher": "GRAVITY GAME ARISE Co., Ltd.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1808/25c797dbcd8167fe7d181d7e27c6654d9546eb7ce4f89d6c.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1906/12961a6225637f58e242e90506b55cac2108a537837c69bb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1906/9dcb505ef98e1cfd0b7332ffd56a46abca7cccb4f3c39e06.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1906/86f57b640ae46dc8859135e1ec51dec6700cb76d0d45b66c.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019757",
+      "description": "Аэрута на PlayStation 5 - это не просто игра, а полноценное приключение в мире Альтерреи, где каждый шаг имеет значение. Ты окачешься в опасном Королевстве Мира, полном загадочных сокровищ и суровых испытаний, и тут же столкнешься с тайной, которая может разрушить весь мир.\n\nВедущая по имени Лавиния с детства обещала найти источник, способный вернуть жизнь всему живому в Альтеррее. Но за этой целью скрывается нечто гораздо более страшное - существо, готовое уничтожить всё на своём пути ради личной мести.\n\nТвоя задача - помочь героине справиться со злом и спасти мир от гибели. Выбирай свою сторону, решай моральные дилеммы и проверяй себя: хватит ли сил быть тем, кто изменит ход истории?",
+      "seo_title": "Aeruta PS5 аренда игры",
+      "seo_descr": "Аренда Aeruta PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-09T15:28:54Z"
     },
     {
       "id": "a-o-t-3",
