@@ -1,8 +1,8 @@
 {
   "version": 1,
   "catalog_id": "2026-12-09T01:11:04Z",
-  "generated_at": "2026-12-09T01:13:57Z",
-  "count": 11650,
+  "generated_at": "2026-12-09T01:34:39Z",
+  "count": 11652,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -363046,39 +363046,39 @@
       "platform": "PS5",
       "prices": {
         "p2": {
-          "1": 287,
-          "7": 359,
-          "14": 499,
-          "21": 545,
-          "28": 645,
-          "56": 1161
+          "1": 312,
+          "7": 390,
+          "14": 690,
+          "21": 790,
+          "28": 890,
+          "56": 1602
         },
         "p3": {
-          "1": 367,
-          "7": 459,
-          "14": 599,
-          "21": 645,
-          "28": 745,
-          "56": 1341
+          "1": 472,
+          "7": 590,
+          "14": 790,
+          "21": 890,
+          "28": 990,
+          "56": 1782
         }
       },
       "prices_p2": {
-        "1": 287,
-        "7": 359,
-        "14": 499,
-        "21": 545,
-        "28": 645,
-        "56": 1161
+        "1": 312,
+        "7": 390,
+        "14": 690,
+        "21": 790,
+        "28": 890,
+        "56": 1602
       },
       "prices_p3": {
-        "1": 367,
-        "7": 459,
-        "14": 599,
-        "21": 645,
-        "28": 745,
-        "56": 1341
+        "1": 472,
+        "7": 590,
+        "14": 790,
+        "21": 890,
+        "28": 990,
+        "56": 1782
       },
-      "price_min": 287,
+      "price_min": 312,
       "lang_label": "На русском языке! (субтитры)",
       "genre": "Приключение, Экшен",
       "categories": [],
@@ -783561,6 +783561,80 @@
       "from_vserent_cod": true
     },
     {
+      "id": "call-of-duty-ghost",
+      "slug": "call-of-duty-ghost",
+      "sku": "rent-call-of-duty-ghost",
+      "title": "Call of Duty Ghost PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 200,
+          "7": 250,
+          "14": 400,
+          "21": 699,
+          "28": 799,
+          "56": 1438
+        },
+        "p3": {
+          "1": 280,
+          "7": 350,
+          "14": 500,
+          "21": 799,
+          "28": 899,
+          "56": 1618
+        }
+      },
+      "prices_p2": {
+        "1": 200,
+        "7": 250,
+        "14": 400,
+        "21": 699,
+        "28": 799,
+        "56": 1438
+      },
+      "prices_p3": {
+        "1": 280,
+        "7": 350,
+        "14": 500,
+        "21": 799,
+        "28": 899,
+        "56": 1618
+      },
+      "price_min": 200,
+      "lang_label": "На языке оригинала",
+      "genre": "Шутер",
+      "categories": [
+        "Call of Duty"
+      ],
+      "publisher": "Activision",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "",
+      "is_preorder": false,
+      "is_new": false,
+      "image_url": "https://static.tildacdn.com/stor3834-3265-4365-a662-646463373535/84707849.png",
+      "screenshots": [
+        "https://static.tildacdn.com/stor6434-6234-4631-b365-376639326136/72755470.jpg",
+        "https://static.tildacdn.com/stor3462-3666-4562-b561-306236373436/66033657.jpg",
+        "https://static.tildacdn.com/stor3539-6234-4064-a332-383466356233/47586790.jpg",
+        "https://static.tildacdn.com/stor6435-6564-4566-b139-616365306364/81226904.jpg",
+        "https://static.tildacdn.com/stor3436-6561-4437-b336-313239316166/45129969.jpg",
+        "https://static.tildacdn.com/stor3562-3466-4538-a230-373231336561/99823203.jpg",
+        "https://static.tildacdn.com/stor3633-6166-4131-a633-343631626461/98474954.jpg",
+        "https://static.tildacdn.com/stor3533-3963-4963-b130-316133366237/11037293.jpg",
+        "https://static.tildacdn.com/stor3366-3366-4133-a563-336465323161/30479435.jpg",
+        "https://static.tildacdn.com/stor6363-3037-4432-b461-623938326166/18502198.jpg"
+      ],
+      "store_url": "",
+      "description": "Вот классика от первого лица, которая не стареет никогда. В Ghost ты можешь выбить врагов из засад, навести утиль и, конечно же, забрать всё необходимое с собой.\n\nОсобенность этой версии - возможность играть как в одиночку, так и с друзьями до 4 человек. Выбирай удобное оружие, подстрели кого-нибудь для опыта и побеждай в любом режиме.",
+      "seo_title": "Call of Duty Ghost PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Call of Duty Ghost PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2020-01-01T00:00:00Z",
+      "from_vserent_cod": true
+    },
+    {
       "id": "call-of-duty-cold-war",
       "slug": "call-of-duty-cold-war",
       "sku": "rent-call-of-duty-cold-war",
@@ -783694,6 +783768,75 @@
       "description": "Call of Duty: Black Ops III - настоящий бой за выживание в мире зомби.  \n\nТут не просто сражения - есть 8 переработанных карт, 20 флаконов Liquid Divinium и новые жевательные перки для режима Зомби.  \n\nКамуфляж «Улучшайзер» делает тебя незаметным среди толпы мёртвых.  \n\nИгра включает полноценную кампанию, сетевую игру и всё - от боя до хаоса в зомби-режиме.",
       "seo_title": "Call of Duty Cold Black Ops III PS4/PS5 аренда игры",
       "seo_descr": "Аренда Call of Duty Cold Black Ops III PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2020-01-01T00:00:00Z",
+      "from_vserent_cod": true
+    },
+    {
+      "id": "call-of-duty-black-ops-iiii",
+      "slug": "call-of-duty-black-ops-iiii",
+      "sku": "rent-call-of-duty-black-ops-iiii",
+      "title": "Call of Duty Black Ops IIII PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На языке оригинала",
+      "genre": "Шутер",
+      "categories": [
+        "Call of Duty"
+      ],
+      "publisher": "Activision",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "",
+      "is_preorder": false,
+      "is_new": false,
+      "image_url": "https://static.tildacdn.com/stor3033-3930-4430-b639-343466626133/64360905.jpg",
+      "screenshots": [
+        "https://static.tildacdn.com/stor6564-3931-4663-b832-366137336436/48914526.jpg",
+        "https://static.tildacdn.com/stor3934-6532-4333-a165-643835663339/18770921.jpg",
+        "https://static.tildacdn.com/stor3435-3834-4061-a532-333431396333/23643838.jpg",
+        "https://static.tildacdn.com/stor3962-3263-4562-a363-383532333037/34495900.jpg",
+        "https://static.tildacdn.com/stor3630-3439-4437-b563-363139616664/66565742.jpg"
+      ],
+      "store_url": "",
+      "description": "Тот самый «черное окно» снова вернулся, и на этот раз он уже в четвертом сезоне. Call of Duty Black Ops IV - это культовая серия с уникальной историей временных путешествий, где один герой должен пережить несколько эпох ради спасения мира.\n\nСейчас игра вышла и на PS5, сохраняя всю хардкорную атмосферу оригинала. Ожидается, что новая часть выйдет в следующем году, но пока этот тайтл остается главным событием сезона для фанатов экшена и стратегии.",
+      "seo_title": "Call of Duty Black Ops IIII PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Call of Duty Black Ops IIII PS4/PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2020-01-01T00:00:00Z",
       "from_vserent_cod": true
