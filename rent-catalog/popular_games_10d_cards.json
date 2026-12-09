@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-08",
-  "updated_at": "2026-12-08T13:59:47.328557+03:00",
+  "built_date_msk": "2026-12-09",
+  "updated_at": "2026-12-09T03:00:38.836516+03:00",
   "days": 10,
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "pct": 35,
+      "pct": 37,
       "title": "Hela: of Mice & Magic PS5",
       "title_src": "Hela: of Mice & Magic PS5",
       "slug": "hela-of-mice-magic",
@@ -18,7 +18,7 @@
     },
     {
       "rank": 2,
-      "pct": 13,
+      "pct": 9,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -28,7 +28,7 @@
     },
     {
       "rank": 3,
-      "pct": 8,
+      "pct": 9,
       "title": "God of War Sons of Sparta PS5",
       "title_src": "God of War Sons of Sparta PS5",
       "slug": "god-of-war-sons-of-sparta",
@@ -38,7 +38,7 @@
     },
     {
       "rank": 4,
-      "pct": 8,
+      "pct": 9,
       "title": "Froggy Hates Snow PS5",
       "title_src": "Froggy Hates Snow PS5",
       "slug": "froggy-hates-snow",
@@ -48,27 +48,7 @@
     },
     {
       "rank": 5,
-      "pct": 8,
-      "title": "Shrek 2 Remastered PS5",
-      "title_src": "Shrek 2 Remastered PS5",
-      "slug": "shrek-2-remastered",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1520/55a2d8335f4cf30e94ae7747778dc007fda46a2c963e44ac.png",
-      "price_min": 591,
-      "price_day": 591
-    },
-    {
-      "rank": 6,
-      "pct": 8,
-      "title": "UFC 6 PS5",
-      "title_src": "UFC 6 PS5",
-      "slug": "ufc-6",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/83baec5746075ec3e379c096dfe68111095c91cb7139a633.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
-      "rank": 7,
-      "pct": 5,
+      "pct": 6,
       "title": "CONTROL Resonant PS5",
       "title_src": "CONTROL Resonant PS5",
       "slug": "control-resonant",
@@ -77,8 +57,8 @@
       "price_day": 392
     },
     {
-      "rank": 8,
-      "pct": 5,
+      "rank": 6,
+      "pct": 6,
       "title": "Outward Definitive Edition PS4/PS5",
       "title_src": "Outward Definitive Edition PS4/PS5",
       "slug": "outward-definitive-edition",
@@ -87,24 +67,44 @@
       "price_day": 286
     },
     {
-      "rank": 9,
-      "pct": 5,
-      "title": "Clive Barker's Hellraiser: Revival PS5",
-      "title_src": "Clive Barkers Hellraiser: Revival PS5",
-      "slug": "clive-barker-s-hellraiser-revival",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
-      "price_min": 390,
-      "price_day": 390
-    },
-    {
-      "rank": 10,
-      "pct": 5,
+      "rank": 7,
+      "pct": 6,
       "title": "Mafia: The Old Country PS5",
       "title_src": "Mafia: The Old Country PS5",
       "slug": "mafia-the-old-country",
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/06f677b905f8794395b855a0de3e9fcb42b567e78c50aaed.png",
       "price_min": 286,
       "price_day": 286
+    },
+    {
+      "rank": 8,
+      "pct": 6,
+      "title": "Shrek 2 Remastered PS5",
+      "title_src": "Shrek 2 Remastered PS5",
+      "slug": "shrek-2-remastered",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1520/55a2d8335f4cf30e94ae7747778dc007fda46a2c963e44ac.png",
+      "price_min": 591,
+      "price_day": 591
+    },
+    {
+      "rank": 9,
+      "pct": 6,
+      "title": "Split Fiction PS5",
+      "title_src": "Split Fiction PS5",
+      "slug": "split-fiction",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2918/90ad70c1ef581f93454184750cba9e0ca37bc7e30a4d1f55.png",
+      "price_min": 359,
+      "price_day": 359
+    },
+    {
+      "rank": 10,
+      "pct": 6,
+      "title": "UFC 6 PS5",
+      "title_src": "UFC 6 PS5",
+      "slug": "ufc-6",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/83baec5746075ec3e379c096dfe68111095c91cb7139a633.png",
+      "price_min": 392,
+      "price_day": 392
     }
   ]
 }
