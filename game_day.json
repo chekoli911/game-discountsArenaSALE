@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T02:06:24Z",
-  "server_time_utc": "2026-12-08T02:06:24Z",
+  "updated_at": "2026-12-09T02:04:06Z",
+  "server_time_utc": "2026-12-09T02:04:06Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-09T02:00:00Z",
-  "expires_at": "2026-12-09T02:00:00Z",
+  "next_rotation_at": "2026-12-10T02:00:00Z",
+  "expires_at": "2026-12-10T02:00:00Z",
   "prices_p2": {
     "7": 100,
     "14": 100,
@@ -21,10 +21,61 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-09T02:00:00Z"
+    "next_rotation_at": "2026-12-10T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "alien-isolation-ps4-ps5",
+      "title": "Alien: Isolation PS4/PS5",
+      "description": "В «Alien: Isolation» вы научитесь, что такое настоящий страх. Сюжет разворачивается спустя 15 лет после событий фильма «Чужой»: дочь Эллен Рипли, Аманда, должна выяснить правду о исчезновении матери на заброшенной космической станции.\n\nВам предстоит встретиться с безжалостным ксеноморфом и доведенными до отчаяния людьми в полной изоляции. Выживут только те, кто сможет быстро принимать решения и пользоваться своим главным оружием - разумом.",
+      "image_url": "https://static.tildacdn.com/stor6130-6464-4636-b466-393130306536/81567062.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/cdn/EP0177/CUSA00362_00/FREE_CONTENTMAkDuqNJQmhLtxm13Hnb/ALIEN_01.jpg",
+        "https://image.api.playstation.com/cdn/EP0177/CUSA00362_00/FREE_CONTENTjlTBHsKXcDa9uGlc5utm/ALIEN_02.jpg",
+        "https://image.api.playstation.com/cdn/EP0177/CUSA00362_00/FREE_CONTENTLlsRomYw7ZcUfbLGinp6/ALIEN_03.jpg",
+        "https://image.api.playstation.com/cdn/EP0177/CUSA00362_00/FREE_CONTENTRrseiT0Iha5sqtdo2Llf/ALIEN_04.jpg",
+        "https://static.tildacdn.com/stor6130-6464-4636-b466-393130306536/81567062.jpg"
+      ],
+      "release_date": "7/10/2014",
+      "publisher": "SEGA EUROPE LTD",
+      "platforms": "PS4",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.62,
+      "store_url": "https://store.playstation.com/en-tr/concept/200213",
+      "tilda_uid": "955271796722",
+      "sku": "",
+      "external_id": "p1ImKxx3YKVH3AmlF2k4",
+      "url": "http://arenapsgm.ru/tproduct/955271796722-alien-isolation-ps4-ps5",
+      "expires_at": "2026-12-10T02:00:00Z",
+      "published_at": "2026-12-09T02:04:06Z",
+      "prices": {
+        "p2": {
+          "7": 100,
+          "14": 100,
+          "21": 100,
+          "28": 100
+        },
+        "p3": {
+          "7": 200,
+          "14": 200,
+          "21": 200,
+          "28": 200
+        }
+      },
+      "prices_p2": {
+        "7": 100,
+        "14": 100,
+        "21": 100,
+        "28": 100
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "«Alien: Isolation» снова заставит вас дрожать от страха, погружая в пугающую реальность заброшенной станции через 15 лет после фильма. Вам предстоит выживать перед лицом безжалостного ксеноморфа и доведенных до отчаяния людей, где спасет только ваш разум."
+    }
+  ],
+  "history": [
     {
       "slug": "flatout-4-total-insanity-ps4",
       "title": "FlatOut 4: Total Insanity PS4",
@@ -50,34 +101,31 @@
       "sku": "",
       "external_id": "v0njUNABe25c3aeLPcZk",
       "url": "http://arenapsgm.ru/gamescatalog/tproduct/115034162393-flatout-4-total-insanity-ps4",
-      "expires_at": "2026-12-09T02:00:00Z",
       "published_at": "2026-12-08T02:06:24Z",
       "prices": {
         "p2": {
-          "7": 100,
-          "14": 100,
-          "21": 100,
-          "28": 100
+          "7": 0,
+          "14": 0,
+          "21": 0,
+          "28": 0
         },
         "p3": {
-          "7": 200,
-          "14": 200,
-          "21": 200,
-          "28": 200
+          "7": 0,
+          "14": 0,
+          "21": 0,
+          "28": 0
         }
       },
       "prices_p2": {
-        "7": 100,
-        "14": 100,
-        "21": 100,
-        "28": 100
+        "7": 0,
+        "14": 0,
+        "21": 0,
+        "28": 0
       },
-      "p3_extra": 100,
-      "is_game_day": true,
+      "p3_extra": 0,
+      "is_game_day": false,
       "short_description": "FlatOut вернул безумие с масл-карами и разрушениями. Выбирайте транспорт и выбирайте трюковые режимы на 8 игроков.\n\nБейте пилотов со своей арены, а нитроглицерин заставит вас сесть в кресло!"
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "rage-2-ps4-ps5",
       "title": "RAGE 2 PS4/PS5",
