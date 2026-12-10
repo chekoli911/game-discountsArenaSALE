@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-09",
-  "updated_at": "2026-12-09T05:06:29.237206+03:00",
+  "built_date_msk": "2026-12-10",
+  "updated_at": "2026-12-10T03:00:52.017691+03:00",
   "days": 10,
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "pct": 37,
+      "pct": 42,
       "title": "Hela: of Mice & Magic PS5",
       "title_src": "Hela: of Mice & Magic PS5",
       "slug": "hela-of-mice-magic",
@@ -18,27 +18,7 @@
     },
     {
       "rank": 2,
-      "pct": 9,
-      "title": "Call of Duty: Modern Warfare 4 PS5",
-      "title_src": "Call of Duty: Modern Warfare 4 PS5",
-      "slug": "call-of-duty-modern-warfare-4",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.png",
-      "price_min": 591,
-      "price_day": 874
-    },
-    {
-      "rank": 3,
-      "pct": 9,
-      "title": "God of War Sons of Sparta PS5",
-      "title_src": "God of War Sons of Sparta PS5",
-      "slug": "god-of-war-sons-of-sparta",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0519/7260437aae9056d5bd34225e4fce98ca8bb0ef1cd8e6471f.png",
-      "price_min": 279,
-      "price_day": 279
-    },
-    {
-      "rank": 4,
-      "pct": 9,
+      "pct": 10,
       "title": "Froggy Hates Snow PS5",
       "title_src": "Froggy Hates Snow PS5",
       "slug": "froggy-hates-snow",
@@ -47,18 +27,28 @@
       "price_day": 286
     },
     {
-      "rank": 5,
-      "pct": 6,
-      "title": "CONTROL Resonant PS5",
-      "title_src": "CONTROL Resonant PS5",
-      "slug": "control-resonant",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png",
-      "price_min": 392,
-      "price_day": 392
+      "rank": 3,
+      "pct": 7,
+      "title": "Call of Duty: Modern Warfare 4 PS5",
+      "title_src": "Call of Duty: Modern Warfare 4 PS5",
+      "slug": "call-of-duty-modern-warfare-4",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.png",
+      "price_min": 591,
+      "price_day": 874
     },
     {
-      "rank": 6,
-      "pct": 6,
+      "rank": 4,
+      "pct": 7,
+      "title": "God of War Sons of Sparta PS5",
+      "title_src": "God of War Sons of Sparta PS5",
+      "slug": "god-of-war-sons-of-sparta",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0519/7260437aae9056d5bd34225e4fce98ca8bb0ef1cd8e6471f.png",
+      "price_min": 279,
+      "price_day": 279
+    },
+    {
+      "rank": 5,
+      "pct": 7,
       "title": "Outward Definitive Edition PS4/PS5",
       "title_src": "Outward Definitive Edition PS4/PS5",
       "slug": "outward-definitive-edition",
@@ -67,8 +57,8 @@
       "price_day": 286
     },
     {
-      "rank": 7,
-      "pct": 6,
+      "rank": 6,
+      "pct": 7,
       "title": "Mafia: The Old Country PS5",
       "title_src": "Mafia: The Old Country PS5",
       "slug": "mafia-the-old-country",
@@ -77,8 +67,8 @@
       "price_day": 286
     },
     {
-      "rank": 8,
-      "pct": 6,
+      "rank": 7,
+      "pct": 7,
       "title": "Shrek 2 Remastered PS5",
       "title_src": "Shrek 2 Remastered PS5",
       "slug": "shrek-2-remastered",
@@ -87,8 +77,8 @@
       "price_day": 591
     },
     {
-      "rank": 9,
-      "pct": 6,
+      "rank": 8,
+      "pct": 7,
       "title": "Split Fiction PS5",
       "title_src": "Split Fiction PS5",
       "slug": "split-fiction",
@@ -97,14 +87,24 @@
       "price_day": 359
     },
     {
+      "rank": 9,
+      "pct": 3,
+      "title": "Baldur's Gate 3 PS5",
+      "title_src": "Baldurs Gate 3 PS5",
+      "slug": "baldur-s-gate-3",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/ba706e54d68d10a0eb6ab7c36cdad9178c58b7fb7bb03d28.png",
+      "price_min": 519,
+      "price_day": 519
+    },
+    {
       "rank": 10,
-      "pct": 6,
-      "title": "UFC 6 PS5",
-      "title_src": "UFC 6 PS5",
-      "slug": "ufc-6",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/83baec5746075ec3e379c096dfe68111095c91cb7139a633.png",
-      "price_min": 392,
-      "price_day": 392
+      "pct": 3,
+      "title": "Minecraft PS5",
+      "title_src": "Minecraft PS5",
+      "slug": "minecraft",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0401/670c294ded3baf4fa11068db2ec6758c63f7daeb266a35a1.png",
+      "price_min": 232,
+      "price_day": 232
     }
   ]
 }
