@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T00:20:25+03:00",
-  "updated_at_msk": "11.12.2026 00:20",
+  "updated_at": "2026-12-11T02:20:54+03:00",
+  "updated_at_msk": "11.12.2026 02:20",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3726,
+  "total": 3727,
   "unique_games": 1195,
   "in_demand": 276,
   "one_off": 735,
@@ -4151,7 +4151,7 @@
       "title": "UFC 6 Ultimate Edition PS5",
       "item_id": "8277145222",
       "url": "https://avito.ru",
-      "count": 57,
+      "count": 58,
       "demand": "high",
       "avg_price": 257,
       "min_price": 257,
@@ -4373,7 +4373,7 @@
         57,
         57,
         57,
-        57
+        58
       ],
       "hourly": [
         0,
@@ -4569,7 +4569,7 @@
         1,
         0,
         0,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -4768,7 +4768,7 @@
         257
       ],
       "first_at": "2026-08-18T10:07:46+03:00",
-      "last_at": "2026-12-08T09:12:56+03:00"
+      "last_at": "2026-12-11T00:46:47+03:00"
     },
     {
       "id": "marvel-s-avengers-endgame-edition-ps4-ps5",
@@ -725226,6 +725226,12 @@
   ],
   "recent": [
     {
+      "title": "UFC 6 Ultimate Edition PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-11T00:46:47+03:00"
+    },
+    {
       "title": "Tekken 3 PS4/PS5",
       "price": 257,
       "price_string": "257 ₽",
@@ -725458,12 +725464,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-08T21:26:29+03:00"
-    },
-    {
-      "title": "NHL 2022 PS5/PS4",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-08T20:01:42+03:00"
     }
   ]
 }
