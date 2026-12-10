@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-10T08:29:46Z",
-  "generated_at": "2026-12-10T08:45:37Z",
-  "count": 11665,
+  "catalog_id": "2026-12-10T09:44:19Z",
+  "generated_at": "2026-12-10T09:48:38Z",
+  "count": 11667,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-10T08:32:39Z",
+      "catalog_added_at": "2026-12-10T09:47:22Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-10T08:32:39Z",
+      "catalog_added_at": "2026-12-10T09:47:22Z",
       "rent_days": [
         1,
         7,
@@ -2864,6 +2864,209 @@
       "catalog_added_at": "2026-10-20T12:53:33Z"
     },
     {
+      "id": "robert-on-earth",
+      "slug": "robert-on-earth",
+      "sku": "rent-robert-on-earth",
+      "title": "Robert On Earth PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Ролевая игра",
+      "categories": [],
+      "publisher": "OCEAN MEDIA LLC",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1908/08aab8d6337e47b70fa48e64611b1affd8229e2d4629cee8.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1908/a78235b62494372779e757c47edb58a4b30ec91f10ac7575.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1908/42339d2f3c89b0f33f01d669641a13ae21552f2006cc1a23.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1908/e470dcc799c1eb5a4ba9763f63656f70eff5fa208696dc24.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1908/ca43293afac923aeca43096058668a533e2a6b2e78d7a998.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1908/de9be7ce5b42526721e7794550583d84888ac337c36a3884.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1908/440710b815cd6e7fe897bdb5b3b62bd72748e61d3839e62b.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021469",
+      "description": "Это шедевр от Team Cherry, который доказал всему миру, что инди-игры могут быть зрелищными и захватывающими. Действие разворачивается в постапокалиптической Сибири, где вы играете за Роберта - парня с амбициями, решившего строить башню на горе Иверская.\n\nГлавная фишка здесь - это не просто строительство, а полноценный симулятор жизни в диких условиях. Вам придется лезть по отвесным скалам, копать туннели и выживать против рудереров (мутантов из радиации) и вражеской армии.\n\nПлюс к этому - отличная музыка и атмосфера, которая мгновенно погружает в суровый мир игры. Если хочется чего-то масштабно-эпичного и с душой, то это точно ваш выбор.",
+      "seo_title": "Robert On Earth PS5 аренда игры",
+      "seo_descr": "Аренда Robert On Earth PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T09:43:58Z"
+    },
+    {
+      "id": "border-town",
+      "slug": "border-town",
+      "sku": "rent-border-town",
+      "title": "Border Town PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Ролевая игра",
+      "categories": [],
+      "publisher": "OCEAN MEDIA LLC",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 2.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1714/7e70b9d4eb4dfd53b1bbbc9ba32f871d3b9709de86fa7070.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1714/22050f9cb80e011d3463ca0da04605766facba0cca0c356d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1714/9e36b17c350d1fc0a74a66cde0daefeab8378850ba3ce1b3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1714/45e3f7a0d778ff5b841d1606702451593ab5c3af4e8f8a8a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1714/d109898fa3e4c0f0cd8c792e35ec3a296924a1e30753ab6e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1714/24fedbd18914a6fa33dd4687001b96ceafc07ccd6c5979b6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1714/5bbda722d3c8a75be69fc4b215c56b638da20c6df3d1a195.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021468",
+      "description": "Border Town - это уникальная ролевая игра с открытым миром, которая полностью переносит тебя в жизнь американского индианца из XIX века. Здесь ты не просто управляешь персонажем, а живёшь его историей от юности до старости, выбирая свой путь среди крещёных и некрещённых народов.\n\nИгра предлагает богатую систему прокачки, где каждый выбор влияет на твои способности и возможности. Ты сможешь сражаться в ближнем бою с мечом или стрелять из лука, собирать ресурсы, торговать и строить своё поселение.\n\nОсобенностью Border Town является её глубокое погружение в историческую эпоху: от реалистичной графики до детальности окружения создано так, что ты сразу почувствуешь себя настоящим жителем этих земель.",
+      "seo_title": "Border Town PS5 аренда игры",
+      "seo_descr": "Аренда Border Town PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T09:43:00Z"
+    },
+    {
+      "id": "agent-skunk-stink-ops",
+      "slug": "agent-skunk-stink-ops",
+      "sku": "rent-agent-skunk-stink-ops",
+      "title": "Agent Skunk: Stink Ops PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение, Экшен",
+      "categories": [],
+      "publisher": "Witenovastudio OÜ",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/b02f31baea6ae83dd1bf179f1937469950e9accf3ff807a5.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/c605f31a4a1a2d5c36076c8eb0dbf74e0f418364e8250a31.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/37244901f0a02c3fce96eadd5afce02a34649bd38b2d0acf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/453c22585d6b5d2773efbbb29e5b351ad5c02e829b84481f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/c6a05acc3a2b1999b547affad32f150511107919f58047d1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/3a66e05a72c295bd73b96bcd33afb04b25cc5d0901bf4782.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/077cc36483eff63bb48f025cfbed982edeb201f0b4294334.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/ab1f8f0026d21217ed0298c39ea22a3af8b749540e59421c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/b91223bf9bc432ff101d0756fa552e14c433ab00dafe9aaf.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10017729",
+      "description": "Хватит отравлять воздух вокруг себя в реальной жизни - у Agent Skunk есть свой персональный газгольдер! Вы играете за ароматерапевта, который должен спасти город от экологической катастрофы, вызванной загазованным чудовищем.\n\nВам предстоит смешивать и разбавлять разные виды «смертоносного газа», чтобы нейтрализовать угрозу. Успех зависит только от вашей реакции на запахи и умения быстро находить нужный состав из кучки баночек.\n\nПолный сюжет, много азарта и бесконечные эксперименты с токсичными веществами - это всё готово к прокрутке прямо сейчас на консоли.",
+      "seo_title": "Agent Skunk: Stink Ops PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Agent Skunk: Stink Ops PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T09:42:43Z"
+    },
+    {
       "id": "wish-upon-a-llama",
       "slug": "wish-upon-a-llama",
       "sku": "rent-wish-upon-a-llama",
@@ -3136,6 +3339,75 @@
       "catalog_added_at": "2026-12-09T16:25:43Z"
     },
     {
+      "id": "one-dig-deeper",
+      "slug": "one-dig-deeper",
+      "sku": "rent-one-dig-deeper",
+      "title": "One Dig Deeper PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Аркада",
+      "categories": [],
+      "publisher": "Quanmedia Sp. z o.o.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0215/ac3b42f219a193bb8b3d993c8df34fe5500cee7f4a1ab001.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0102/75012be570b634026a2dd430697aad258210cf7868c55b7c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0102/cd71cbf8c02f35ba0c52e84a6a67450cd21eb5a0f98b6c27.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0102/927f34b5f444ccbea12dcc90f4532c44eac8eac404c59cab.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0102/f0f9e599ddfb5bfeb225592d13ef1f118e6c9e8a40bba333.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0102/78051aa126fe72b7012db032a7933abc4df836f2785c0af4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0102/35d54b6f6c5166bb410b28e4a6b85b4000349a736c0fed19.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0102/58c878231a7bc8a23edea96de533b935caa732e3bd7ce971.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0102/8345d8ee05737ff1c6f29d9ed70e2e810d5cf2910cd4533d.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021753",
+      "description": "В One Dig Deeper на PlayStation 5 ты будешь погружаться в глубины космоса вместе с Келли, астронавтом из миссии «Спутник». Её история - это трогательный и немного горький рассказ о любви к Земле и ностальгии по дому.\n\nПолучишь уникальную возможность отправиться в виртуальный полёт на Марс с помощью VR-шлема, где можно не только увидеть красную планету изнутри, но и даже прикоснуться к её поверхности.\n\nИгра сочетает в себе элементы экшена и глубокой истории, создавая атмосферу настоящего космического путешествия с живым персонажем, который будет реагировать на твои решения.",
+      "seo_title": "One Dig Deeper PS5 аренда игры",
+      "seo_descr": "Аренда One Dig Deeper PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T09:43:40Z"
+    },
+    {
       "id": "ninja-baseball-league-man-bases-loaded",
       "slug": "ninja-baseball-league-man-bases-loaded",
       "sku": "rent-ninja-baseball-league-man-bases-loaded",
@@ -3274,6 +3546,75 @@
       "catalog_added_at": "2026-12-09T22:30:08Z"
     },
     {
+      "id": "lost-found-a-this-bed-we-made-story",
+      "slug": "lost-found-a-this-bed-we-made-story",
+      "sku": "rent-lost-found-a-this-bed-we-made-story",
+      "title": "Lost & Found: A This Bed We Made Story PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "Lowbirth Games Inc.",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2723/950b2fd3874190a8ca90da1e2ce75a3c7dd65396a9f9b04b.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2723/e8fd78dbffbd2a805594db38790a30b22676acdf3ea73e16.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2723/43240964ab2b3dd222148ebd433f0d10aaf3b31b98d51ba2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2723/c03df0ba7b35d3c5502a8f9b72565e43d42a5982bf755785.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2723/d260daa4aeb9c54519e14187ec4d25897acb23465ae331ec.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2723/aa0595a91a90b4bba770a8cbe9498b9fe1d94bc9c0265807.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2723/d5c9530d1d63828f0da4f9673dc33ef85cd92a6a65abdbb9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2723/ee99c79a1209a27eb8705e38357d8970fbd3c6d456a92bb3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2723/34e1e30d6d66f0a101b92a3b09434933abad3437489e7bd5.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021157",
+      "description": "Игра Lost & Found: A Bed We Made - это история о том, как обычные люди пытаются спасти свою жизнь после того, как мир рухнул вокруг них. Сюжет переплетает личные истории с политическим триллером, создавая напряженную атмосферу безысходности и надежды одновременно.\n\nПросто невероятные визуальные эффекты и захватывающая музыкальная тема делают этот опыт по-настоящему зрелищным на консоли PS5. Реалистичная графика погружает прямо в историю, где каждый кадр говорит сам за себя.\n\nЭто идеальный выбор для тех, кто любит сильную драму и качественный геймплей. Если захотите посмотреть, как герои выживают в самых сложных обстоятельствах - берите эту игру!",
+      "seo_title": "Lost & Found: A This Bed We Made Story PS5 аренда игры",
+      "seo_descr": "Аренда Lost & Found: A This Bed We Made Story PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T09:43:20Z"
+    },
+    {
       "id": "last-battalion-defense",
       "slug": "last-battalion-defense",
       "sku": "rent-last-battalion-defense",
@@ -3340,6 +3681,72 @@
       "seo_descr": "Аренда Last Battalion Defense PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-09T16:25:43Z"
+    },
+    {
+      "id": "i-am-cat-vacation",
+      "slug": "i-am-cat-vacation",
+      "sku": "rent-i-am-cat-vacation",
+      "title": "I Am Cat: Vacation PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Simulator, Уникальное, Приключение",
+      "categories": [],
+      "publisher": "NEW FOLDER GAMES LTD",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "09.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1112/e8f66e6447512325cd66e27a7ff2ffe3b1c75c55afd63304.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1112/7b3dd5a5a9e1c6310de5eb120d05c508fa1106b315510108.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1112/f884b8a33b37f912b8c3bed37bac603f3562546e2151a6a4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1112/72aab14c8d9dbcb66c99ef9c1cf01b15f23e04f077f62f1d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1112/13adecf80db99a8aae6bfb3223a9807b20223b8d36d5b44c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1112/7483acd6a6042eb35a2cc9982fd867acc2f4a8e14c9f67e0.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021488",
+      "description": "Посмотри, тут зверь-котофил из «И Am Кэт» наконец отпустит отпуск! 🏝️\n\nГерой - обычная кошка, которая не понимает, почему люди так любят путешествия. Но вот она отправляется на остров с друзьями и совершенно иначе воспринимает воду, песок и лодки.\n\nПутешествие превращается в веселый квест, полный загадок и милых моментов про жизнь котов.",
+      "seo_title": "I Am Cat: Vacation PS5 аренда игры",
+      "seo_descr": "Аренда I Am Cat: Vacation PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T09:42:25Z"
     },
     {
       "id": "gg-party",
@@ -3724,14 +4131,7 @@
       "price_min": 497,
       "lang_label": "",
       "genre": "Экшен",
-      "categories": [
-        "Все игры",
-        "Новинка главная шапка",
-        "Новинки",
-        "Только PS5",
-        "Приключения",
-        "РПГ"
-      ],
+      "categories": [],
       "publisher": "Koei Tecmo Europe Ltd",
       "voice": "",
       "text_translation": "",
@@ -3751,10 +4151,10 @@
         "https://image.api.playstation.com/vulcan/ap/rnd/202607/2108/50802231506c2521b0c166b7d7d09803e941c379fb042ee5.jpg"
       ],
       "store_url": "https://store.playstation.com/en-tr/product/EP4108-PPSA25408_00-APP052554D424C45",
-      "description": "Собери свой идеальный персонажа! Бонус за раннюю покупку доступен всем предзаказчикам до конца года, а платный бонус может появиться позже - всё зависит от выбора и времени оформления заказа.\n\nВключайся в историю Attack on Titan: полное собрание игр с момента начала вплоть до самого финала. Помимо новых напряжённых боев, в обновлении добавлены события, девять легендарных титанов и полностью доработанные культовые сцены из прошлых частей.\n\nУлучши Vertical maneuvering Equipment - теперь ты сможешь парить над головой и атаковать врагов с невероятной свободой маневра. Титаны двигаются непредсказуемее, создавая хаотичные бои, где нужно уворачиваться на лету и использовать гибкую тактику для победы.",
-      "seo_title": "A.O.T. 3 на PS5 аренда игры",
-      "seo_descr": "Аренда A.O.T. 3 на PS5. Принарядите своего персонажа! - Данный бонус может появиться позже (платно или бесплатно). Быстрый доступ после оплаты.",
-      "external_id": "Pb1TrDMLNf0v9gt-5DOd",
+      "description": "Атака на Титаны - возвращается с новыми титанами и бурными сражениями.  \n\nТеперь вы можете парить в небе, как настоящий герой, и гибко реагировать на манёвры врагов - движения титанов стали ещё более опасными и непредсказуемыми.  \n\nСобирайте отряды и отправляйтесь на сложные миссии в жестоком мире: отступать или идти напролом - выбор за вами.  \n\nДевять титанов впервые появляются в игре, а старые сцены переработаны до неба - всё больше адреналина, меньше ожиданий.",
+      "seo_title": "A.O.T. 3 PS5 аренда игры",
+      "seo_descr": "Аренда A.O.T. 3 PS5 на PlayStation.",
+      "external_id": "",
       "catalog_added_at": "2026-12-10T08:45:33Z"
     },
     {
@@ -756982,75 +757382,6 @@
       "catalog_added_at": "2026-08-24T15:39:18Z"
     },
     {
-      "id": "star-wars-battlefront",
-      "slug": "star-wars-battlefront",
-      "sku": "rent-star-wars-battlefront",
-      "title": "Star wars Battlefront PS4",
-      "platform": "PS4",
-      "prices": {
-        "p2": {
-          "1": 200,
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800,
-          "56": 1440
-        },
-        "p3": {
-          "1": 280,
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900,
-          "56": 1620
-        }
-      },
-      "prices_p2": {
-        "1": 200,
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800,
-        "56": 1440
-      },
-      "prices_p3": {
-        "1": 280,
-        "7": 350,
-        "14": 500,
-        "21": 800,
-        "28": 900,
-        "56": 1620
-      },
-      "price_min": 200,
-      "lang_label": "На русском языке! (субтитры)",
-      "genre": "Шутер, Шутер, Экшен",
-      "categories": [],
-      "publisher": "EA Swiss Sarl",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.45,
-      "release_date": "17.11.2015",
-      "is_preorder": false,
-      "is_new": true,
-      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00634_00/3/i_bd22c9c5ff495c10c426c43b96fdbaf5766a8c7cf9cb11996283ced3402d9292/i/icon0_01.png",
-      "screenshots": [
-        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTUl8dTIapNu46Viu2ClXm/BATTLEFRONT_01.jpg",
-        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTJZCALi8N1v1QrewfnjQi/BATTLEFRONT_02.jpg",
-        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTHZnZzi31s0zb9odvRPgt/BATTLEFRONT_03.jpg",
-        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTi0H9uVBOdmwmPzTzciLf/BATTLEFRONT_04.jpg",
-        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTgN9H9FKBGRs44wZQyFQT/BATTLEFRONT_05.jpg",
-        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTyax6R5e4JeSstl8PEKnW/BATTLEFRONT_06.jpg",
-        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTFLIf9s7f2KbiDeVLuM9F/BATTLEFRONT_07.jpg",
-        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTybxr93dl9ExN6wry6tzv/BATTLEFRONT_08.jpg"
-      ],
-      "store_url": "https://store.playstation.com/en-tr/concept/213119",
-      "description": "Star Wars: Battlefront - настоящий погруз в мир Звёздной войны.  \n\nВсё, что нужно - и оружие Хана Соло, и эксклюзивные эмоции, которые украсят каждый бой.  \n\nДо 40 игроков вместе - драки, стратегия, битвы на планетах. А ты можешь даже смотреть игру с другого устройства.  \n\nГотов к выступлению в фронт? Просто возьми и начни.",
-      "seo_title": "Star wars Battlefront PS4 аренда игры",
-      "seo_descr": "Аренда Star wars Battlefront PS4 на PlayStation.",
-      "external_id": "",
-      "catalog_added_at": "2026-08-24T15:38:53Z"
-    },
-    {
       "id": "dragon-quest-heroes-the-world-tree-s-woe-and-the",
       "slug": "dragon-quest-heroes-the-world-tree-s-woe-and-the",
       "sku": "rent-dragon-quest-heroes-the-world-tree-s-woe-and-the",
@@ -776055,8 +776386,8 @@
       "id": "watch-dogs",
       "slug": "watch-dogs",
       "sku": "rent-watch-dogs",
-      "title": "Watch dogs PS4",
-      "platform": "PS4",
+      "title": "Watch Dogs PS5",
+      "platform": "PS5",
       "prices": {
         "p2": {
           "1": 200,
@@ -776115,8 +776446,8 @@
       ],
       "store_url": "https://store.playstation.com/en-tr/concept/205264",
       "description": "Watch Dogs: Legion - приветствует тебя в Лондоне, где каждый житель может стать твоим агентом.  \n\nСобери команду из разных людей с разными навыками и характерами - каждый живёт своей жизнью, как в реальности.  \n\nВзламывай технику, управляй ботами-пауками и проникай в дополненную реальность - всё это ты делаешь сам.  \n\nИграть с друзьями - не просто возможность, а часть trảiтия. Проверь свои навыки на поздних этапах прямо в сети.",
-      "seo_title": "Watch dogs PS4 аренда игры",
-      "seo_descr": "Аренда Watch dogs PS4 на PlayStation.",
+      "seo_title": "Watch Dogs PS5 аренда игры",
+      "seo_descr": "Аренда Watch Dogs PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-08-24T15:38:26Z"
     },
@@ -777098,6 +777429,75 @@
       "seo_descr": "Аренда Starfield PS5 на Русском языке PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-09-18T21:25:21Z"
+    },
+    {
+      "id": "star-wars-battlefront",
+      "slug": "star-wars-battlefront",
+      "sku": "rent-star-wars-battlefront",
+      "title": "Star Wars: Battlefront PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 200,
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800,
+          "56": 1440
+        },
+        "p3": {
+          "1": 280,
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900,
+          "56": 1620
+        }
+      },
+      "prices_p2": {
+        "1": 200,
+        "7": 250,
+        "14": 400,
+        "21": 700,
+        "28": 800,
+        "56": 1440
+      },
+      "prices_p3": {
+        "1": 280,
+        "7": 350,
+        "14": 500,
+        "21": 800,
+        "28": 900,
+        "56": 1620
+      },
+      "price_min": 200,
+      "lang_label": "",
+      "genre": "",
+      "categories": [],
+      "publisher": "EA Swiss Sarl",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.45,
+      "release_date": "",
+      "is_preorder": false,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00634_00/3/i_bd22c9c5ff495c10c426c43b96fdbaf5766a8c7cf9cb11996283ced3402d9292/i/icon0_01.png",
+      "screenshots": [
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTUl8dTIapNu46Viu2ClXm/BATTLEFRONT_01.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTJZCALi8N1v1QrewfnjQi/BATTLEFRONT_02.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTHZnZzi31s0zb9odvRPgt/BATTLEFRONT_03.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTi0H9uVBOdmwmPzTzciLf/BATTLEFRONT_04.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTgN9H9FKBGRs44wZQyFQT/BATTLEFRONT_05.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTyax6R5e4JeSstl8PEKnW/BATTLEFRONT_06.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTFLIf9s7f2KbiDeVLuM9F/BATTLEFRONT_07.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTybxr93dl9ExN6wry6tzv/BATTLEFRONT_08.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/213119",
+      "description": "Star Wars: Battlefront - настоящий погруз в мир Звёздной войны.  \n\nВсё, что нужно - и оружие Хана Соло, и эксклюзивные эмоции, которые украсят каждый бой.  \n\nДо 40 игроков вместе - драки, стратегия, битвы на планетах. А ты можешь даже смотреть игру с другого устройства.  \n\nГотов к выступлению в фронт? Просто возьми и начни.",
+      "seo_title": "Star Wars: Battlefront PS5 аренда игры",
+      "seo_descr": "Аренда Star Wars: Battlefront PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-08-24T15:38:53Z"
     },
     {
       "id": "spider-man-remastered",
@@ -779256,66 +779656,6 @@
       "catalog_added_at": "2026-11-21T16:35:49Z"
     },
     {
-      "id": "motogp25",
-      "slug": "motogp25",
-      "sku": "rent-motogp25",
-      "title": "MotoGP25 PS5",
-      "platform": "PS5",
-      "prices": {
-        "p2": {
-          "1": 697,
-          "7": 739,
-          "14": 827,
-          "21": 944,
-          "28": 1078,
-          "56": 1940
-        },
-        "p3": {
-          "1": 899,
-          "7": 1092,
-          "14": 1292,
-          "21": 1728,
-          "28": 1933,
-          "56": 3479
-        }
-      },
-      "prices_p2": {
-        "1": 697,
-        "7": 739,
-        "14": 827,
-        "21": 944,
-        "28": 1078,
-        "56": 1940
-      },
-      "prices_p3": {
-        "1": 899,
-        "7": 1092,
-        "14": 1292,
-        "21": 1728,
-        "28": 1933,
-        "56": 3479
-      },
-      "price_min": 697,
-      "lang_label": "",
-      "genre": "",
-      "categories": [],
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
-      "release_date": "",
-      "is_preorder": false,
-      "is_new": false,
-      "image_url": "",
-      "screenshots": [],
-      "store_url": "",
-      "description": "MotoGP25 на PS5 - настоящая гонка в реальном времени.  \nТы будешь чувствовать каждый поворот, битву за позиции и рывок к победе.  \n\nМашины, трассы, стиль - всё как в жизни чемпионата.  \nСамый зрелищный формат гонок в мире симуляторов.  \n\nГотов к драйвам? Всё уже на позиции. Только в аренде. 🏎️",
-      "seo_title": "MotoGP25 PS5 аренда игры",
-      "seo_descr": "Аренда MotoGP25 PS5 на PlayStation.",
-      "external_id": "",
-      "catalog_added_at": "2026-09-18T21:25:21Z"
-    },
-    {
       "id": "motogp24",
       "slug": "motogp24",
       "sku": "rent-motogp24",
@@ -779494,66 +779834,6 @@
       "seo_descr": "Аренда MotoGP22 PS4/PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-11-21T16:35:49Z"
-    },
-    {
-      "id": "motogp21",
-      "slug": "motogp21",
-      "sku": "rent-motogp21",
-      "title": "MotoGP21 PS5",
-      "platform": "PS5",
-      "prices": {
-        "p2": {
-          "1": 697,
-          "7": 739,
-          "14": 827,
-          "21": 944,
-          "28": 1078,
-          "56": 1940
-        },
-        "p3": {
-          "1": 899,
-          "7": 1092,
-          "14": 1292,
-          "21": 1728,
-          "28": 1933,
-          "56": 3479
-        }
-      },
-      "prices_p2": {
-        "1": 697,
-        "7": 739,
-        "14": 827,
-        "21": 944,
-        "28": 1078,
-        "56": 1940
-      },
-      "prices_p3": {
-        "1": 899,
-        "7": 1092,
-        "14": 1292,
-        "21": 1728,
-        "28": 1933,
-        "56": 3479
-      },
-      "price_min": 697,
-      "lang_label": "",
-      "genre": "",
-      "categories": [],
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
-      "release_date": "",
-      "is_preorder": false,
-      "is_new": false,
-      "image_url": "",
-      "screenshots": [],
-      "store_url": "",
-      "description": "Мотоциклы в гонках на трассе - как в кино.  \nMotoGP21 на PS5 даёт полную иммерсивность: реальные экипажи, динамичные битвы и сверхреалистичная графика.  \nТы в деле - от старта до финиша, с каждым поворотом чувствуешь ускорение.  \nДля тех, кто любит скорость, стратегию и настоящий трек-адреналин.",
-      "seo_title": "MotoGP21 PS5 аренда игры",
-      "seo_descr": "Аренда MotoGP21 PS5 на PlayStation.",
-      "external_id": "",
-      "catalog_added_at": "2026-09-18T21:25:21Z"
     },
     {
       "id": "motogp20",
@@ -779736,66 +780016,6 @@
       "catalog_added_at": "2026-11-21T16:35:49Z"
     },
     {
-      "id": "motogp17",
-      "slug": "motogp17",
-      "sku": "rent-motogp17",
-      "title": "MotoGP17 PS4",
-      "platform": "PS4",
-      "prices": {
-        "p2": {
-          "1": 697,
-          "7": 739,
-          "14": 827,
-          "21": 944,
-          "28": 1078,
-          "56": 1940
-        },
-        "p3": {
-          "1": 899,
-          "7": 1092,
-          "14": 1292,
-          "21": 1728,
-          "28": 1933,
-          "56": 3479
-        }
-      },
-      "prices_p2": {
-        "1": 697,
-        "7": 739,
-        "14": 827,
-        "21": 944,
-        "28": 1078,
-        "56": 1940
-      },
-      "prices_p3": {
-        "1": 899,
-        "7": 1092,
-        "14": 1292,
-        "21": 1728,
-        "28": 1933,
-        "56": 3479
-      },
-      "price_min": 697,
-      "lang_label": "",
-      "genre": "",
-      "categories": [],
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
-      "release_date": "",
-      "is_preorder": false,
-      "is_new": false,
-      "image_url": "",
-      "screenshots": [],
-      "store_url": "",
-      "description": "Мотоциклы на трассе, сухой гоночный день - в MotoGP17 ты не просто смотришь, ты управляешь.  \n\nСамая реалистичная физика, борьба за позиции и непрерывный ритм гонок - всё как на настоящих трассах.  \n\nТы будешь чувствовать каждый поворот, каждое соприкосновение с дорогой. Мотор, ветер, огонь - это не мем, это реальность.  \n\nГотов к выезду? Всё уже есть на PS4.",
-      "seo_title": "MotoGP17 PS4 аренда игры",
-      "seo_descr": "Аренда MotoGP17 PS4 на PlayStation.",
-      "external_id": "",
-      "catalog_added_at": "2026-09-18T21:25:21Z"
-    },
-    {
       "id": "motogp15",
       "slug": "motogp15",
       "sku": "rent-motogp15",
@@ -779854,66 +780074,6 @@
       "seo_descr": "Аренда MotoGP15 PS4 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-11-21T16:35:49Z"
-    },
-    {
-      "id": "motogp14",
-      "slug": "motogp14",
-      "sku": "rent-motogp14",
-      "title": "MotoGP14 PS4",
-      "platform": "PS4",
-      "prices": {
-        "p2": {
-          "1": 697,
-          "7": 739,
-          "14": 827,
-          "21": 944,
-          "28": 1078,
-          "56": 1940
-        },
-        "p3": {
-          "1": 899,
-          "7": 1092,
-          "14": 1292,
-          "21": 1728,
-          "28": 1933,
-          "56": 3479
-        }
-      },
-      "prices_p2": {
-        "1": 697,
-        "7": 739,
-        "14": 827,
-        "21": 944,
-        "28": 1078,
-        "56": 1940
-      },
-      "prices_p3": {
-        "1": 899,
-        "7": 1092,
-        "14": 1292,
-        "21": 1728,
-        "28": 1933,
-        "56": 3479
-      },
-      "price_min": 697,
-      "lang_label": "",
-      "genre": "",
-      "categories": [],
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
-      "release_date": "",
-      "is_preorder": false,
-      "is_new": false,
-      "image_url": "",
-      "screenshots": [],
-      "store_url": "",
-      "description": "MotoGP14 на PS4 - настоящая гонка в реальном времени.  \nТы будешь водить моторные машины, как в кино, с фантастической динамикой и детализацией.  \nС каждым поворотом - всё ближе к чемпионату мира.  \nОдин клик - и ты уже на трассе. 🏁",
-      "seo_title": "MotoGP14 PS4 аренда игры",
-      "seo_descr": "Аренда MotoGP14 PS4 на PlayStation.",
-      "external_id": "",
-      "catalog_added_at": "2026-09-18T21:25:21Z"
     },
     {
       "id": "monopoly-plus",
