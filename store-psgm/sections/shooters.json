@@ -1,76 +1,8 @@
 {
   "key": "shooters",
   "title": "Шутеры",
-  "updated_at": "2026-12-09T15:00:00Z",
+  "updated_at": "2026-12-10T01:47:14Z",
   "games": [
-    {
-      "slug": "007-first-light-ps5",
-      "title": "007 First Light PS5",
-      "mark": "NEW",
-      "price_from": 697,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0215/f98041a10ccc22d45fc2f6eded09eec50abd106d01547a5d.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202507/0215/f98041a10ccc22d45fc2f6eded09eec50abd106d01547a5d.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202601/1510/c34eb76f187910c925f7325b7c464de37cbb6b948f4a1100.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202509/0319/1d1cb8a947543b7937ff706a36303029202f8cb987865abf.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202509/0319/12db10c12b0163a2ab791d9ebd1d5ad6a48663f04fdf79c0.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202509/0319/b9406c968be1c7efe1321776fbd54ce6276181b21b54246c.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202506/0421/6d9139a49cc45bc2d3a9fbc255ca564ff21dce3d12d2468a.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202506/0421/1a703c6e7652bbef7db422c5c5e29f2b06546d109cab386e.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202602/1910/24046db75c2118b92425e6a48de75a284c4899339a9228ca.jpg"
-      ],
-      "description": "В новой истории 007 First Light юный пилот Бонд принимает участие в программе «00» после трагедии, объединяясь с скептическим наставником Гринвеем. Погружайтесь в шпионское приключение по всему миру - от прямых конфронтаций до таинственных операций. Выбирайте свою тактику: силу, уловку или гаджеты. Игра предлагает динамичные сюжеты и возможность возвращаться к заданиям с новым…",
-      "categories": [
-        "Все игры",
-        "Новинка главная шапка",
-        "Только PS5",
-        "Шутеры",
-        "Приключения",
-        "Боевики",
-        "Новинки"
-      ],
-      "platforms": "PS5",
-      "platform_ps4": false,
-      "platform_ps5": true,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "1": 697,
-          "7": 739,
-          "14": 1292,
-          "21": 1444,
-          "28": 1678
-        },
-        "p3": {
-          "1": 472,
-          "7": 892,
-          "14": 1092,
-          "21": 1528,
-          "28": 1733
-        }
-      },
-      "tilda_uid": "282265630272",
-      "sku": "",
-      "external_id": "fZnyJYTIPePCKTynUMve",
-      "url": "http://arenapsgm.ru/gamescatalog/tproduct/282265630272-007-first-light-ps5",
-      "seo_title": "007 First Light на PS5 аренда игры",
-      "seo_descr": "Аренда 007 First Light на PS5. Шпионский экшен с динамичными миссиями, скрытностью и атмосферой агента 007. Играй без покупки, быстрый доступ к игре на PlayStation 5.",
-      "rating": 4.81,
-      "release_date": "26/5/2026",
-      "publisher": "IO Interactive A/S",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/product/EP3969-PPSA11386_00-007FIRSTLIGHT000",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0215/f98041a10ccc22d45fc2f6eded09eec50abd106d01547a5d.png",
-      "rent_days": [
-        1,
-        7,
-        14,
-        21,
-        28
-      ]
-    },
     {
       "slug": "alan-wake-2-ps5",
       "title": "Alan Wake 2 PS5",
@@ -208,7 +140,7 @@
       "slug": "arma-reforger-ps5",
       "title": "Arma Reforger PS5",
       "mark": "NEW",
-      "price_from": 257,
+      "price_from": 539,
       "price_old": null,
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202411/0514/5c7c3f28cad703f2c2c066dcac0b319ef3578ef05ebee9f4.png",
       "screenshots": [
@@ -223,11 +155,13 @@
       ],
       "description": "Arma Reforger - военная песочница на PS5, где вы можете вести масштабные сражения и создавать миссии в реальном времени. Игра предлагает глубокий тактический геймплей в мире холодной войны с возможностью прямого участия в боевых действиях или редактирования сценариев как Game Master. Это первая игра франшизы Arma на PlayStation, переносящая военный симулятор на консольную плат…",
       "categories": [
+        "Лента на главной",
         "Все игры",
         "Только PS5",
         "Шутеры",
-        "Приключения",
         "Боевики",
+        "Новинки",
+        "Приключения",
         "Стратегии и симуляторы"
       ],
       "platforms": "PS5",
@@ -236,26 +170,24 @@
       "platforms_choice": false,
       "prices": {
         "p2": {
-          "1": 257,
-          "7": 357,
-          "14": 490,
-          "21": 699,
-          "28": 799
+          "7": 539,
+          "14": 929,
+          "21": 1094,
+          "28": 1314
         },
         "p3": {
-          "1": 357,
-          "7": 459,
-          "14": 590,
-          "21": 799,
-          "28": 899
+          "7": 639,
+          "14": 1029,
+          "21": 1194,
+          "28": 1414
         }
       },
-      "tilda_uid": "354482789393",
+      "tilda_uid": "420130776482",
       "sku": "",
-      "external_id": "JVhP5vW_S-z5UKuu-bVT",
-      "url": "http://arenapsgm.ru/gamescatalog/tproduct/354482789393-arma-reforger-ps5",
-      "seo_title": "Arma Reforger на PS5 аренда игры",
-      "seo_descr": "Аренда Arma Reforger на PS5. Arma Reforger — это не просто шутер, а настоящая военная песочница. Ведите масштабные сражения с участием различных родов войск, создавайте и управляйте миссиями в… Быстрый доступ после оплаты.",
+      "external_id": "4Zi2Dhg966TasfdtibPy",
+      "url": "http://arenapsgm.ru/tproduct/420130776482-arma-reforger-ps5",
+      "seo_title": "Arma Reforger PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Arma Reforger PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Arma Reforger PS5 для PlayStation. Быстрый доступ, без переплат.",
       "rating": 3.68,
       "release_date": "12/12/2024",
       "publisher": "Bohemia Interactive a.s.",
@@ -264,7 +196,6 @@
       "store_url": "https://store.playstation.com/en-tr/concept/10010198",
       "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202411/0514/5c7c3f28cad703f2c2c066dcac0b319ef3578ef05ebee9f4.png",
       "rent_days": [
-        1,
         7,
         14,
         21,
@@ -272,155 +203,31 @@
       ]
     },
     {
-      "slug": "atomic-heart-blood-on-crystal-ps4-ps5",
-      "title": "Atomic Heart - Blood On Crystal PS4/PS5",
-      "mark": "NEW",
-      "price_from": 539,
+      "slug": "battlefield-6-standard-edition-ps5",
+      "title": "Battlefield 6 Standard Edition PS5",
+      "mark": "Хит",
+      "price_from": 939,
       "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor3366-6330-4634-b461-343935313264/e19a7561a97a06d7488ffed20d68d174.jpg",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2217/7fb7a918a4b9dd1c98de342ec3adfe1421d06627f60397b9.png",
       "screenshots": [
-        "https://static.tildacdn.com/stor3366-6330-4634-b461-343935313264/e19a7561a97a06d7488ffed20d68d174.jpg",
-        "https://static.tildacdn.com/stor3931-6366-4363-a633-326537343831/6832c6eae3931dc1e78a8162fddb4b7c.jpg",
-        "https://static.tildacdn.com/stor6534-6437-4038-b166-613839313661/112946493f963bc5f7d136b6cbf0e91f.jpg",
-        "https://static.tildacdn.com/stor3036-3237-4035-a565-333437383561/2f9b20a9da8afe9fe38c0ef876fb8327.jpg",
-        "https://static.tildacdn.com/stor6535-3063-4831-b536-366234363233/f286857a3fcb6eaa1164ff5ee8ec0214.jpg",
-        "https://static.tildacdn.com/stor6335-3734-4464-b832-373563326566/978987dd91110a8ff0f9de62933a897e.jpg",
-        "https://static.tildacdn.com/stor3366-3161-4337-b636-613130343165/2a7b8946063a87ac44e18ce4dd1c38c8.jpg"
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/2217/7fb7a918a4b9dd1c98de342ec3adfe1421d06627f60397b9.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/0fa609bf17e658f108a858c550948b3ef06420a1802773bc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/501da17783b2b95be78ce03b010379c1ac7db5c084c3a692.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/7b5c160a3328293781a4d0d519541d1642de007edbbe67b5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/a86da44d4518958670a4c48b6069218bb59bcf37b9685c92.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/66202ad2738a7136bf3e643a4831c6a4212e8389c7a3631c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/652287dd507ab3a2cf18035e8a65e8ac29976a3f3a7a8901.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/f2e827593ece6bd61c144cca056c6eb3ca456a47fd97e0be.jpg"
       ],
-      "description": "Узнайте захватывающую развязку истории Atomic Heart в DLC#4 «Кровь на Хрустале». Ставки высоки как никогда — финальное четвертое дополнение закладывает фундамент для будущих событий The CUBE и Atomic Heart 2. П-3, Близняшке и их товарищам предстоит отправиться в сверхсекретный комплекс «Хрусталь», чтобы сразиться с ХРАЗом в отчаянной попытке спасти человечество от полного уничтожения. Решающая кровавая схватка с самыми могущественными и безжалостными роботами Предприятия 3826 начинается!\n- Кульминация истории и поразительные новые локации. Вам предстоит исследовать мрачную платформу «Волна» вместе с Близняшкой, бабой Зиной и другими знакомыми персонажами, а также отыскать ХРАЗа в тайном комплексе «Хрусталь», где вас ждут ужасающие открытия.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "description": "Вас ждёт невероятное погружение в тотальную войну. Участвуйте в динамичных пехотных боях. Рассекайте небеса в воздушных сражениях. Разрушайте окружение ради стратегического преимущества. Благодаря кинестетической боевой системе полный контроль над каждым движением и действием — в ваших руках. В войне с танками, истребителями и огромным боевым арсеналом ваш отряд — самое смертоносное оружие. Всё это —Battlefield 6!\nДля аренды игры писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
       "categories": [
         "Новинка главная шапка",
-        "Все игры",
         "Лента на главной",
-        "Приключения",
-        "Шутеры",
-        "Боевики",
-        "Новинки"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 539,
-          "14": 929,
-          "21": 1094,
-          "28": 1314
-        },
-        "p3": {
-          "7": 639,
-          "14": 1029,
-          "21": 1194,
-          "28": 1414
-        }
-      },
-      "tilda_uid": "595778398642",
-      "sku": "",
-      "external_id": "bzXfGgEPDeFl5D3nbdfJ",
-      "url": "http://arenapsgm.ru/tproduct/595778398642-atomic-heart-blood-on-crystal-ps4-ps5",
-      "seo_title": "Atomic Heart Blood On Crystal PS4 PS5 аренда дополнения",
-      "seo_descr": "Аренда дополнения Atomic Heart Blood On Crystal на PS4 и PS5. Новые локации, сюжет и враги в мире Atomic Heart. Играй без покупки, быстрый доступ на PlayStation.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "atomic-heart-chary-morskih-glubin-ps4-ps5",
-      "title": "Atomic Heart: «Чары морских глубин» PS4/PS5",
-      "mark": "NEW",
-      "price_from": 539,
-      "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor3939-3037-4737-b466-663562373130/83180985.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor3939-3037-4737-b466-663562373130/83180985.jpg",
-        "https://static.tildacdn.com/stor3338-3331-4430-b239-366261343462/55580468.png",
-        "https://static.tildacdn.com/stor6133-3031-4766-b066-336135393632/78094042.png",
-        "https://static.tildacdn.com/stor6665-3339-4462-b239-343965393532/84345385.jpg",
-        "https://static.tildacdn.com/stor6139-3063-4037-b831-316638323138/17583211.jpg",
-        "https://static.tildacdn.com/stor3338-3538-4161-b837-343866356461/62501068.png",
-        "https://static.tildacdn.com/stor3734-3861-4236-a536-613765653332/93594968.jpg"
-      ],
-      "description": "«Чары морских глубин» входит в Атомный пропуск, а также Золотое и Премиальное издания.\nДля запуска требуется базовая игра Atomic Heart.\nDLC для популярного российского проекта будет посвящено подводному комплекту. Майор П-3 погрузится в него при помощи одной из Близняшек. Это нужно, чтобы спасти человечество от уничтожения. По словам разработчиков, игроков ждет не только продолжение истории. Они получат новое оружие, а также дополнительные способности. Например, они называются «Кнут» и «Загар».\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Все игры",
-        "Лента на главной",
-        "Приключения",
-        "Шутеры",
-        "Боевики",
-        "Новинки"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 539,
-          "14": 929,
-          "21": 1094,
-          "28": 1314
-        },
-        "p3": {
-          "7": 639,
-          "14": 1029,
-          "21": 1194,
-          "28": 1414
-        }
-      },
-      "tilda_uid": "775960266132",
-      "sku": "",
-      "external_id": "ZRKCYY25hZxXxpvPIx27",
-      "url": "http://arenapsgm.ru/gamescatalog/tproduct/775960266132-atomic-heart-ps4-ps5",
-      "seo_title": "Atomic Heart: «Чары морских глубин» PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Atomic Heart: «Чары морских глубин» PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Atomic Heart: «Чары морских глубин» PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "call-of-duty-modern-warfare-4-vault-edition-ps5",
-      "title": "Call of Duty: Modern Warfare 4 - Vault Edition PS5",
-      "mark": "NEW",
-      "price_from": 1697,
-      "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor3737-3636-4665-b032-656361373964/788f7ec68708663cb74b7059067c92bf.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor3737-3636-4665-b032-656361373964/788f7ec68708663cb74b7059067c92bf.jpg",
-        "https://static.tildacdn.com/stor6339-6330-4339-b561-316166313261/1db7a3ae62cc68e3ff9bced255e27357.jpg",
-        "https://static.tildacdn.com/stor3364-3463-4638-b364-386130323233/95583cb113198571a87856a061bc3d44.jpg",
-        "https://static.tildacdn.com/stor3239-3632-4039-b361-303039336637/8ad77bd36fc77c601556b8037e1b6eb3.jpg",
-        "https://static.tildacdn.com/stor6532-6139-4434-a538-323533666633/df97d74b80be1ab9098253d8a678b0f7.jpg",
-        "https://static.tildacdn.com/stor3163-3564-4533-b462-333935623836/661c75d6ee29a071f1432db3521f7014.jpg",
-        "https://static.tildacdn.com/stor3239-3337-4634-a439-316436333539/07d0b2ff45bb5fee1e744e56dc4dd090.jpg",
-        "https://static.tildacdn.com/stor6366-6338-4266-b063-313039393832/2276efe2b6be2cd3436846e1ce31c89a.jpg"
-      ],
-      "description": "ПРЕДЗАКАЗ - ТРЕБУЕТСЯ НЕМЕДЛЕННАЯ ОПЛАТА\nПодробнее о предварительном заказе, в том числе и о его отмене, можно узнать из Условий обслуживания и Лицензионного соглашения Sony Entertainment Network. Автоматическая загрузка осуществляется, если на системе PS4™ / PS5™ включены настройки ‘Автоматический вход в систему’ и ‘Автоматический вход в сеть’.\nОформите предзаказ любого цифрового издания и получите:\n- Чертеж оружия Inner Circuit - разблокируйте чертеж оружия Inner Circuit в Call of Duty®: Modern Warfare® 4 после выхода игры*\n- Предметы, которые можно сразу использовать в Call of Duty®: Black Ops 7 и Call of Duty®: Warzone™**. Также будет в Modern Warfare® 4 на момент выхода:\n-- Облик исполнителя 'Охотник-убийца': выдаётся сразу же.\n-- Набор камуфляжей 'Золочёный жемчуг': сразу получите камуфляж для оружия 'Жемчужина в лунном свете' и возможность разблокировать камуфляж для оружия 'Золотые руины'.\n- Ранний доступ к кампании с 16 октября***\n- Ранний доступ к DMZ начиная с 20 октября***\nВ Call of Duty®: Modern Warfare® 4 война вспыхивает на Корейском полуострове: Северная Корея начинает полномасштабное вторжение, грозящее дестабилизировать весь мир.\nОтряд молодых южнокорейских солдат сражается за выживание на рушащейся линии фронта, а на другом конце света мстительный капитан Прайс ведет личную войну из тени, оставаясь на шаг впереди тех, кто за ним охотится. Когда неофициальная миссия Прайса пересекается с силами, стоящими за вторжением, война выходит из-под контроля.\nModern Warfare® 4 уводит серию на более мрачную и опасную территорию, где последствия и эскалация доводят давние сюжетные линии до мощного и эмоционального переломного момента.\n- Кампания бросает игроков в окопную войну в Корее, ближний бой в Нью-Йорке, головокружительные погони по Парижу, ночные рейды САС в Мумбаи и масштабные городские штурмы ради освобождения оккупированных территорий.\n- Сетевая игра предлагает реалистичные и точные боевые столкновения, где плавное перемещение, выбор игрока и более высокий уровень контроля определяют исход каждого боя.\n- В DMZ игроки действуют за линией фронта как неофициальные агенты: каждый рейд с эвакуацией на спорной территории вынуждает принимать трудные решения - какие цели преследовать, что забрать с собой и когда уходить.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Предзаказы",
         "Все игры",
         "Только PS5",
-        "Шутеры"
+        "Шутеры",
+        "Боевики",
+        "Новинки"
       ],
       "platforms": "PS5",
       "platform_ps4": false,
@@ -428,35 +235,159 @@
       "platforms_choice": false,
       "prices": {
         "p2": {
-          "1": 1697,
-          "7": 1939,
-          "14": 2127,
-          "21": 2444,
-          "28": 2878
+          "7": 939,
+          "14": 1129,
+          "21": 1394,
+          "28": 1414
         },
         "p3": {
-          "1": 1797,
-          "7": 1992,
-          "14": 2292,
-          "21": 2528,
-          "28": 2993
+          "7": 1129,
+          "14": 1329,
+          "21": 1594,
+          "28": 1614
         }
       },
-      "tilda_uid": "507683444803",
+      "tilda_uid": "468557135762",
       "sku": "",
-      "external_id": "cdBABUVEE8TuEeVfACPb",
-      "url": "http://arenapsgm.ru/newgame/tproduct/507683444803-call-of-duty-modern-warfare-4-vault-edition-ps5",
-      "seo_title": "Call of Duty: Modern Warfare 4 - Vault Edition на PS5 аренда игры",
-      "seo_descr": "Аренда Call of Duty: Modern Warfare 4 - Vault Edition на PS5. ПРЕДЗАКАЗ - ТРЕБУЕТСЯ НЕМЕДЛЕННАЯ ОПЛАТА Подробнее о предварительном заказе, в том числе и о его отмене, можно узнать из Условий обслуживания и Лицензионного… Быстрый доступ после оплаты.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
+      "external_id": "80H5MchEKEE5t4hmVJh3",
+      "url": "http://arenapsgm.ru/tproduct/468557135762-battlefield-6-standard-edition-ps5",
+      "seo_title": "Battlefield 6 Standard Edition PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Battlefield 6 Standard Edition PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Battlefield 6 Standard Edition PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.1,
+      "release_date": "10/10/2025",
+      "publisher": "EA Swiss Sarl",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10009568",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/606363ddf40fc2a7ec23f78f5310de1d41008d316dc2c98d.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "bodycam-zombie-waves-ps5",
+      "title": "BodyCam Zombie Waves PS5",
+      "mark": "NEW",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2609/f9d24884fec3a0ed8e1e3d21e6e4dca4fc2e6e20e572be80.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202502/2609/f9d24884fec3a0ed8e1e3d21e6e4dca4fc2e6e20e572be80.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202502/2609/7e3724bc66150e6f7998fd614588cdf05ceb66254f6815ff.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202502/2609/8a047c311b12f40d24a849a32ffd1f784333cd142675476c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202502/2609/9ecdbf9350bcc38fb041a5e20c8aa1a05dd7d0154d1c4f6a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202502/2609/3120c38b16e7f1169c4d6fdd73dc746adaae087dc60175c4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202502/2609/6b724cdd7bd57f8be343c3f36314acf3f8a7002eb0640eb1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202502/2609/3fc0f9c19ed22e10e56280a73eb2ca9e0a891c63b3888f1a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202502/2609/c071afc4c0b69191e1d8aa0a3b3b82d2d72a7bcf5f5c101c.jpg"
+      ],
+      "description": "DeadCam Zombie Waves — это простой однопользовательский реалистичный шутер FPS с волнами!\nИспытайте апокалипсис через бесстрастную линзу военных кадров с нательной камеры. DeadCam Zombie Waves переносит вас в сердце кишащего зомби Нью-Йорка, жилого района и европейских трущоб, где у вас нет ничего, кроме вашего оружия, вашего ума и неисправной камеры, чтобы задокументировать то, что может быть последними часами человечества.\nИспользуйте либо свой тяжелый пистолет, либо дробовик, чтобы уничтожить орды зомби.\nВаша нательная камера не просто записывает кошмар — она становится вашим интерфейсом с этим сломанным миром.\nКогда мир рухнет, будут ли ваши кадры последним свидетельством человечества или просто последними моментами жизни очередной жертвы? Зарядите дробовик и пистолет и приготовьтесь задокументировать конец света.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Только PS5",
+        "Боевики",
+        "Новинки",
+        "Шутеры",
+        "Хоррор"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "1": 250,
+          "7": 260,
+          "14": 360,
+          "21": 430,
+          "28": 469
+        },
+        "p3": {
+          "1": 350,
+          "7": 360,
+          "14": 460,
+          "21": 530,
+          "28": 569
+        }
+      },
+      "tilda_uid": "115401223763",
+      "sku": "",
+      "external_id": "AHgDF9nRgbunSPwbaJOf",
+      "url": "http://arenapsgm.ru/gamescatalog/tproduct/115401223763-bodycam-zombie-waves-ps5",
+      "seo_title": "BodyCam Zombie Waves на PS5 аренда игры",
+      "seo_descr": "Аренда BodyCam Zombie Waves на PS5. DeadCam Zombie Waves — это простой однопользовательский реалистичный шутер FPS с волнами! Испытайте апокалипсис через бесстрастную линзу военных кадров с нательной… Быстрый доступ после оплаты.",
+      "rating": 2.25,
+      "release_date": "2/5/2025",
+      "publisher": "Playstige Interactive",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10014480",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2202/370459a70a6b34b0c54407946feae0ded284db6bfcce0ecc.png",
       "rent_days": [
         1,
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "call-of-duty-black-ops-7-ps4-ps5",
+      "title": "Call of Duty Black Ops 7 PS4/PS5",
+      "mark": "Хит",
+      "price_from": 939,
+      "price_old": null,
+      "image_url": "https://static.tildacdn.com/stor3163-6432-4231-b062-663035313662/14161903.jpg",
+      "screenshots": [
+        "https://static.tildacdn.com/stor3163-6432-4231-b062-663035313662/14161903.jpg",
+        "https://static.tildacdn.com/stor3035-3235-4263-a264-336339333133/edcb9a4d44395caadd62794c48f31f90.jpg",
+        "https://static.tildacdn.com/stor3562-3439-4231-b865-663965303638/97b9a977df97bad7631d771ec7ad2f0f.jpg"
+      ],
+      "description": "2035 год, и мир стоит на грани хаоса, раздираемый жестокими конфликтами и психологической войной. Дэвид Мэйсон возглавляет элитную команду JSOC, отправляющуюся на секретную миссию в средиземноморский город Авалон. Там они раскрывают изощренный заговор, который не только погрузит мир в хаос, но и заставит их столкнуться с собственным мрачным прошлым.\nОбъединяйтесь в отряд или действуйте в одиночку в инновационной совместной кампании, которая переосмысливает опыт Black Ops. Примите вызов на пределе возможностей в самых разных условиях: от залитых неоновым светом крыш Японии до побережья Средиземного моря и даже в самых потаенных уголках человеческой психики.\nДля аренды игры писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Лента на главной",
+        "Шутеры",
+        "Новинка главная шапка",
+        "Все игры",
+        "Боевики",
+        "Новинки"
+      ],
+      "platforms": "PS4",
+      "platform_ps4": true,
+      "platform_ps5": false,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 939,
+          "14": 1690,
+          "21": 1990,
+          "28": 2390
+        },
+        "p3": {
+          "7": 1129,
+          "14": 1890,
+          "21": 2190,
+          "28": 2590
+        }
+      },
+      "tilda_uid": "213832237972",
+      "sku": "",
+      "external_id": "f5g4m1R2fEaUd0ahbuUF",
+      "url": "http://arenapsgm.ru/tproduct/213832237972-call-of-duty-black-ops-7-ps4-ps5",
+      "seo_title": "Call of Duty Black Ops 7 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Call of Duty Black Ops 7 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Call of Duty Black Ops 7 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.16,
+      "release_date": "2/5/2019",
+      "publisher": "Activision Blizzard Int'l BV",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/232300",
+      "edition_banner": "https://image.api.playstation.com/vulcan/img/cfn/11307_5hpWaHKJtp9AXjlv7IxLsx1epxAQKWoYaJG1J-QtMkOovpU7HWyd8AYxyykG6DfhKXHdii3BM4dIj7hppT4k4YHVEW.jpg",
+      "rent_days": [
         7,
         14,
         21,
@@ -588,6 +519,141 @@
       "text_translation": "",
       "store_url": "",
       "edition_banner": "",
+      "rent_days": [
+        1,
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "clair-obscur-expedition-33-ps5",
+      "title": "Clair Obscur: Expedition 33 PS5",
+      "mark": "NEW",
+      "price_from": 639,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2217/e5833a53529ff9879e87689f1e8b04d45ba7e6c97fa791e2.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202501/2217/e5833a53529ff9879e87689f1e8b04d45ba7e6c97fa791e2.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202406/0917/579b7631b1c274b411a82acdd7610148530da6a3bef83c78.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202406/0917/fb1a6de55863df9c72d8da7325ce9785bb6d5623b3333655.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202406/0917/0e395a5f6712b9fd791c26d527f79efb4ca316c9dc0bc00a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202406/0917/7642cecbaccc8d0691044d0154c2fd83de3bfca3b46bd655.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202412/1111/f6ad4a9b7cfb58261f8b697421245bd4dfea7f319d42a2c3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202406/0917/3d895465543bcb89f8e859ec04dbf7f4f500763e45651398.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202406/0917/94b460211cdb732755c611bc949a584ce485f61c25ea14a7.jpg"
+      ],
+      "description": "Clair Obscur: Expedition 33 - это пошаговая ролевая игра с элементами реального времени. Игроки исследуют сюрреалистический мир Французской Прекрасной эпохи и участвуют в поиске способа остановить Художницу, которая каждый год уничтожает людей по возрасту. В игре сочетаются классические бои и динамичные действия с реальными атаками, парированием и прицеливанием. Присоединяйтес…",
+      "categories": [
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Только PS5",
+        "Лента на главной",
+        "Новинки",
+        "РПГ",
+        "Приключения",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 639,
+          "14": 929,
+          "21": 1094,
+          "28": 1314
+        },
+        "p3": {
+          "7": 839,
+          "14": 1129,
+          "21": 1294,
+          "28": 1514
+        }
+      },
+      "tilda_uid": "984975691462",
+      "sku": "",
+      "external_id": "Grsvo39lXcVxryrI4d15",
+      "url": "http://arenapsgm.ru/gamescatalog/tproduct/984975691462-clair-obscur-expedition-33-ps5",
+      "seo_title": "Clair Obscur: Expedition 33 PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Clair Obscur: Expedition 33 PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Clair Obscur: Expedition 33 PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.84,
+      "release_date": "24/4/2025",
+      "publisher": "Kepler Interactive Limited",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10008503",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2217/e5833a53529ff9879e87689f1e8b04d45ba7e6c97fa791e2.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "code-violet-ps5",
+      "title": "Code Violet PS5",
+      "mark": "NEW",
+      "price_from": 250,
+      "price_old": 499,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2720/0c27d4ae8bd3a297a8a47742d48728c187b4f9e8d43ad268.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202504/2720/0c27d4ae8bd3a297a8a47742d48728c187b4f9e8d43ad268.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/2504/5685416e1a3b9fb8c2cbbbc20d4c6f0242007bf3032b84cd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/2504/2dc389a2f663dd769537902a1f1b625dd2a7b76ac4d2e8dd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/2504/ed896b43b6245e54ec003cc4799911d237daaebaf1e78f8f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/2504/6e68366282d7efb5da128af5a368db71c9476b16cbc75922.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/2504/50c0b471da301023f6a6218b06275d9e392b8b7fd337038a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/2504/f0d3a8542859cc64d855c97df9058077c4cea00d0732b5ba.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/2504/31403ff1c6c887c4ccf9fe1c56c6049e8ea33fc4506c167d.jpg"
+      ],
+      "description": "В Code Violet вы играете за Виолет Синклер, просыпаясь в мрачном биоинженерном комплексе на колонии Айон. Колония пытается спасти человечество, похищая женщин из прошлого, но скрывает зловещий заговор. Сражайтесь с динозаврами и враждебными силами, управляйте инвентарем и раскройте тайны в условиях ужаса и нехватки ресурсов.",
+      "categories": [
+        "Новинка главная шапка",
+        "Лента на главной",
+        "Только PS5",
+        "Новинки",
+        "Шутеры",
+        "Приключения",
+        "Все игры"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "1": 250,
+          "7": 259,
+          "14": 324,
+          "21": 397,
+          "28": 452
+        },
+        "p3": {
+          "1": 300,
+          "7": 359,
+          "14": 424,
+          "21": 497,
+          "28": 552
+        }
+      },
+      "tilda_uid": "843076646412",
+      "sku": "",
+      "external_id": "gbN5lf0LNL5YyVsU0okv",
+      "url": "http://arenapsgm.ru/tproduct/843076646412-code-violet-ps5",
+      "seo_title": "Аренда Code Violet PS5 | Прокат survival horror с динозаврами",
+      "seo_descr": "Арендуйте Code Violet на PS5 — third-person action horror от TeamKill Media. Выживайте как Violet Sinclair среди динозавров в комплексе Aion, управляйте инвентарем, решайте головоломки, сражайтесь в стелсе. Ray-tracing, haptic feedback, PS5 Pro. Прокат дешево, быстрая активация!",
+      "rating": 2.84,
+      "release_date": "10/1/2026",
+      "publisher": "TeamKill Media LLC",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10012908",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2720/0c27d4ae8bd3a297a8a47742d48728c187b4f9e8d43ad268.png",
       "rent_days": [
         1,
         7,
@@ -948,30 +1014,31 @@
       ]
     },
     {
-      "slug": "fear-the-timeloop-ps5",
-      "title": "Fear The Timeloop PS5",
+      "slug": "halo-campaign-evolved-ps5",
+      "title": "Halo: Campaign Evolved PS5",
       "mark": "NEW",
-      "price_from": 257,
+      "price_from": 697,
       "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor3839-3739-4662-b030-396638373831/dfb91cf0e0068223b069f1ac7c927429.jpg",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1321/a0d52445fcb5d96d66a361b6759d1b8b959c4644cea70714.png",
       "screenshots": [
-        "https://static.tildacdn.com/stor3839-3739-4662-b030-396638373831/dfb91cf0e0068223b069f1ac7c927429.jpg",
-        "https://static.tildacdn.com/stor6266-3732-4139-b833-653532333365/9f2e4f64dffcf4c2eaafa41226cf268a.jpg",
-        "https://static.tildacdn.com/stor3034-6564-4635-b266-633538373163/ac19d7154d994dfedc978f4dfd1b8fb2.jpg",
-        "https://static.tildacdn.com/stor6433-3539-4038-b533-313464386632/b873c7ccba1f22f4359489d664ddbd9f.jpg",
-        "https://static.tildacdn.com/stor3630-3363-4066-b037-343564646437/9bf008327c6e6a2453d7eaa90cf0fc3e.jpg",
-        "https://static.tildacdn.com/stor6137-6566-4730-a537-636263653434/a5329ec80da305c37136cc95add7ebb8.jpg",
-        "https://static.tildacdn.com/stor3833-3666-4563-a464-336338326634/468ae9879647c4ad3344a0a9b0d91bd7.jpg"
+        "https://image.api.playstation.com/vulcan/ap/rnd/202510/1321/a0d52445fcb5d96d66a361b6759d1b8b959c4644cea70714.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2121/3f8670d1ede77589d4f9e73a6159d0b0c8f52de5b010b5e8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2121/9ee18a3c98eb517bf408829a20c61bd64625a23e81965c6c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2121/afba6274e85aa8de25cbb7f07409bab9f87e37d61ffc08c0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2121/2c95349f270aad5e3a5915a73b7ce4c30751b4c121c81cf8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2121/23d541f823d0601fc601a5fbe7427f694987c4766a2977e5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2121/7f525c8831b83edd4443bab95a5daae307ef2da814d7b398.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2121/7808104862aafa9eede3c8eaacc204b5ac8245d97cf90668.jpg"
       ],
-      "description": "Гонясь за неуловимым серийным убийцей, вы приходите в себя в больнице, которой никогда раньше не видели. Ваше тело имеет серьезное ранение, которое убьет вас через пятнадцать минут, если вы ничего не предпримете. И всё же, даже после смерти, вы восстаете вновь, сохраняя память обо всём, через что прошли.\nНабирайтесь опыта, адаптируйтесь и выживайте в петле времени в этом survival-horror от третьего лица - Fear the Timeloop.\nНесмотря на критическое состояние, Вам предстоит столкнуться с ещё большей угрозой: кровожадными монстрами. Больница окружена таинственными фигурами, готовыми убить любого, кто решится выйти наружу.\nЕдинственный человек, который может Вам помочь — помощница шерифа Роуз Уоттерс. Но ни она, ни Вы не знаете, какие ужасы скрываются в тёмных уголках больницы Saint Heritage — или какие воспоминания из прошлого могут вновь нахлынуть.\nКлючевые особенности игры:\n- Временная петля и механики, построенные вокруг неё.\n- Гибкая система способностей, которую можно адаптировать под свой стиль прохождения.\n- Диалоговая система, реагирующая на ранние решения игрока и выбранный путь во временной петле.\n- Элементы метроидвании, позволяющие возвращаться в ранее неисследованные места, чтобы получать новые способности и находить ценные предметы.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "description": "Подробнее о предварительном заказе, в том числе и о его отмене, можно узнать из Условий обслуживания и Лицензионного соглашения Sony Entertainment Network. Автоматическая загрузка осуществляется, если на системе PS5™ включены настройки «Автоматический вход в систему» и «Автоматический вход в сеть».\nОформите предзаказ на Halo: Campaign Evolved и получите набор Foundry Armory Pack с легендарными образами культовой брони Mark V Mjolnir Мастера Чифа.\n• Классический скин брони Mark V 2001 года\n• Классический скин штурмовой винтовки 2001 года\n• Стиль доспехов «Позолоченный оникс»\n• Стиль штурмовой винтовки «Позолоченный оникс»\nДля использования предложения необходимо оформить предварительный заказ до 7:59 по местному времени 28 июля 2026 года.\n1. Standard Edition - Pre-Order-all_05.13.2026\nBusiness data which is NOT meant for public consumption. This can be shared with internal employees, business guests and external partners as needed.\nThere is nothing to redo.\nClean Data with CopilotCopilot has 16 suggestions to clean your data in sheet XboxGive Feedback\nMove to sheet and show suggestions\nУЗНАЙТЕ, КАК НАЧИНАЛАСЬ ЛЕГЕНДА\nHalo: Campaign Evolved — это достоверный модернизированный ремейк кампании Halo: Combat Evolved. Откройте для себя оригинальную историю, воссозданную с визуальными эффектами высокой четкости, обновленными кинематографическими эффектами и улучшенным управлением, а также совершенно новое приключение из трех миссий с участием Мастера Чифа и сержанта Джонсона. Расширенный арсенал оружия, машин и врагов, а также «Черепа» (дополнительные модификаторы, изменяющие игровой процесс, которые меняют ход боя увлекательным и сложным образом) добавляют новые тактики и бесконечные возможности повторного прохождения.\nИграйте как хотите — в одиночку, в режиме совместной игры с разделенным экраном для 2 игроков (только на консоли) или в режиме совместной игры по сети для 4 игроков (максимум) с полной поддержкой кроссплатформенной игры и кросс-прогресса.* Независимо от того, играете ли вы в Halo впервые или возвращаетесь на ринг спустя 25 лет, Halo: Campaign Evolved подарит вам новое приключение на все времена.\nОТКРОЙТЕ ДЛЯ СЕБЯ МИР-КОЛЬЦО:\nПосле аварийной посадки на Ореоле — таинственном мире-кольце — Мастер Чиф должен помочь оставшимся людям выжить в противостоянии превосходящим силам Ковенанта. Вместе с ИИ-спутником Кортаной он раскрывает темные секреты Ореола и сражается, чтобы предотвратить уничтожение всей жизни в галактике.\nHalo: Campaign Evolved — это достоверный модернизированный ремейк кампании Halo: Combat Evolved. Откройте для себя оригинальн\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
       "categories": [
         "Новинка главная шапка",
         "Все игры",
-        "Новинки",
         "Только PS5",
-        "Шутеры",
         "Боевики",
-        "Хоррор"
+        "Новинки",
+        "Шутеры",
+        "Приключения"
       ],
       "platforms": "PS5",
       "platform_ps4": false,
@@ -979,33 +1046,33 @@
       "platforms_choice": false,
       "prices": {
         "p2": {
-          "1": 257,
-          "7": 357,
-          "14": 490,
-          "21": 699,
-          "28": 799
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078
         },
         "p3": {
-          "1": 357,
-          "7": 459,
-          "14": 590,
-          "21": 799,
-          "28": 899
+          "1": 497,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933
         }
       },
-      "tilda_uid": "432822633243",
+      "tilda_uid": "855728940603",
       "sku": "",
-      "external_id": "l9_JWRYYQKUYFqya7Dsx",
-      "url": "http://arenapsgm.ru/tproduct/432822633243-fear-the-timeloop-ps5",
-      "seo_title": "Fear The Timeloop на PS5 аренда игры",
-      "seo_descr": "Аренда Fear The Timeloop на PS5. Гонясь за неуловимым серийным убийцей, вы приходите в себя в больнице, которой никогда раньше не видели. Быстрый доступ после оплаты.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
+      "external_id": "uduJ6nIH6QtFJK7xY2ws",
+      "url": "http://arenapsgm.ru/tproduct/855728940603-halo-campaign-evolved-ps5",
+      "seo_title": "Halo: Campaign Evolved на PS5 аренда игры",
+      "seo_descr": "Аренда Halo: Campaign Evolved на PS5. Быстрый доступ после оплаты. Начни играть сразу без покупки.",
+      "rating": 3.95,
+      "release_date": "28/7/2026",
+      "publisher": "Microsoft Corporation",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/product/UP6312-PPSA28038_00-0375433414453693",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1321/a0d52445fcb5d96d66a361b6759d1b8b959c4644cea70714.png",
       "rent_days": [
         1,
         7,
@@ -1129,74 +1196,6 @@
       "url": "http://arenapsgm.ru/gamescatalog/tproduct/710751868943-killing-time-resurrected-ps4",
       "seo_title": "Killing Time: Resurrected на PS4 и PS5 аренда игры",
       "seo_descr": "Аренда Killing Time: Resurrected на PS4 и PS5. Nightdive Studios и Ziggurat Interactive объединились, чтобы вновь порадовать игроков хитроумным шутером с чёрным юмором и сценами визуального насилия, способными… Быстрый доступ после оплаты.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
-      "rent_days": [
-        1,
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "lego-batman-nasledie-temnogo-rytsarya-ps5",
-      "title": "LEGO BATMAN: Наследие Темного рыцаря PS5",
-      "mark": "NEW",
-      "price_from": 697,
-      "price_old": 1188,
-      "image_url": "https://static.tildacdn.com/stor6232-6630-4163-b061-303434633632/c609a2fc000cf8fe48127e14e78e5282.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor6232-6630-4163-b061-303434633632/c609a2fc000cf8fe48127e14e78e5282.jpg",
-        "https://static.tildacdn.com/stor6231-3966-4831-a663-623839656137/f71af6de9d9fa186e9e8121f30de7157.jpg",
-        "https://static.tildacdn.com/stor6162-3035-4531-b166-653936323936/ae2b900ff1849cd2a9e41a603c37153a.jpg",
-        "https://static.tildacdn.com/stor6138-3161-4764-a632-643834616638/05c8763a4d5e44d66114e409af687381.jpg",
-        "https://static.tildacdn.com/stor6133-3831-4930-b031-616235326666/f136f97ecc2b6a0126e6931d4ce37b06.jpg",
-        "https://static.tildacdn.com/stor6465-6532-4764-a461-303439313666/128c87c5d3432d504e686c5508ef5211.jpg"
-      ],
-      "description": "LEGO Бэтмен: Наследие Темного рыцаря — это весёлое приключение во вселенной DC, где игрокам предстоит отправиться в мир LEGO вместе с Бэтменом и другими известными героями. Вас ждут сражения с злодеями, головоломки, юмор и кооперативный режим для совместного прохождения.\nЕсли вас интересует аренда LEGO Бэтмен: Наследие Темного рыцаря на PS5 , это отличный способ пройти игру без покупки и сразу начать приключение. Исследуйте уровни, открывайте персонажей и используйте уникальные способности героев.\nАренда LEGO Бэтмен: Наследие Темного рыцаря на PS5 позволяет играть в удобном темпе и получить доступ ко всему контенту без переплаты за полную версию. Вы сможете наслаждаться игрой как в одиночку, так и вместе с друзьями.\nДля тех, кто ищет аренду игр PS5 , семейные игры и кооперативные приключения, этот проект станет отличным выбором. Игра сочетает фирменный юмор LEGO, динамичный геймплей и атмосферу супергеройских историй.\nАренда LEGO Бэтмен: Наследие Темного рыцаря на PS5 — это удобный способ начать игру уже сегодня и весело провести время в мире DC.\nаренда игр PS5, аренда PlayStation 5, взять SAROS в аренду PS5\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Новинка главная шапка",
-        "Все игры",
-        "Шутеры",
-        "Лента на главной",
-        "Только PS5",
-        "Боевики",
-        "Игры на двоих",
-        "Приключения",
-        "Платформеры"
-      ],
-      "platforms": "PS5",
-      "platform_ps4": false,
-      "platform_ps5": true,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "1": 697,
-          "7": 739,
-          "14": 1292,
-          "21": 1444,
-          "28": 1678
-        },
-        "p3": {
-          "1": 472,
-          "7": 892,
-          "14": 1092,
-          "21": 1528,
-          "28": 1733
-        }
-      },
-      "tilda_uid": "274035503892",
-      "sku": "",
-      "external_id": "dhuEMf2hadFoRvS3NNbX",
-      "url": "http://arenapsgm.ru/tproduct/274035503892-lego-batman-ps5",
-      "seo_title": "LEGO Бэтмен Наследие Темного рыцаря на PS5 аренда игры",
-      "seo_descr": "Аренда LEGO Бэтмен: Наследие Темного рыцаря на PS5. Весёлое приключение во вселенной DC с кооперативом, юмором и любимыми героями LEGO. Играй без покупки на PlayStation 5.",
       "rating": null,
       "release_date": "",
       "publisher": "",
@@ -1728,28 +1727,31 @@
       ]
     },
     {
-      "slug": "resident-evil-requiem-ps5",
-      "title": "Resident Evil Requiem PS5",
+      "slug": "resident-evil-requiem-deluxe-edition-ps5",
+      "title": "Resident Evil Requiem Deluxe Edition PS5",
       "mark": "NEW",
       "price_from": 257,
       "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor6531-6264-4239-b238-623030373365/2d7d0443e9c0908af5e8da2e5e1e1de4.jpg",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/79661d7a2bdb9784749b4e57e1456ca89f7ac7bed8615aee.png",
       "screenshots": [
-        "https://static.tildacdn.com/stor6531-6264-4239-b238-623030373365/2d7d0443e9c0908af5e8da2e5e1e1de4.jpg",
-        "https://static.tildacdn.com/stor3862-6561-4462-b832-636564613634/1aae002271475d06f756e3543f42f9bf.jpg",
-        "https://static.tildacdn.com/stor3838-3366-4838-a130-393365323561/ede29b7c856217673298c60b62cfac97.jpg",
-        "https://static.tildacdn.com/stor3635-3039-4531-b637-383231346534/e88776b509a8fe1e13d65edb93754578.jpg",
-        "https://static.tildacdn.com/stor6232-6233-4365-a534-313163363436/fc7bbed0c599dffba2463ca3ae6efa4e.jpg",
-        "https://static.tildacdn.com/stor6334-3163-4531-b632-613130323039/8773378ad611f0c988ae248ac0870c67.jpg",
-        "https://static.tildacdn.com/stor3265-3866-4336-a162-366530646436/d0410b2d8fc1d88588ac991112706171.jpg",
-        "https://static.tildacdn.com/stor3332-6434-4330-b435-376535363934/55cfc9dd519e66123f6ebc416231c8a8.jpg"
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/79661d7a2bdb9784749b4e57e1456ca89f7ac7bed8615aee.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/b2ee4bb116cbc638d085ccf6f8a70926e23a945810ef8696.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/0defaa05f3a37f4340975cb80cbd328462d6f9af93c115b0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/42738d3e42f78fab129efa703bd39b56c223d1e9aff488cd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/85f70c7da036a82417a2c4e9bf9dc6876320e22c25def9d9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/f8fc0bb33bb532fd955efc69f5206a487507361406213583.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/53835b4d3bd76248d5df4ea114f851da584ad3dee93170a5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/b63335ca9f101e01db8bc3a61e3941abfc4658e50f84f4d5.jpg"
       ],
-      "description": "Resident Evil Requiem, — новейшая и самая захватывающая часть культовой серии Resident Evil, — знаменует новую эпоху жанра survival horror. Пройдите сквозь пробирающий до дрожи ужас и сумейте выжить вместе с аналитиком ФБР Грейс Эшкрофт и легендарным агентом Леоном С. Кеннеди. Их истории и стили игры переплетаются, создавая душераздирающие, эмоциональные впечатления.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "description": "Resident Evil Requiem - новая эпоха жанра survival horror. Следуйте за Грейс Эшкрофт и Леоном С. Кеннеди через ужасы, где страх становится частью игры. Истории и стили переплетаются в душераздирающие, эмоциональные моменты.",
       "categories": [
-        "Все игры",
-        "Новинки",
+        "Новинка главная шапка",
+        "Лента на главной",
         "Только PS5",
+        "Новинки",
         "Шутеры",
+        "Приключения",
+        "Все игры",
         "Хоррор"
       ],
       "platforms": "PS5",
@@ -1759,32 +1761,32 @@
       "prices": {
         "p2": {
           "1": 257,
-          "7": 357,
-          "14": 490,
-          "21": 699,
-          "28": 799
+          "7": 649,
+          "14": 799,
+          "21": 949,
+          "28": 1199
         },
         "p3": {
-          "1": 357,
-          "7": 459,
-          "14": 590,
-          "21": 799,
-          "28": 899
+          "1": 349,
+          "7": 549,
+          "14": 699,
+          "21": 849,
+          "28": 1099
         }
       },
-      "tilda_uid": "645628323963",
+      "tilda_uid": "422756931462",
       "sku": "",
-      "external_id": "ui85OqnNsdgUFp1PjsCa",
-      "url": "http://arenapsgm.ru/gamescatalog/tproduct/645628323963-resident-evil-requiem-ps5",
-      "seo_title": "Resident Evil Requiem на PS5 аренда игры",
-      "seo_descr": "Аренда Resident Evil Requiem на PS5. Resident Evil Requiem, — новейшая и самая захватывающая часть культовой серии Resident Evil, — знаменует новую эпоху жанра survival horror. Быстрый доступ после оплаты.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
+      "external_id": "nEShuOu7FlOpkxFKgVji",
+      "url": "http://arenapsgm.ru/tproduct/422756931462-resident-evil-requiem-deluxe-edition-ps5",
+      "seo_title": "Аренда Resident Evil Requiem Deluxe Edition на PS5 | Прокат игр",
+      "seo_descr": "Арендуйте Resident Evil Requiem Deluxe Edition на PS5 — новую хоррор-игру от Capcom с бонусами. Прокат по низкой цене, быстрая доставка. Испытайте выживание в зомби-апокалипсисе!",
+      "rating": 4.9,
+      "release_date": "27/2/2026",
+      "publisher": "CE EUROPE LIMITED",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10015533",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/79661d7a2bdb9784749b4e57e1456ca89f7ac7bed8615aee.png",
       "rent_days": [
         1,
         7,
@@ -1812,12 +1814,11 @@
       "categories": [
         "Новинка главная шапка",
         "Все игры",
-        "Шутеры",
-        "Лента на главной",
-        "Только PS5",
-        "Боевики",
         "Новинки",
-        "Приключения"
+        "Только PS5",
+        "Шутеры",
+        "Приключения",
+        "Боевики"
       ],
       "platforms": "PS5",
       "platform_ps4": false,
@@ -1826,25 +1827,25 @@
       "prices": {
         "p2": {
           "1": 257,
-          "7": 649,
-          "14": 799,
-          "21": 949,
-          "28": 1199
+          "7": 357,
+          "14": 490,
+          "21": 699,
+          "28": 799
         },
         "p3": {
-          "1": 349,
-          "7": 549,
-          "14": 699,
-          "21": 849,
-          "28": 1099
+          "1": 357,
+          "7": 459,
+          "14": 590,
+          "21": 799,
+          "28": 899
         }
       },
-      "tilda_uid": "734261851342",
+      "tilda_uid": "552121934133",
       "sku": "",
-      "external_id": "DnNro2xDgytzRDr6apBV",
-      "url": "http://arenapsgm.ru/tproduct/734261851342-saros-ps5",
+      "external_id": "YyCBbcWOgplAyKrKbZor",
+      "url": "http://arenapsgm.ru/tproduct/552121934133-saros-ps5",
       "seo_title": "SAROS на PS5 аренда игры",
-      "seo_descr": "Аренда SAROS на PS5. Атмосферный экшен с исследованием, динамичными боями и глубоким сюжетом. Играй без покупки, быстрый доступ к игре на PlayStation 5.",
+      "seo_descr": "Аренда SAROS на PS5. Во мраке затмения дозорный корпорации «Солтари» Арджун Деврадж (Рахул Коли) не остановится ни перед чем, чтобы раскрыть все секреты Каркозы — мира с загадочным… Быстрый доступ после оплаты.",
       "rating": 4.64,
       "release_date": "30/4/2026",
       "publisher": "Sony Interactive Entertainment",
@@ -1857,6 +1858,222 @@
         7,
         14,
         21,
+        28
+      ]
+    },
+    {
+      "slug": "sprawl-zero-ps5",
+      "title": "SPRAWL zero PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "price_old": null,
+      "image_url": "https://static.tildacdn.com/stor3834-3932-4764-b636-356539666264/4c86247ef6025ed143fa68f4c043691f.jpg",
+      "screenshots": [
+        "https://static.tildacdn.com/stor3834-3932-4764-b636-356539666264/4c86247ef6025ed143fa68f4c043691f.jpg",
+        "https://static.tildacdn.com/stor3538-3434-4361-b832-346532363231/456ddf0acd5b8771f197503e19882819.jpg",
+        "https://static.tildacdn.com/stor3834-3164-4336-b733-666236343861/2669a13907d7b1f69635dc52c311f3cc.jpg",
+        "https://static.tildacdn.com/stor3764-3062-4034-b564-356630633462/591656c8188234904f9d41f8057e747f.jpg",
+        "https://static.tildacdn.com/stor3234-3463-4630-a237-303936313538/cf422da01d8476e85d56b76c60bf464e.jpg",
+        "https://static.tildacdn.com/stor6163-3932-4432-a132-373438656538/9edf20451799f929b7feb1824f19e149.jpg",
+        "https://static.tildacdn.com/stor6363-3433-4236-b632-353935343230/96cd636a279e4a02c3aab454ee63c894.jpg"
+      ],
+      "description": "FPS-шутер в стиле культовых консольных игр 2000-х\nSPRAWL zero— это шутер от первого лица, вдохновением для которого стали консольные игры 2000-х годов. Эстетика и дизайн вызывают ностальгию по «золотой эпохе», когда игры этого жанра перешли от перестрелок в коридорах к созданию эпичных миров.\nВы играете за FIVE, кибернетически усовершенствованного суперсолдата, которым управляет Хунта. Ваша цель — устранить SILAS, лидера радикальной технорелигиозной группы IMAGO-DEI. Все известные и тайные группировки сражаются за власть, погружая город в хаос. Пересмотрите свои взгляды или поддайтесь SPRAWL.\nСражайтесь с умом, не полагаясь только на скорость\nБои в SPRAWL zero происходят быстро, но не бездумно. Отряды врагов общаются друг с другом и координируют свои действия. Они используют против вас фланговые атаки, огневую поддержку и гранаты, что создает динамичную атмосферу сражения, как в классических шутерах F.E.A.R. и Halo.\nПод вашим руководством FIVE должен обхитрить и опередить противников, используя любое доступное преимущество. Ловите пули и отправляйте их обратно во врагов с помощью гравитационного щита или меняйте траекторию выстрелов, останавливая время, чтобы достичь сверхчеловеческой точности. Обширный арсенал оружия и кибернетические аугментации FIVE станут вашими орудиями уничтожения.\nБоевая система на основе гравитации\nГравитационные перчатки, гравитационный щит и «Натиск» выводят боевую систему на новый уровень, позволяя проводить агрессивные атаки, эффективно обороняться и использовать законы физики в свою пользу. У каждой проблемы может быть несколько решений.\nШирокий выбор возможностей\nНа созданных вручную уровнях доступно множество путей, вертикальных проходов и альтернативных способов перемещения, чтобы экспериментировать и играть снова и снова. Агрессивно наступайте, ведите тактическую игру из укрытия или побеждайте противников в бою на основе законов физики. Свобода действий игроков была основополагающим принципом игр 2000-х годов, и в SPRAWL zero каждый игрок также волен выбирать свой собственный стиль игры.\nSPRAWL zero — это шутер от первого лица, вдохновением для которого стали консольные игры 2000-х годов. Эстетика и дизайн вызывают ностальгию по «золотой эпохе», когда игры этого жанра перешли от перестрелок в коридорах к созданию эпичных миров.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Все игры",
+        "Только PS5",
+        "Шутеры",
+        "Приключения",
+        "РПГ",
+        "Платформеры",
+        "Боевики",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "1": 257,
+          "7": 357,
+          "14": 490,
+          "21": 699,
+          "28": 799
+        },
+        "p3": {
+          "1": 357,
+          "7": 459,
+          "14": 590,
+          "21": 799,
+          "28": 899
+        }
+      },
+      "tilda_uid": "225977314703",
+      "sku": "",
+      "external_id": "eypEg6LqvdVG_8bI0kVr",
+      "url": "http://arenapsgm.ru/gamescatalog/tproduct/225977314703-sprawl-zero-ps5",
+      "seo_title": "SPRAWL zero на PS5 аренда игры",
+      "seo_descr": "Аренда SPRAWL zero на PS5. FPS-шутер в стиле культовых консольных игр 2000-х SPRAWL zero— это шутер от первого лица, вдохновением для которого стали консольные игры 2000-х годов. Быстрый доступ после оплаты.",
+      "rating": null,
+      "release_date": "",
+      "publisher": "",
+      "voice": "",
+      "text_translation": "",
+      "store_url": "",
+      "edition_banner": "",
+      "rent_days": [
+        1,
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "star-wars-outlaws-dopolnenie-a-pirate-s-fortune-ps5",
+      "title": "Star Wars Outlaws: дополнение A Pirate's Fortune PS5",
+      "mark": "NEW",
+      "price_from": 899,
+      "price_old": null,
+      "image_url": "https://static.tildacdn.com/stor3530-3365-4333-a438-636536646236/13748767.png",
+      "screenshots": [
+        "https://static.tildacdn.com/stor3530-3365-4333-a438-636536646236/13748767.png",
+        "https://static.tildacdn.com/stor3365-6666-4436-b337-356630666461/3a63ac4bef1e8f6902994ddcfb918be5.jpg",
+        "https://static.tildacdn.com/stor6661-3562-4831-a466-633336343936/953f3a9032cfc93f88522413ea1c635a.jpg",
+        "https://static.tildacdn.com/stor3663-3236-4535-b037-386166303438/f777391eb603976bbdd8312bbf3f6748.jpg",
+        "https://static.tildacdn.com/stor3662-6535-4664-a462-356561343965/0edf9aca55a1b6274e5810a96079bf3d.jpg",
+        "https://static.tildacdn.com/stor3532-3062-4566-b434-346262393464/4b52b9b9617e994d8f0d755d1c91fc86.jpg"
+      ],
+      "description": "В дополнении A Pirate's Fortune вас ждут дальнейшие приключения в мире Star Wars Outlaws: новый сюжет, новые задания и территории.\nКей встречает опытного пирата Хондо Онаку, который наслышан о ее успехах и хочет заручиться ее помощью, чтобы поквитаться с бандой головорезов.\nВстречайте первую в истории Star Wars™ игру с открытым миром! Вас ждет путешествие по планетам – как известным, так и новым, – и знакомство с обаятельной авантюристкой Кей Весс, жаждущей свободы и шанса начать новую жизнь. Ведите дела с преступными синдикатами галактики, воруйте, сражайтесь и хитрите – живите по ту сторону закона!\nГалактика полна возможностей, если вы готовы рискнуть.\nПредложение, состав набора и дата выхода могут измениться.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Все игры",
+        "Dragon Age: 2024 рекомендации",
+        "Until Dawn remake рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Life is Strange: Double Exposure рекомендации",
+        "Test Drive Рекомендации",
+        "Spider man 2 рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "COD 6 рекомендации",
+        "Dead Rising рекомендации",
+        "Wukong рекомендации",
+        "GOD2 рекомендации",
+        "A Quiet Place рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Star wars рекомендации",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "FC 25 рекомендации",
+        "Warhammer 40 рекомендации",
+        "RAFT Рекомендации",
+        "Шутеры"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 899,
+          "14": 1190,
+          "28": 1314
+        },
+        "p3": {
+          "7": 999,
+          "14": 1290,
+          "28": 1414
+        }
+      },
+      "tilda_uid": "453877262402",
+      "sku": "",
+      "external_id": "fifVOPvMZsSvymujBNoT",
+      "url": "http://arenapsgm.ru/gamescatalog/tproduct/453877262402-star-wars-outlaws-a-pirate-s-fortune-ps5",
+      "seo_title": "Star Wars Outlaws: дополнение A Pirate's Fortune PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Star Wars Outlaws: дополнение A Pirate's Fortune PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Star Wars Outlaws: дополнение A Pirate's Fortune PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": null,
+      "release_date": "",
+      "publisher": "",
+      "voice": "",
+      "text_translation": "",
+      "store_url": "",
+      "edition_banner": "",
+      "rent_days": [
+        7,
+        14,
+        28
+      ]
+    },
+    {
+      "slug": "star-wars-outlaws-dopolnenie-wild-card-ps5",
+      "title": "Star Wars Outlaws: дополнение Wild Card PS5",
+      "mark": "NEW",
+      "price_from": 899,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202306/3020/bca42b94af09b7a7ffd27fcb76a7bb1e46b60ed0c5f99322.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202306/3020/bca42b94af09b7a7ffd27fcb76a7bb1e46b60ed0c5f99322.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202407/3013/ea92dd807f6fb6d5e1ef966b4e734ca50d6193b43dd78bb7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202407/3013/2143f69f476b0226d6dcd0b11d0088eb874318f3853e26ac.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202407/3013/0d591cad1b3337ee71561d751c93c3779b8361ea5d5182e6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202407/3013/e5e52899eda520b4d9e38306044b5e9a75175e19215e438e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202407/3013/24bdcf682f85c77497bbe2552ada6acb67ef1aed7483c23c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202407/3013/88f81d505eff0570475519b4ea76fb2146477ad356de5c2c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202407/3013/74938bafd564c73d4402a7469feb0e07891a79316574c3a1.jpg"
+      ],
+      "description": "Star Wars Outlaws - первая в истории игра серии Star Wars с открытым миром. Игроку предстоит жить по ту сторону закона, участвуя в опасных заданиях для преступных синдикатов и развивая репутацию. В галактике можно исследовать города, бегать на спидере и сражаться на корабле «Первопроходец». Игра предлагает уникальные приключения, хитрость и риск в каждом действии.",
+      "categories": [
+        "Все игры",
+        "Star wars рекомендации",
+        "Wukong рекомендации",
+        "Test Drive Рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "Warhammer 40 рекомендации",
+        "COD 6 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Until Dawn remake рекомендации",
+        "Dead Rising рекомендации",
+        "FC 25 рекомендации",
+        "GOD2 рекомендации",
+        "Life is Strange: Double Exposure рекомендации",
+        "A Quiet Place рекомендации",
+        "Dragon Age: 2024 рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Spider man 2 рекомендации",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "RAFT Рекомендации",
+        "Шутеры"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 899,
+          "14": 1190,
+          "28": 1314
+        },
+        "p3": {
+          "7": 999,
+          "14": 1290,
+          "28": 1414
+        }
+      },
+      "tilda_uid": "323882023562",
+      "sku": "",
+      "external_id": "CAA0eUOxU3i3YUuzlroJ",
+      "url": "http://arenapsgm.ru/gamescatalog/tproduct/323882023562-star-wars-outlaws-wild-card-ps5",
+      "seo_title": "Star Wars Outlaws: дополнение Wild Card PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Star Wars Outlaws: дополнение Wild Card PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Star Wars Outlaws: дополнение Wild Card PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 3.84,
+      "release_date": "30/8/2024",
+      "publisher": "Ubisoft",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10005323",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202306/3020/bca42b94af09b7a7ffd27fcb76a7bb1e46b60ed0c5f99322.png",
+      "rent_days": [
+        7,
+        14,
         28
       ]
     },
@@ -2388,6 +2605,488 @@
       "url": "http://arenapsgm.ru/gamescatalog/tproduct/828237620992-atomic-heart-ps4-ps5",
       "seo_title": "Atomic Heart PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
       "seo_descr": "Аренда Atomic Heart PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Atomic Heart PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": null,
+      "release_date": "",
+      "publisher": "",
+      "voice": "",
+      "text_translation": "",
+      "store_url": "",
+      "edition_banner": "",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "atomic-heart-uznik-limbo-ps4-ps5",
+      "title": "Atomic Heart: Узник Лимбо PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "price_old": null,
+      "image_url": "https://static.tildacdn.com/stor3034-3063-4432-b834-356230623561/6ee6f05ea9a72566789bc4c3ae5685ce.jpg",
+      "screenshots": [
+        "https://static.tildacdn.com/stor3034-3063-4432-b834-356230623561/6ee6f05ea9a72566789bc4c3ae5685ce.jpg",
+        "https://static.tildacdn.com/stor6564-3166-4035-a232-333237333861/5e9e32e0e2652ad78c080167caad9a1f.jpg",
+        "https://static.tildacdn.com/stor3333-6263-4131-b938-383738326234/47a31df52088b5ef9484ddf387d177fb.jpg",
+        "https://static.tildacdn.com/stor6264-6332-4564-b030-633435383332/742b1ac60781ecbfe23c1758c173462a.jpg",
+        "https://static.tildacdn.com/stor6238-3032-4663-a637-336230616633/9f4361e04c701212d9457092c08c580f.jpg",
+        "https://static.tildacdn.com/stor6435-6166-4262-b865-323538383764/0421f958c7466c2927c3a171c88234ab.jpg"
+      ],
+      "description": "Продолжите историю, снова погрузившись в безумный мир Лимбо! Примите участие в феерических баталиях и испытаниях в стиле Лимбо и узнайте, что ждёт П-3. Сюрреализм этого мира и непривычные механики буквально сносят голову.\nКлючевые особенности дополнения Trapped in Limbo:\n• Продолжите сюжет, исследуя новые места запутанного Лимбо, скрупулёзно созданного несравненным Артёмом Галеевым, арт-директором студии Mundfish. Помогите П-3 вырваться на свободу и на этот раз узнайте последствия другой концовки основной кампании.\n• Играйте по новым безумным правилам в любимых испытаниях в стиле Лимбо. Бегайте, прыгайте, скользите по платформам и побеждайте причудливых врагов в феерических баталиях.\n• Испытайте невероятное оружие и новые навыки: собирайте яблоки и монетки, погружаясь в глубины разума П-3.\n• Откройте целых 7 уникальных внешних видов оружия для П-3, которые можно использовать и в основной кампании Atomic Heart.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5",
+      "platform_ps4": true,
+      "platform_ps5": true,
+      "platforms_choice": true,
+      "prices": {
+        "p2": {
+          "7": 350,
+          "14": 490,
+          "21": 690,
+          "28": 890
+        },
+        "p3": {
+          "7": 450,
+          "14": 590,
+          "21": 790,
+          "28": 990
+        }
+      },
+      "tilda_uid": "987624581842",
+      "sku": "",
+      "external_id": "mXXc2PJgX30BCiFNmxIi",
+      "url": "http://arenapsgm.ru/tproduct/987624581842-atomic-heart-ps4-ps5",
+      "seo_title": "Atomic Heart: Узник Лимбо PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Atomic Heart: Узник Лимбо PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Atomic Heart: Узник Лимбо PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": null,
+      "release_date": "",
+      "publisher": "",
+      "voice": "",
+      "text_translation": "",
+      "store_url": "",
+      "edition_banner": "",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "back-4-blood-deluxe-edition-ps4-ps5",
+      "title": "Back 4 Blood: Deluxe Edition PS4/PS5",
+      "mark": "",
+      "price_from": 280,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202011/1900/sSZEg1DFAUrfWsA7ltLwpCdu.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/1900/sSZEg1DFAUrfWsA7ltLwpCdu.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202012/1523/HlQ6M1gaN9k4xaFWEdNR70Uc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202012/1523/pwcYWsKMOHm3awPnSprPxVWA.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202012/1523/zZMWtKDilHRyryLG79zGMjjW.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202012/1523/pFeARfDs5POTJKAQuijBYFd3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202012/1523/MuRJwVF7yEfFfWhh2aRcbZxJ.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202012/1523/jfSSIcP1d8oS2nPhHrmyCNT0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202208/1919/FMFp3waBvYoeuzCQOL8uygFd.jpg"
+      ],
+      "description": "Back 4 Blood - кооперативный шутер от создателей Left 4 Dead. Игра доступна на PS4 и PS5, с режимом для четырёх игроков и соревновательными боями. Система карт и динамичное поведение врагов делают каждый проход уникальным. Доступна цифровая версия для PS5 без дополнительной оплаты при наличии версии на PS4.",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Игры на двоих",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS4, PS5",
+      "platform_ps4": true,
+      "platform_ps5": true,
+      "platforms_choice": true,
+      "prices": {
+        "p2": {},
+        "p3": {}
+      },
+      "tilda_uid": "634525185162",
+      "sku": "",
+      "external_id": "rLkvJj7TExfalXOUOlmz",
+      "url": "http://arenapsgm.ru/tproduct/634525185162-back-4-blood-deluxe-edition-ps4-ps5",
+      "seo_title": "Back 4 Blood: Deluxe Edition PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Back 4 Blood: Deluxe Edition PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Back 4 Blood: Deluxe Edition PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 3.93,
+      "release_date": "12/10/2021",
+      "publisher": "WARNER BROS. INTERACTIVE",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/233064",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202011/1900/sSZEg1DFAUrfWsA7ltLwpCdu.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "battlefield-1-ps4-ps5",
+      "title": "Battlefield 1 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02387_00/4/i_4f0735372ec946403df8905f3f520cfcec79b433a7fe90758500a025c3401d34/i/icon0_01.png",
+      "screenshots": [
+        "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02387_00/4/i_4f0735372ec946403df8905f3f520cfcec79b433a7fe90758500a025c3401d34/i/icon0_01.png",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA02387_00/FREE_CONTENT4j59Tn5eHvkthe1eMWfl/1.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA02387_00/FREE_CONTENTryN1PfEUF1eSPvCukiVr/2.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA02387_00/FREE_CONTENTm0X1AKAr5LwfhloEC1hG/3.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA02387_00/FREE_CONTENT4UTfxjS2dVXqioUHhLTv/4.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA02387_00/FREE_CONTENTfxF8Iobty2HWH9Gkl5QE/5.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA02387_00/FREE_CONTENTI22tCjMo7J7rH8GqouTB/6.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA02387_00/FREE_CONTENTgC2mIYrJ8AUXQ5WHNM5u/7.jpg"
+      ],
+      "description": "Battlefield 1 - масштабные бои с поддержкой до 64 игроков и глубокая кампания о мировых войнах. Сражайтесь в пехоте, кавалерии и на различных платформах, адаптируйте тактику к динамичным битвам. Включает базовую игру и Premium Pass с четырьмя дополнениями. Доступна для PS4 и PS5.",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS4",
+      "platform_ps4": true,
+      "platform_ps5": false,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "623758851642",
+      "sku": "",
+      "external_id": "YbylTJrcRxvDPC6vnemU",
+      "url": "http://arenapsgm.ru/tproduct/623758851642-battlefield-1-ps4-ps5",
+      "seo_title": "Battlefield 1 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Battlefield 1 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Battlefield 1 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.51,
+      "release_date": "21/10/2016",
+      "publisher": "EA Swiss Sarl",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/221824",
+      "edition_banner": "https://image.api.playstation.com/cdn/EP0006/CUSA02387_00/bgWtVB6cCIhNpWPdAW3UDdvpve8kxic0.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "battlefield-2042-ps4-ps5",
+      "title": "Battlefield 2042 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202106/0117/I558OkMNBieAq24dzWwjjE4K.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202106/0117/I558OkMNBieAq24dzWwjjE4K.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202508/1313/6d008a75392c8bb10d1536c17cc919ece09c9329baa37584.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202508/1313/acd6f8990f0a1e63036b28ac4ed58b44b71e77c0fa9ef5bf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202508/1313/ab6842d6197fa68e6356bb5feb1ad9ca064b1724819ae0b0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202508/1313/5732630025ff4df1e05510259886fdefef69f46684bada42.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202508/1313/b3ae74bbf6c82f682218e668e5c5c7e9c1a8713916516495.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202508/1313/e796dba7697b53b44c870acd9aadf12257cfeff0a52d41bb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202508/1313/32d0581cc7696d484fcf1e6d75c97a6ea6c8713e83d64efe.jpg"
+      ],
+      "description": "Battlefield 2042 - шутер от первого лица с масштабными боями на картах будущего и классических ландшафтах. Игра предлагает разнообразные режимы, системы классов и возможность участвовать в боевых сражениях как на открытых полях, так и в закрытых помещениях. Внутриигровые покупки позволяют расширять персонажа и его арсенал.",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS4, PS5",
+      "platform_ps4": true,
+      "platform_ps5": true,
+      "platforms_choice": true,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "967484136182",
+      "sku": "",
+      "external_id": "2JxxG16UKBh8Uil96aVi",
+      "url": "http://arenapsgm.ru/tproduct/967484136182-battlefield-2042-ps4-ps5",
+      "seo_title": "Battlefield 2042 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Battlefield 2042 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Battlefield 2042 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 3.14,
+      "release_date": "19/11/2021",
+      "publisher": "EA Swiss Sarl",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10000758",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2515/586f0b4d3c158e5dcae2c7c0bc589df078bc9bf955b1ceae.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "battlefield-4-ps4-ps5",
+      "title": "Battlefield 4 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00049_00/3/i_3836dd7afcf43e5ec1e276f0db327ada1fc7d63fbda8e701aebc73fa29446b54/i/icon0_01.png",
+      "screenshots": [
+        "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00049_00/3/i_3836dd7afcf43e5ec1e276f0db327ada1fc7d63fbda8e701aebc73fa29446b54/i/icon0_01.png",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00049_00/FREE_CONTENTI3EuUf72Ivqtk04foHEv/PREVIEW_SCREENSHOT5_416515.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00049_00/FREE_CONTENTY39wfK3eHQqayEm2tFeY/PREVIEW_SCREENSHOT4_416515.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00049_00/FREE_CONTENTHzSpQtGXxT8wRcOli5TV/PREVIEW_SCREENSHOT3_416515.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00049_00/FREE_CONTENTpttzNtylF130ybJH4vR8/PREVIEW_SCREENSHOT2_416515.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00049_00/FREE_CONTENT6T7HYwemedqFdlZgydon/PREVIEW_SCREENSHOT1_416515.jpg"
+      ],
+      "description": "В Battlefield 4 вы можете участвовать в масштабных боях - от разрушения небоскрёбов до высадки десанта на боевых катерах. Игра предлагает живую сюжетную кампанию, начинающуюся с эвакуации VIP-персон из Шанхая. В многопользовательском режиме можно играть от 2 до 64 игроков. Доступна на PS4 и PS5.",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4",
+      "platform_ps4": true,
+      "platform_ps5": false,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "411256180872",
+      "sku": "",
+      "external_id": "pbklzkbYffFfGrZipZro",
+      "url": "http://arenapsgm.ru/tproduct/411256180872-battlefield-4-ps4-ps5",
+      "seo_title": "Battlefield 4 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Battlefield 4 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Battlefield 4 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.56,
+      "release_date": "29/11/2013",
+      "publisher": "EA Swiss Sarl",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/200449",
+      "edition_banner": "https://image.api.playstation.com/cdn/EP0006/CUSA00049_00/yr7mT6NKWN22Mjdl7dH9BTy6KfWS5fFE.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "battlefield-5-ps4-ps5",
+      "title": "Battlefield 5 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2217/7fb7a918a4b9dd1c98de342ec3adfe1421d06627f60397b9.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/2217/7fb7a918a4b9dd1c98de342ec3adfe1421d06627f60397b9.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/0fa609bf17e658f108a858c550948b3ef06420a1802773bc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/501da17783b2b95be78ce03b010379c1ac7db5c084c3a692.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/7b5c160a3328293781a4d0d519541d1642de007edbbe67b5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/a86da44d4518958670a4c48b6069218bb59bcf37b9685c92.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/66202ad2738a7136bf3e643a4831c6a4212e8389c7a3631c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/652287dd507ab3a2cf18035e8a65e8ac29976a3f3a7a8901.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/0723/f2e827593ece6bd61c144cca056c6eb3ca456a47fd97e0be.jpg"
+      ],
+      "description": "Battlefield V возвращает вас к Второй мировой в масштабных сетевых боях для до 64 игроков. Игра предлагает эксклюзивные сцены, неизвестные военные истории и динамичные «Огненные штормы». Сюжет раскрывается по мере прохождения новых глав и включения новых полей сражений. Поддерживается кооперативный режим и онлайн-игры через PlayStation®Plus DUALSHOCK®4.",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "469728797482",
+      "sku": "",
+      "external_id": "oElOZtC13h5JYhbESObu",
+      "url": "http://arenapsgm.ru/gamescatalog/tproduct/469728797482-battlefield-5-ps4-ps5",
+      "seo_title": "Battlefield 5 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Battlefield 5 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Battlefield 5 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.1,
+      "release_date": "10/10/2025",
+      "publisher": "EA Swiss Sarl",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10009568",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2514/606363ddf40fc2a7ec23f78f5310de1d41008d316dc2c98d.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "battlefield-hardline-ps4-ps5",
+      "title": "Battlefield Hardline PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00633_00/5/i_972f4d4cac23c4d5f584b2b527941d53a8c9df80935c3e564622013c3e989135/i/icon0_01.png",
+      "screenshots": [
+        "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00633_00/5/i_972f4d4cac23c4d5f584b2b527941d53a8c9df80935c3e564622013c3e989135/i/icon0_01.png",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00633_00/FREE_CONTENTskDRZ1z5hZrg87dUFLcm/BF%20HARDLINE_01.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00633_00/FREE_CONTENTskDRZ1z5hZrg87dUFLcm/BF HARDLINE_01.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00633_00/FREE_CONTENTpBFSXgXrWBv0vrsSmjyd/BF%20HARDLINE_02.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00633_00/FREE_CONTENTpBFSXgXrWBv0vrsSmjyd/BF HARDLINE_02.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00633_00/FREE_CONTENTJaYHcXjeJp7I7lOQygNt/BF%20HARDLINE_03.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00633_00/FREE_CONTENTJaYHcXjeJp7I7lOQygNt/BF HARDLINE_03.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00633_00/FREE_CONTENT2Qw0jjdMVe8ei4WfcLAB/BF%20HARDLINE_04.jpg"
+      ],
+      "description": "Battlefield Hardline - экшен-игра для PS4 и PS5, где вы играете за Ника Мендозу в одиночной кампании и участвуете в многопользовательских баталиях, таких как ограбления и спасения. Игра сочетает драматическую историю с напряжёнными боевыми сценами, где вы можете нарушать или защищать закон.",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4",
+      "platform_ps4": true,
+      "platform_ps5": false,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "612012898172",
+      "sku": "",
+      "external_id": "4EdFHfrmuZThk65mdZVY",
+      "url": "http://arenapsgm.ru/gamescatalog/tproduct/612012898172-battlefield-hardline-ps4-ps5",
+      "seo_title": "Battlefield Hardline PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Battlefield Hardline PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Battlefield Hardline PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.29,
+      "release_date": "17/3/2015",
+      "publisher": "EA Swiss Sarl",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/200450",
+      "edition_banner": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00633_00/5/i_972f4d4cac23c4d5f584b2b527941d53a8c9df80935c3e564622013c3e989135/i/icon0_01.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "battlefront-1-ps4-ps5",
+      "title": "Battlefront 1 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://static.tildacdn.com/stor3439-3136-4062-b634-613536356534/56234194.jpg",
+      "screenshots": [
+        "https://static.tildacdn.com/stor3439-3136-4062-b634-613536356534/56234194.jpg",
+        "https://static.tildacdn.com/stor6234-3831-4563-b361-376139333534/54915458.jpg",
+        "https://static.tildacdn.com/stor3066-3765-4534-b933-636436386131/46217055.jpg",
+        "https://static.tildacdn.com/stor3866-6462-4639-b561-616334303534/88081925.jpg",
+        "https://static.tildacdn.com/stor3236-3262-4232-b130-613238303632/25033132.jpg",
+        "https://static.tildacdn.com/stor3563-6333-4338-b933-316332353666/67767558.jpg"
+      ],
+      "description": "Станьте свидетелем рассвета мировых войн в Battlefield™ 1.\nВоплотите в жизнь свои фантазии о битвах во вселенной ЗВЕЗДНЫХ ВОЙН™.\nЗдесь раздается зловещий грохот AT-AT, шагающего по мерзлой тундре планеты Хот. Вслед имперским спидербайкам, несущимся по дебрям Эндора, сверкают выстрелы бластеров повстанцев. В небе идут напряженные бои между крестокрылами и СИД-истребителями. Примите участие в эпических битвах во вселенной ЗВЕЗДНЫХ ВОЙН, о которых вы всегда мечтали, и совершите новые подвиги в игре STAR WARS™ Battlefront™.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5",
+      "platform_ps4": true,
+      "platform_ps5": true,
+      "platforms_choice": true,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "881613135482",
+      "sku": "",
+      "external_id": "D54Xy5JY3HH1nOMfthnp",
+      "url": "http://arenapsgm.ru/tproduct/881613135482-battlefront-1-ps4-ps5",
+      "seo_title": "Battlefront 1 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Battlefront 1 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Battlefront 1 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
       "rating": null,
       "release_date": "",
       "publisher": "",
@@ -3623,123 +4322,6 @@
       ]
     },
     {
-      "slug": "crysis-2-remastered-ps5-ps4",
-      "title": "Crysis 2 Remastered PS5/PS4",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1017/GzBVga80oqVxwkQ6EeQt8cPo.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202109/1017/GzBVga80oqVxwkQ6EeQt8cPo.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202109/1017/gTPEmEfeKXG0qzoyjqHYQt0f.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202109/1017/YaUD86pnoAXBjHFMzERUMkyB.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202109/1017/VRVGN5udlsEnOkUQ6wbsO055.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202109/1017/yDvUxTwceZDKFcNwV9p5q6cO.jpg"
-      ],
-      "description": "Классический шутер от первого лица от Crytek возвращается с динамическим игровым процессом, режимом \"песочницы\" и захватывающими эпическими битвами. В игре вас ждет обновленная графика, оптимизированная для оборудования нового поколения.\nЭкипировка: скорость, сила, броня и маскировка нанокостюма помогут победить в любом бою.\nАдаптация: в постоянно меняющихся условиях адаптируйте свою тактику, чтобы одерживать победу на полях боя, таких как замерзшие джунгли, инопланетные среды и т. п.\nНастройка: благодаря огромному арсеналу модульного оружия можно выбрать понравившийся стиль игры: от экспериментального до инопланетного.\nПобеда: чтобы победить натуралистичного врага ИИ требуется стратегический и гибкий стиль игры, так как в новых испытаниях, включая бои в невесомости, игроки должны действовать на опережение и идти в наступление.\nИсследование: выбирайте свой собственный путь в мире Crysis, уничтожая препятствия, управляя различными транспортными средствами и используя саму окружающую среду против ваших врагов.\nПростая спасательная миссия может стать полем боя новой войны с инопланетными захватчиками, которые оккупировали северокорейские острова. Благодаря мощному нанокостюму игроки могут стать невидимыми, чтобы преследовать вражеские патрули, или увеличить свою силу для уничтожения транспортных средств. скорость, сила, броня и маскировка нанокостюма помогут победить в любом бою, а благодаря огромному арсеналу вы сможете сами выбирать свой стиль игры для достижения невероятных результатов. В постоянно меняющихся условиях адаптируйте свою тактику и снаряжение, чтобы побеждать своих врагов в огромном мире \"песочницы\".\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Шутеры",
-        "Боевики"
-      ],
-      "platforms": "PS4",
-      "platform_ps4": true,
-      "platform_ps5": false,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "382726682062",
-      "sku": "",
-      "external_id": "6HZAce5xkK8mITkj7TiU",
-      "url": "http://arenapsgm.ru/tproduct/382726682062-crysis-2-remastered-ps5-ps4",
-      "seo_title": "Crysis 2 Remastered PS5/PS4 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Crysis 2 Remastered PS5/PS4 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Crysis 2 Remastered PS5/PS4 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.57,
-      "release_date": "15/10/2021",
-      "publisher": "Crytek Gmbh",
-      "voice": "Русский, Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/10000351",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1017/GzBVga80oqVxwkQ6EeQt8cPo.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "crysis-3-remastered-ps5-ps4",
-      "title": "Crysis 3 Remastered PS5/PS4",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1013/HFdC23a2nUcNGTk9g0gGlHZR.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202109/1013/HFdC23a2nUcNGTk9g0gGlHZR.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202109/1013/XyEg2IgGC4LmgJqRZHiNq43Y.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202109/1013/0mZZLBTrV45i3xRmDyw6kLaJ.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202109/1013/xYJs0iDBq5PIF1dEn1lHldx2.jpg"
-      ],
-      "description": "Классический шутер от первого лица от Crytek возвращается с динамическим игровым процессом, режимом \"песочницы\" и захватывающими эпическими битвами. В игре вас ждет обновленная графика, оптимизированная для оборудования нового поколения.\nЭкипировка: скорость, сила, броня и маскировка нанокостюма помогут победить в любом бою.\nАдаптация: в постоянно меняющихся условиях адаптируйте свою тактику, чтобы одерживать победу на полях боя, таких как замерзшие джунгли, инопланетные среды и т. п.\nНастройка: благодаря огромному арсеналу модульного оружия можно выбрать понравившийся стиль игры: от экспериментального до инопланетного.\nПобеда: чтобы победить натуралистичного врага ИИ требуется стратегический и гибкий стиль игры, так как в новых испытаниях, включая бои в невесомости, игроки должны действовать на опережение и идти в наступление.\nИсследование: выбирайте свой собственный путь в мире Crysis, уничтожая препятствия, управляя различными транспортными средствами и используя саму окружающую среду против ваших врагов.\nПростая спасательная миссия может стать полем боя новой войны с инопланетными захватчиками, которые оккупировали северокорейские острова. Благодаря мощному нанокостюму игроки могут стать невидимыми, чтобы преследовать вражеские патрули, или увеличить свою силу для уничтожения транспортных средств. скорость, сила, броня и маскировка нанокостюма помогут победить в любом бою, а благодаря огромному арсеналу вы сможете сами выбирать свой стиль игры для достижения невероятных результатов. В постоянно меняющихся условиях адаптируйте свою тактику и снаряжение, чтобы побеждать своих врагов в огромном мире \"песочницы\".\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Шутеры",
-        "Боевики"
-      ],
-      "platforms": "PS4",
-      "platform_ps4": true,
-      "platform_ps5": false,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "721459895412",
-      "sku": "",
-      "external_id": "dpcEVHb0bN0JunNbzj6t",
-      "url": "http://arenapsgm.ru/tproduct/721459895412-crysis-3-remastered-ps5-ps4",
-      "seo_title": "Crysis 3 Remastered PS5/PS4 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Crysis 3 Remastered PS5/PS4 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Crysis 3 Remastered PS5/PS4 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.27,
-      "release_date": "15/10/2021",
-      "publisher": "Crytek Gmbh",
-      "voice": "Русский, Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/10000353",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1013/HFdC23a2nUcNGTk9g0gGlHZR.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
       "slug": "crysis-remastered-ps5-ps4",
       "title": "Crysis Remastered PS5/PS4",
       "mark": "",
@@ -3914,130 +4496,6 @@
       "text_translation": "Русский, Английский",
       "store_url": "https://store.playstation.com/en-tr/concept/234567",
       "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/cKZ4tKNFj9C00giTzYtH8PF1.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "cyberpunk-2077-phantom-liberty-ps5",
-      "title": "Cyberpunk 2077: Phantom Liberty PS5",
-      "mark": "",
-      "price_from": 649,
-      "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor6434-3932-4236-a466-323438383866/77584444.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor6434-3932-4236-a466-323438383866/77584444.jpg",
-        "https://static.tildacdn.com/stor3037-6338-4239-b038-396263346262/10146282.jpg",
-        "https://static.tildacdn.com/stor3039-3634-4339-b033-616563383931/30679453.jpg",
-        "https://static.tildacdn.com/stor3963-3233-4265-a639-363965373161/65722156.jpg",
-        "https://static.tildacdn.com/stor6362-3366-4666-a466-326562353063/87898510.jpg",
-        "https://static.tildacdn.com/stor3532-3033-4366-b065-646262353337/52197457.jpg"
-      ],
-      "description": "«Призрачная свобода»#nbsp;— это сюжетное дополнение, привносящее элементы шпионского триллера в Cyberpunk#nbsp;2077. Орбитальный шаттл президента Новых Соединённых Штатов Америки сбивают над самым опасным районом Найт-Сити, и спасти её может только один человек#nbsp;— вы. Возьмите на себя роль Ви, распутайте клубок шпионских и политических интриг и выясните, что связывает высшие эшелоны власти с торговцами оружием.\nПроникните в Пёсий город, обособленную часть Найт-Сити, которой управляет вооружённая группировка во главе с бывшим военным. С помощью спящего агента Соломона Рида (Идрис Эльба) и при моральной поддержке Джонни Сильверхенда (Киану Ривз) проберитесь через паутину предательств и примените все свои навыки, чтобы выжить среди беспринципных аферистов, скрытных нетраннеров и безжалостных наёмников. Дополнение «Призрачная свобода», созданное для консолей нового поколения, включает в себя совершенно новые игровые системы, увлекательные курьерские поручения, заказы и задания, а также захватывающую историю, в которой свобода и дружба порой стоят не меньше, чем жизнь.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Только PS5",
-        "Шутеры",
-        "Боевики"
-      ],
-      "platforms": "PS5",
-      "platform_ps4": false,
-      "platform_ps5": true,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "7": 649,
-          "14": 1190,
-          "21": 1690,
-          "28": 1990
-        },
-        "p3": {
-          "7": 749,
-          "14": 1290,
-          "21": 1790,
-          "28": 1190
-        }
-      },
-      "tilda_uid": "718333651002",
-      "sku": "",
-      "external_id": "YdBDiN8cKzxL9hb5yETN",
-      "url": "http://arenapsgm.ru/tproduct/718333651002-cyberpunk-2077-phantom-liberty-ps5",
-      "seo_title": "Cyberpunk 2077: Phantom Liberty PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Cyberpunk 2077: Phantom Liberty PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Cyberpunk 2077: Phantom Liberty PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "dayz-ps4-ps5",
-      "title": "DayZ PS4/PS5",
-      "mark": "",
-      "price_from": 280,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202006/1014/ORrwkbfh9B1OwfQbPGLBsgs7.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202006/1014/ORrwkbfh9B1OwfQbPGLBsgs7.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202405/2713/ab04fe569930fc53736c3a4aac3b3529d2e179c65979d6c8.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202405/2713/f81817db86e2f221c8dbd722b05e00524d65908827ce48bd.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202405/2713/728d7b0c70703fd2b3042d3f4952dd4305170cfbbc0cead8.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202405/2713/09e52b8af643b0276ff20495e19950612b235b94e79003e8.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202405/2713/3f74fbbdec3c97758aaafff803f0487108d5eac39c337751.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202405/2713/ae5ed1fee64aa8532571b5408daf44f4646bfebbb3b66229.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202405/2713/6840af0744c4395c309d41b9306dc07bf69d1b60fe722622.jpg"
-      ],
-      "description": "DayZ - хардкорная игра про выживание в открытом мире. Без контрольных точек и сохранений: если умрёте - начинаете сначала. В игре нужно охотиться, строить, держать ресурсы и бороться с опасностями - от зверей до заражённых. Игроки могут сталкиваться с другими игроками в условиях непредсказуемой атмосферы и хаоса.",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Приключения",
-        "Шутеры",
-        "РПГ"
-      ],
-      "platforms": "PS4",
-      "platform_ps4": true,
-      "platform_ps5": false,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "7": 280,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 380,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "178879886142",
-      "sku": "",
-      "external_id": "fTygI3yRobxBVZtDvXj9",
-      "url": "http://arenapsgm.ru/tproduct/178879886142-dayz-ps4-ps5",
-      "seo_title": "DayZ PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда DayZ PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры DayZ PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 3.55,
-      "release_date": "29/5/2019",
-      "publisher": "Bohemia Interactive a.s.",
-      "voice": "",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/221850",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202006/1014/ORrwkbfh9B1OwfQbPGLBsgs7.png",
       "rent_days": [
         7,
         14,
@@ -4299,436 +4757,6 @@
       ]
     },
     {
-      "slug": "fallout-4-ps4-ps5",
-      "title": "Fallout 4 PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2419/BWMVfyxONkIAlAJVQd96qPuN.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202009/2419/BWMVfyxONkIAlAJVQd96qPuN.png",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTlIBkyGeqHBS6keOz1peS/PREVIEW_SCREENSHOT4_93381.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTYiVZLQerWBq3cTbIw7M8/PREVIEW_SCREENSHOT10_93381.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTpJhCcQfbq2nqLg4oiugQ/PREVIEW_SCREENSHOT9_93381.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTjEZUIxtEmVmBHb4NCc04/PREVIEW_SCREENSHOT8_93381.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTz1kyN0aqz76QXP8jyYbX/PREVIEW_SCREENSHOT7_93381.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTsEpzOFXsgkfeKP4U0RhH/PREVIEW_SCREENSHOT6_93381.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTK8ECFTqrmSqP0FTtUymv/PREVIEW_SCREENSHOT5_93381.jpg"
-      ],
-      "description": "Fallout 4 - ролевая игра от Bethesda Game Studios, где вы становитесь единственным выжившим из Убежища 111 и отправляетесь в мир, испепелённый ядерной войной. Всё, от выбора персонажа до решений на каждом шагу, влияет на ход истории. Огромный открытый мир с сотнями локаций, фракций и заданий даёт свободу действий - вы можете строить, добыть ресурсы или вести битвы с помощью си…",
-      "categories": [
-        "Все игры",
-        "Лента на главной",
-        "Приключения",
-        "Шутеры",
-        "Боевики"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "801002437172",
-      "sku": "",
-      "external_id": "88J0IOVdpG6OJU7Oc6zO",
-      "url": "http://arenapsgm.ru/gamescatalog/tproduct/801002437172-fallout-4-ps4-ps5",
-      "seo_title": "Fallout 4 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Fallout 4 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Fallout 4 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.56,
-      "release_date": "25/4/2024",
-      "publisher": "Bethesda",
-      "voice": "Английский",
-      "text_translation": "Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/201511",
-      "edition_banner": "https://image.api.playstation.com/cdn/UP1003/CUSA02557_00/j4PdxSxO3optsrP1SxnAqdq6qCmYPd9x.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "far-cry-3-classic-edition-ps4-ps5",
-      "title": "Far cry 3 Classic Edition PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA10326_00/3/i_f9b63839c90440a787bc494fd0ce7eee3026e71f53fb194dd85d0984979c52d1/i/icon0.png",
-      "screenshots": [
-        "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA10326_00/3/i_f9b63839c90440a787bc494fd0ce7eee3026e71f53fb194dd85d0984979c52d1/i/icon0.png",
-        "https://image.api.playstation.com/cdn/EP0001/CUSA10326_00/FREE_CONTENTqIIokxHZj8XPZKYzv656/1.jpg",
-        "https://image.api.playstation.com/cdn/EP0001/CUSA10326_00/FREE_CONTENTqvwPgjA5vAbh4aDWxrY7/2.jpg",
-        "https://image.api.playstation.com/cdn/EP0001/CUSA10326_00/FREE_CONTENTnKpQV6XPyf3dFOuIBUSD/3.jpg",
-        "https://image.api.playstation.com/cdn/EP0001/CUSA10326_00/FREE_CONTENTM9OURl3QlsxNPVCJt1C7/4.jpg",
-        "https://image.api.playstation.com/cdn/EP0001/CUSA10326_00/FREE_CONTENTEfEWy3QAOM9JRU6NXypS/5.jpg"
-      ],
-      "description": "Far Cry 3 Classic Edition - легендарная одиночная кампания на PS4 и PS5 с обновлённой графикой и современным ощущением стрельбы. Вы - Джейсон Броди, застрявший на тропическом острове в безумии Вааса Монтенегро. Сражайтесь, исследуйте опасный рай и принимайте жёсткие решения в поисках выживания.",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Шутеры",
-        "Приключения",
-        "Боевики"
-      ],
-      "platforms": "PS4",
-      "platform_ps4": true,
-      "platform_ps5": false,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "766272286862",
-      "sku": "",
-      "external_id": "BdeA1JPuEPvJedlroEJ1",
-      "url": "http://arenapsgm.ru/tproduct/766272286862-far-cry-3-classic-edition-ps4-ps5",
-      "seo_title": "Far cry 3 Classic Edition PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Far cry 3 Classic Edition PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Far cry 3 Classic Edition PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.59,
-      "release_date": "29/5/2018",
-      "publisher": "Ubisoft",
-      "voice": "Русский, Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/231486",
-      "edition_banner": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA10326_00/3/i_f9b63839c90440a787bc494fd0ce7eee3026e71f53fb194dd85d0984979c52d1/i/icon0.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "far-cry-4-ps4-ps5",
-      "title": "Far cry 4 PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00462_00/3/i_f949708af1851db4e2c353b5ae0f577e3fad30658f8381b0485267663aac769a/i/icon0.png",
-      "screenshots": [
-        "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00462_00/3/i_f949708af1851db4e2c353b5ae0f577e3fad30658f8381b0485267663aac769a/i/icon0.png",
-        "https://poseidon.dl.playstation.net/cdn/EP0001/CUSA00462_00/FREE_CONTENT8iGuUZZdqXxfvfWJGnlUNS_SL/FARCRY4_01.jpg",
-        "https://poseidon.dl.playstation.net/cdn/EP0001/CUSA00462_00/FREE_CONTENTVeTYRtHIUQiG0mGLyBKONS_SL/FARCRY4_02.jpg",
-        "https://poseidon.dl.playstation.net/cdn/EP0001/CUSA00462_00/FREE_CONTENTFXyfmePRmkuAOdituTxTNS_SL/FARCRY4_03.jpg",
-        "https://poseidon.dl.playstation.net/cdn/EP0001/CUSA00462_00/FREE_CONTENTXgCwY2Th2eH7HVHH5bcPNS_SL/FARCRY4_04.jpg",
-        "https://poseidon.dl.playstation.net/cdn/EP0001/CUSA00462_00/FREE_CONTENTBezNCx68gDpu2HqHtDhONS_SL/FARCRY4_05.jpg"
-      ],
-      "description": "Far Cry 4 - действие в затерянной среди Гималаев стране, где гражданская война и деспотичный правитель угрожают стабильности. Аджай Гейл приезжает по последней воле матери и втягивается в борьбу против самозванца Пэйгана Мина. Игра поддерживает онлайн-режим для 2-10 игроков, требует подписки PlayStation®Plus DUALSHOCK®4 с вибрацией.",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Приключения",
-        "Боевики",
-        "Шутеры"
-      ],
-      "platforms": "PS4",
-      "platform_ps4": true,
-      "platform_ps5": false,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "325579675672",
-      "sku": "",
-      "external_id": "4EDp6e6OEhpyoLzF7sj2",
-      "url": "http://arenapsgm.ru/tproduct/325579675672-far-cry-4-ps4-ps5",
-      "seo_title": "Far cry 4 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Far cry 4 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Far cry 4 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.27,
-      "release_date": "18/11/2014",
-      "publisher": "Ubisoft",
-      "voice": "Русский, Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/201624",
-      "edition_banner": "https://image.api.playstation.com/cdn/EP0001/CUSA00462_00/Zj4CfmUDnrMTBoNXB8ewhE95TqckqrJW.jpg",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "far-cry-5-new-dawn-ps4-ps5",
-      "title": "Far Cry 5 + New Dawn PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA13885_00/2/i_26f5de10bfd55ff9d0bbbb6f253ef91fa6cb93dad780eb8a2f002aa3f6e9e5a0/i/icon0.png",
-      "screenshots": [
-        "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA13885_00/2/i_26f5de10bfd55ff9d0bbbb6f253ef91fa6cb93dad780eb8a2f002aa3f6e9e5a0/i/icon0.png",
-        "https://image.api.playstation.com/cdn/EP0001/CUSA13886_00/FREE_CONTENTXQPUF94VDmK7mak0yZmN/PREVIEW_SCREENSHOT1_540363.jpg",
-        "https://image.api.playstation.com/cdn/EP0001/CUSA13886_00/FREE_CONTENTNQvzZ2PBGTMHorjdf5Qz/PREVIEW_SCREENSHOT2_540363.jpg",
-        "https://image.api.playstation.com/cdn/EP0001/CUSA13886_00/FREE_CONTENTRoEl1SvFkXgTlJYMRRqV/PREVIEW_SCREENSHOT3_540363.jpg",
-        "https://image.api.playstation.com/cdn/EP0001/CUSA13886_00/FREE_CONTENTwrvnL15AfLdpE5YHO7jg/PREVIEW_SCREENSHOT4_540363.jpg"
-      ],
-      "description": "Всё, что нужно для защиты округа Хоуп - в Far Cry 5 и Far Cry New Dawn Deluxe Edition. Секта «Врата Эдема» пытается контролировать территорию, и вам предстоит отразить атаку Иосифа Сиду. В New Dawn вы боретесь с рейдерами и их лидерами - Близнецами, в мире, разрушенном ядерной катастрофой.",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Шутеры",
-        "Приключения",
-        "Боевики"
-      ],
-      "platforms": "PS4",
-      "platform_ps4": true,
-      "platform_ps5": false,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "711356127812",
-      "sku": "",
-      "external_id": "aBRTSeRbmYvZUtkpbJkn",
-      "url": "http://arenapsgm.ru/tproduct/711356127812-far-cry-5-new-dawn-ps4-ps5",
-      "seo_title": "Far Cry 5 + New Dawn PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Far Cry 5 + New Dawn PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Far Cry 5 + New Dawn PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.15,
-      "release_date": "15/2/2019",
-      "publisher": "Ubisoft",
-      "voice": "Русский, Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/232910",
-      "edition_banner": "https://image.api.playstation.com/cdn/EP0001/CUSA13886_00/siecCMwn4LpogZsiX6s1JOJclyDuOUVL.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "far-cry-5-ps4-ps5",
-      "title": "Far cry 5 PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA05847_00/2/i_156be5fdc23a961f0e2b05974c0df5ecfd6169b09aa25e5c510ec7e6e1ad683f/i/icon0.png",
-      "screenshots": [
-        "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA05847_00/2/i_156be5fdc23a961f0e2b05974c0df5ecfd6169b09aa25e5c510ec7e6e1ad683f/i/icon0.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202303/1016/659d85ff7836ea2a6e41218032956c20b5348fb94aa2d3c2.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202303/1016/f9039f51c1a42396c4021ce52819f97dcbabf1596a81b57a.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202303/1016/36ef02098d3738a67bcf9c3708a636f523f22b8fbcc11ee8.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202303/1016/929a358ecd999649a6e7b800442d0787c1162eca91736e90.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202303/1016/c59ddd1fe63053663cb67226c97b979b58da581b5230ed79.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202303/1016/81b51e77710040463f1da0a65549e938dce1a151f4318b1a.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202303/1016/e230f0eea675725f514935c2b7a4ef3c52d9fdfbf98605b4.jpg"
-      ],
-      "description": "Присоединяйтесь к Far Cry 5 в открытом мире округа Хоуп, где вы противостоят харизматичному антагонисту Иосифу Сиду и его секте. Играть можно одиночно или вдвоем - на PS4 и PS5, с поддержкой 60 кадров в секунду на PS5. Управляйте разнообразным оружием и транспортом, а также животными-спутниками, чтобы освободить захваченную зону.",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Боевики",
-        "Шутеры",
-        "Приключения"
-      ],
-      "platforms": "PS4",
-      "platform_ps4": true,
-      "platform_ps5": false,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "478058038392",
-      "sku": "",
-      "external_id": "Ig8kTj0gVHH5SUlOKBHX",
-      "url": "http://arenapsgm.ru/tproduct/478058038392-far-cry-5-ps4-ps5",
-      "seo_title": "Far cry 5 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Far cry 5 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Far cry 5 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.37,
-      "release_date": "27/3/2018",
-      "publisher": "Ubisoft",
-      "voice": "Английский",
-      "text_translation": "Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/221692",
-      "edition_banner": "https://image.api.playstation.com/cdn/EP0001/CUSA05847_00/pEBJnRh6DeL2BfyZRa9jZRrNuSav42QPJIXyqo6Rgcr52o9kYLwY4EpouAzWh4Fu.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "far-cry-6-game-of-the-year-edition-ps4-ps5",
-      "title": "Far Cry 6 Game of the Year Edition PS4/PS5",
-      "mark": "",
-      "price_from": 350,
-      "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor3239-3164-4339-b339-623439353264/11990756.png",
-      "screenshots": [
-        "https://static.tildacdn.com/stor3239-3164-4339-b339-623439353264/11990756.png",
-        "https://static.tildacdn.com/stor6661-3666-4431-a163-396631343231/8c12e3da853c5774d43f7925e3c21204.jpg",
-        "https://static.tildacdn.com/stor3131-3934-4561-b430-626465623732/f040e590e7c03ef26809461b4d510a91.jpg",
-        "https://static.tildacdn.com/stor6231-3237-4330-b331-643361396138/6b6a279f624192819ab198d6dd816eab.jpg",
-        "https://static.tildacdn.com/stor3465-6465-4932-a136-303130643833/86dc742c909bc133dca416469637a393.jpg",
-        "https://static.tildacdn.com/stor3131-3130-4964-a265-373834353232/b34ba9b2f0e95544dd6e3b03c89e1792.jpg"
-      ],
-      "description": "Контент Season Pass включает три дополнения и Far Cry 3 Blood Dragon Classic Edition. Сыграйте за злодеев серии – Вааса, Пэйгана Мина и Иосифа Сида, – и погрузитесь в глубины их разумов.\nДобро пожаловать в Яру – тропический рай, где время словно остановилось. Диктатор Яры Антон Кастильо намерен любой ценой вернуть былое величие нации. За ним следует его сын – Диего. Но в угнетенной стране вспыхнуло пламя революции.\n- Ваш персонаж – Дани Рохас из Яры. Станьте бойцом сопротивления и освободите свой народ. Сыграйте в полную версию игры в одиночку или в совместном режиме с другом.\n- Сражайтесь против режима Кастильо в самой масштабной игре Far Cry. Вас ждут джунгли, пляжи и города, которые можно исследовать пешком, на лошади или с помощью множества видов транспорта, включая катера и гидроциклы.\n- Испытайте азарт сражений: в вашем распоряжении арсенал из сотен видов оружия и полезные помощники-амиго, включая пса Чоризо и крокодила Гуапо.\n- Наслаждайтесь новым контентом и функциями, добавленными после выхода игры, включая 4 спецоперации, бесплатные задания-кроссоверы с кинохитами и нововведения по просьбам фанатов: \"Новая игра +\", подсказки для перфекционистов, новый сверхвысокий уровень сложности и 4 ячейки для комплектов снаряжения.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Шутеры",
-        "Все игры",
-        "Приключения",
-        "Боевики",
-        "Лента на главной"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        },
-        "p3": {
-          "7": 450,
-          "14": 600,
-          "21": 900,
-          "28": 1000
-        }
-      },
-      "tilda_uid": "648617129282",
-      "sku": "",
-      "external_id": "HPtHKl1cENJN5trcYpnE",
-      "url": "http://arenapsgm.ru/tproduct/648617129282-far-cry-6-game-of-the-year-edition-ps4-ps5",
-      "seo_title": "Far Cry 6 Game of the Year Edition PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Far Cry 6 Game of the Year Edition PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Far Cry 6 Game of the Year Edition PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "far-cry-6-ps4-ps5",
-      "title": "Far Cry 6 PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202106/1514/xqoTYwf0S55ro6fwcIIY1KI4.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/img/rnd/202106/1514/xqoTYwf0S55ro6fwcIIY1KI4.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202007/1501/yZQe988vp61YNt4DNUwic93s.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202007/1501/koZ1gFYFPZTVAzIF8EYTMQl0.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202007/1501/xRCdy1FIHEjiXb6CgXQ6RYmT.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202007/1501/b6TeA22b4V2cGPG6RdwaBjLI.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202007/1501/uMA1r9lCs5BIbVPANZghW3am.jpg"
-      ],
-      "description": "Присоединяйтесь к Far Cry® 5 в открытом мире округа Хоуп, где вы будете бороться с сектой «Врата Эдема» под руководством Иосифа Сида. Играйте одиночно или вдвоем - освобождайте зону от противников, используйте разнообразный арсенал и управление транспортом. Войдите в мир свободных и смелых людей, где каждый шаг может стать частью сопротивления.",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Шутеры",
-        "Приключения",
-        "Боевики"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "944040013262",
-      "sku": "",
-      "external_id": "XObEHLSTnnUvLLhTYcII",
-      "url": "http://arenapsgm.ru/tproduct/944040013262-far-cry-6-ps4-ps5",
-      "seo_title": "Far Cry 6 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Far Cry 6 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Far Cry 6 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.04,
-      "release_date": "7/10/2021",
-      "publisher": "Ubisoft",
-      "voice": "Русский, Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/233961",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1121/VuiYLgDujlpvUC0Zm8n4TSRk.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
       "slug": "gears-of-war-reloaded-ps5",
       "title": "Gears of War: Reloaded PS5",
       "mark": "",
@@ -4851,6 +4879,69 @@
       "text_translation": "Русский, Английский",
       "store_url": "https://store.playstation.com/en-tr/concept/10005051",
       "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1208/881d62059f98b7d5191eae48029004d5052df238da708d5b.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "hell-let-loose-ps5",
+      "title": "Hell Let Loose PS5",
+      "mark": "",
+      "price_from": 349,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2316/86150b8e592e33e766539e1f4250ec79f097b8bd02509381.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202506/2316/86150b8e592e33e766539e1f4250ec79f097b8bd02509381.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202109/0113/0L8qtuWmWbgev3esBACfTwZh.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202109/0113/Wg95rNYZ33TW3gBrmrEi9bDr.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202109/0113/tqOZTG4ejSF2rMt9POT5mdqA.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202109/0113/rhqYeQyvtBj6hlHNaRz08i0d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202109/0113/z4jhQANuA0kRiA7EVNdi43nK.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202211/2516/LEsDwWWnWDsdqlVY4xvE6ADA.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202211/2516/HFCDHx8M2IioIXPwSusLZQad.jpg"
+      ],
+      "description": "Hell Let Loose - хардкорный шутер от первого лица о Второй мировой войне для PS5. Игра предлагает 100-игроковые битвы на динамично меняющемся фронте с танками, пехотой и артиллерией. Обновление Burning Snow добавляет карту Харьков в снегу, огнеметы, коктейли Молотова, внедорожники и танк T-70. Участвуйте в битвах на Западном фронте - от Omaha Beach до Foy.",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Только PS5"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 349,
+          "14": 599,
+          "21": 645,
+          "28": 745
+        },
+        "p3": {
+          "7": 449,
+          "14": 699,
+          "21": 745,
+          "28": 845
+        }
+      },
+      "tilda_uid": "838608788842",
+      "sku": "",
+      "external_id": "3iHNSgRT63yt99ycbR48",
+      "url": "http://arenapsgm.ru/tproduct/838608788842-hell-let-loose-ps5",
+      "seo_title": "Hell Let Loose PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Hell Let Loose PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Hell Let Loose PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 3.99,
+      "release_date": "5/10/2021",
+      "publisher": "Team 17 Digital LTD",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10001996",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2316/86150b8e592e33e766539e1f4250ec79f097b8bd02509381.png",
       "rent_days": [
         7,
         14,
@@ -4985,63 +5076,182 @@
       ]
     },
     {
-      "slug": "metal-gear-solid-snake-eater-ps5",
-      "title": "METAL GEAR SOLID: SNAKE EATER PS5",
+      "slug": "metal-slug-ps4-ps5",
+      "title": "Metal slug PS4/PS5",
       "mark": "",
-      "price_from": 450,
-      "price_old": 939,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0513/d35b305652ee922a72b4020bd5d6ef36675cf526dd4945d1.png",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://static.tildacdn.com/stor3731-3639-4663-a162-373538303762/64771735.jpg",
       "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/0513/d35b305652ee922a72b4020bd5d6ef36675cf526dd4945d1.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/0513/17ebc3943be34b5f2939be89cbe0224cb6497b6f0de6cbe1.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202501/2904/7c1a55246937ca9cd0b97f27406b160ed12ab1ecf3e40f5e.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202409/2608/e9c7f983875f49bfecd7c5956607e3b8b22707d13df511e8.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/0513/46104018b61828982144fb4143fa22feb8af8dd3b6928557.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/0513/00ca61180b5be75e30a03cdf988c8b03b7687da9a8a8c6f6.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202501/2904/f710e938347567ceb9410d36f17f137ff20bddff078afdcb.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202506/0422/fcdc4dc927eb73fe1384793e62c4ea536d5f96b0154451a5.jpg"
+        "https://static.tildacdn.com/stor3731-3639-4663-a162-373538303762/64771735.jpg",
+        "https://static.tildacdn.com/stor3835-3631-4665-b163-646466323066/81774122.jpg",
+        "https://static.tildacdn.com/stor3564-6666-4330-b562-643934386235/61726667.jpg",
+        "https://static.tildacdn.com/stor3035-6336-4462-b630-653663333132/62627003.jpg",
+        "https://static.tildacdn.com/stor6361-3262-4165-b337-333037363733/58310475.jpg",
+        "https://static.tildacdn.com/stor6437-6538-4331-a436-626535363731/22523390.jpg",
+        "https://static.tildacdn.com/stor3539-3434-4466-a539-383661613730/49463612.jpg"
       ],
-      "description": "Всё, что вы любите, и даже больше.\nСделавшие оригинальную игру сенсацией история, персонажи, актёры озвучивания, игровой процесс и музыка возвращаются – теперь в версии для современных консолей. Этот эволюционный скачок вдохнул новую жизнь в каждую сцену и перестроил каждый уголок игрового мира.\nРеалистичные изменения облика\nСистема повреждений в бою была усовершенствована: теперь рваная одежда, ссадины и пулевые ранения Snake'а отображаются и меняются в реальном времени. Следы от всех травм навсегда остаются на его теле, рассказывая историю уникального пути каждого игрока.\nЕщё большее погружение\nВам будет доступен новый, более современный вариант управления. Его интуитивно понятная схема позволит вам полностью сосредоточиться на игровом процессе, с головой погрузившись в атмосферу выживания и стелса. Вы также можете выбрать классический стиль управления, который лучше воссоздаёт ощущения от игры в оригинальную версию.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "description": "Регулярная армия собрала свои разрозненные войска и приступила к отчаянной контратаке, захватив украденный Metal Slug и используя многочисленные машины, чтобы уничтожить оппозицию!\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
       "categories": [
-        "Новинки",
+        "Лента на главной",
         "Все игры",
-        "Только PS5",
         "Шутеры",
-        "Приключения",
-        "Боевики",
-        "Новинка главная шапка"
+        "Боевики"
       ],
-      "platforms": "PS5",
-      "platform_ps4": false,
+      "platforms": "PS4, PS5",
+      "platform_ps4": true,
       "platform_ps5": true,
-      "platforms_choice": false,
+      "platforms_choice": true,
       "prices": {
         "p2": {
-          "7": 450,
-          "14": 499,
-          "21": 749,
-          "28": 999
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 550,
-          "14": 599,
-          "21": 849,
-          "28": 1099
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
-      "tilda_uid": "787949425092",
+      "tilda_uid": "386757907432",
       "sku": "",
-      "external_id": "pLFCujeT0VfN7YFRuEEu",
-      "url": "http://arenapsgm.ru/newgame/tproduct/787949425092-metal-gear-solid-snake-eater-ps5",
-      "seo_title": "METAL GEAR SOLID: SNAKE EATER PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда METAL GEAR SOLID: SNAKE EATER PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры METAL GEAR SOLID: SNAKE EATER PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.3,
-      "release_date": "28/8/2025",
-      "publisher": "KONAMI",
-      "voice": "Английский",
+      "external_id": "k5LjJX6ghoT9By1eOzz3",
+      "url": "http://arenapsgm.ru/tproduct/386757907432-metal-slug-ps4-ps5",
+      "seo_title": "Metal slug PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Metal slug PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Metal slug PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": null,
+      "release_date": "",
+      "publisher": "",
+      "voice": "",
+      "text_translation": "",
+      "store_url": "",
+      "edition_banner": "",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "metro-exodus-gold-ps4-ps5",
+      "title": "Metro Exodus GOLD PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://static.tildacdn.com/stor3637-3565-4261-b439-396364653131/69800072.jpg",
+      "screenshots": [
+        "https://static.tildacdn.com/stor3637-3565-4261-b439-396364653131/69800072.jpg",
+        "https://static.tildacdn.com/stor3861-6530-4263-b062-663530636434/80729825.jpg",
+        "https://static.tildacdn.com/stor6439-3262-4230-b863-356235623235/21274351.jpg",
+        "https://static.tildacdn.com/stor3632-6138-4038-b832-366139306430/74714834.jpg",
+        "https://static.tildacdn.com/stor3963-3666-4538-b030-336431396366/38498936.jpg",
+        "https://static.tildacdn.com/stor3338-6364-4432-b131-326231616461/62729697.jpg",
+        "https://static.tildacdn.com/stor6566-6133-4938-b330-356435613662/72801331.jpg"
+      ],
+      "description": "Metro Exodus — это эффектный шутер от первого лица с захватывающим сюжетом. 4A Games совместили напряженные сражения, исследования и пугающую атмосферу, создав один из самых убедительных игровых миров в истории.\nОставьте позади руины московского метро и отправьтесь в путешествие по постапокалиптическим землям России в лучшем приключении в серии Metro.\nВас ждут дикие земли России, нелинейные уровни и сюжет по мотивам романов Дмитрия Глуховского. Испытайте на себе весну, лето, осень и ужасы ядерной зимы.\nВ издание Gold Edition входит Expansion Pass, который дает доступ к крупным сюжетным дополнениям «Два полковника» и «История Сэма».\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5",
+      "platform_ps4": true,
+      "platform_ps5": true,
+      "platforms_choice": true,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "180915257442",
+      "sku": "",
+      "external_id": "xSiHLi66SDug5gyxjZkJ",
+      "url": "http://arenapsgm.ru/tproduct/180915257442-metro-exodus-gold-ps4-ps5",
+      "seo_title": "Metro Exodus GOLD PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Metro Exodus GOLD PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Metro Exodus GOLD PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": null,
+      "release_date": "",
+      "publisher": "",
+      "voice": "",
+      "text_translation": "",
+      "store_url": "",
+      "edition_banner": "",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "metro-exodus-ps4-ps5",
+      "title": "Metro Exodus PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA11407_00/2/i_e46ce2ddd1957c71c5e0a8a2a6e6aa00e4c211d0ccdf50a2cc901e0234214fc1/i/icon0.png",
+      "screenshots": [
+        "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA11407_00/2/i_e46ce2ddd1957c71c5e0a8a2a6e6aa00e4c211d0ccdf50a2cc901e0234214fc1/i/icon0.png",
+        "https://image.api.playstation.com/vulcan/img/rnd/202106/1611/EJvIiwldbPGMmmfuICp9bFQq.jpg",
+        "https://image.api.playstation.com/vulcan/img/rnd/202106/1611/MlEkN4uIr67yvUpxbuEVsOtT.jpg",
+        "https://image.api.playstation.com/vulcan/img/rnd/202106/1611/4DK9n0xPhQTYLowy8s595uPY.jpg",
+        "https://image.api.playstation.com/vulcan/img/rnd/202106/1611/NHPwUiLBhQaI4bB1kipt7WbI.jpg",
+        "https://image.api.playstation.com/vulcan/img/rnd/202106/1611/6fje0XBjc5VibTAlOLV4LgEf.jpg",
+        "https://image.api.playstation.com/vulcan/img/rnd/202106/1611/TPOrGKruAH5IGOzvyhmYy02V.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202102/2215/SHJQEk6NxTCr68pRLsYNghTD.jpg"
+      ],
+      "description": "Metro Exodus - шутер с мощным сюжетом и атмосферой, где вы исследуете постапокалиптические земли России. Игра сочетает напряжённые бои, нелинейные уровни и погружение в мир, вдохновлённый романами Дмитрия Глуховского. Один из самых убедительных игровых миров серии Metro.",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5",
+      "platform_ps4": true,
+      "platform_ps5": true,
+      "platforms_choice": true,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "906906774132",
+      "sku": "",
+      "external_id": "10duHPxemCO6lcdh3D51",
+      "url": "http://arenapsgm.ru/tproduct/906906774132-metro-exodus-ps4-ps5",
+      "seo_title": "Metro Exodus PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Metro Exodus PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Metro Exodus PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.54,
+      "release_date": "18/6/2021",
+      "publisher": "Deep Silver",
+      "voice": "Русский, Английский",
       "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/10007293",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0513/d35b305652ee922a72b4020bd5d6ef36675cf526dd4945d1.png",
+      "store_url": "https://store.playstation.com/en-tr/concept/231769",
+      "edition_banner": "https://image.api.playstation.com/vulcan/img/rnd/202010/2814/jhNIE3yH1SNEe9CmxTVHAdme.png",
       "rent_days": [
         7,
         14,
@@ -5358,128 +5568,6 @@
       ]
     },
     {
-      "slug": "quake-2-ps4-ps5",
-      "title": "QUAKE 2 PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor3135-3231-4134-a664-613431653335/87815301.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor3135-3231-4134-a664-613431653335/87815301.jpg",
-        "https://static.tildacdn.com/stor3638-3739-4065-b564-653433633733/69172634.jpg",
-        "https://static.tildacdn.com/stor6566-3236-4265-a261-633136373038/24445140.jpg",
-        "https://static.tildacdn.com/stor3834-3932-4633-a536-643438633963/84000297.jpg",
-        "https://static.tildacdn.com/stor3562-6639-4338-a332-386635336166/15786954.jpg",
-        "https://static.tildacdn.com/stor3833-3834-4561-a164-633765316164/62631400.jpg"
-      ],
-      "description": "Quake II — знаменитый шутер 1997 года с видом от первого лица, который познакомил игроков с совершенно новым фантастическим миром. Сыграйте в самое полное, улучшенное издание оригинальной игры от id Software.\nОсобенности\nЭто улучшенное издание знаменитого научно-фантастического шутера\nВключает дополнения The Reckoning и Ground Zero\nВключает новое дополнение Call of the Machine\nВключает Quake II 64\nПозволяет проходить игру вместе и сражаться друг с другом по сети или на одном экране\nПозволяет играть вместе на разных платформах\nДоступно прицеливание жестами\nУлучшенное издание оригинальной игры\nСыграйте в оригинальную Quake II с поддержкой широкоформатных разрешений вплоть до 4K*, улучшенными моделями, анимацией врагов и эффектами крови, оптимизированным поведением ИИ, видеороликами в повышенном разрешении, динамическим цветным освещением, полноэкранным сглаживанием, эффектом глубины резкости, оригинальным рок-саундтреком от Sonic Mayhem и не только.\nНапряжённые сражения в научно-фантастической кампании\nЧеловечество втянуто в войну со строггами, враждебной инопланетной расой, которая напала на Землю. В ответ люди решили нанести удар по планете строггов… Атака захлебнулась, но вы сумели выжить. Теперь вы должны в одиночку прорваться через вражеские укрепления и уничтожить военную машину противника. Ваш успех определит судьбу человечества.\nИграйте вместе или друг против друга по сети или на одном экране\nУничтожайте строггов в мрачной сюжетной кампании и дополнениях, играя по сети или на разделённом экране в команде до 4 игроков. Соревнуйтесь, как раньше: до 16 игроков по сети и до 4* локально на одном экране. Доступна игра с ботами в режимах «Смертельная битва» и «Командная смертельная битва».\nДоступно прицеливание жестами\nПовысьте точность стрельбы, используя встроенный гироскоп с поддержкой SixAxis. Применяя его вместе с джойстиком, вы добьётесь безупречной меткости.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Боевики",
-        "Шутеры"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "532775939952",
-      "sku": "",
-      "external_id": "KYH2vL73axtr1cxvHMxe",
-      "url": "http://arenapsgm.ru/tproduct/532775939952-quake-2-ps4-ps5",
-      "seo_title": "QUAKE 2 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда QUAKE 2 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры QUAKE 2 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "rage-2-ps4-ps5",
-      "title": "RAGE 2 PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2821/2cFU41hKxJoToqGlcnJof7G9.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202009/2821/2cFU41hKxJoToqGlcnJof7G9.png",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENThfUvdaab5lMPdrhWAQGF/PREVIEW_SCREENSHOT10_172226.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTCmjNWbRcWLr6GmLwNsoh/PREVIEW_SCREENSHOT9_172226.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTaBF8YRkNUQYGRcESN5x2/PREVIEW_SCREENSHOT8_172226.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTjtktJFaasVr15CyNVH8U/PREVIEW_SCREENSHOT7_172226.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTTBwkWovJw6e9UkjShhUU/PREVIEW_SCREENSHOT6_172226.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTnwuN4wWM0GLnvIpWSMQP/PREVIEW_SCREENSHOT5_172226.jpg",
-        "https://image.api.playstation.com/cdn/UP1003/CUSA10339_00/FREE_CONTENTY2OwLIYaGnDObH05oG1B/PREVIEW_SCREENSHOT4_172226.jpg"
-      ],
-      "description": "RAGE 2 - экшн-игра в жанре бесконечного хаоса. Уокер, последний рейнджер пустошей, борется за свободу в мире, разрушенном астероидом и безумными бандами. Открытый мир, перестрелки от первого лица и разнообразный транспорт создают напряжённую атмосферу борьбы.",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Боевики",
-        "Шутеры"
-      ],
-      "platforms": "PS4",
-      "platform_ps4": true,
-      "platform_ps5": false,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "593110150682",
-      "sku": "",
-      "external_id": "epk1ptNGLhnGrgGRLJbi",
-      "url": "http://arenapsgm.ru/tproduct/593110150682-rage-2-ps4-ps5",
-      "seo_title": "RAGE 2 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда RAGE 2 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры RAGE 2 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.06,
-      "release_date": "13/5/2019",
-      "publisher": "Bethesda",
-      "voice": "Русский, Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/229997",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2821/2cFU41hKxJoToqGlcnJof7G9.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
       "slug": "ready-or-not-ps5",
       "title": "Ready or Not PS5",
       "mark": "",
@@ -5608,380 +5696,6 @@
       ]
     },
     {
-      "slug": "resident-0-ps4-ps5",
-      "title": "Resident 0 PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor3633-3361-4239-b062-333966623330/19452500.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor3633-3361-4239-b062-333966623330/19452500.jpg",
-        "https://static.tildacdn.com/stor3861-3236-4065-b236-333431343134/92346289.jpg",
-        "https://static.tildacdn.com/stor3730-6332-4636-a363-656361396161/23732973.jpg",
-        "https://static.tildacdn.com/stor3334-6261-4532-b966-313861336165/29046207.jpg",
-        "https://static.tildacdn.com/stor3164-3832-4966-a134-383737373434/29337262.jpg",
-        "https://static.tildacdn.com/stor6662-3439-4139-a330-386565383132/78203610.jpg"
-      ],
-      "description": "Resident Evil 0 рассказывает всю правду о происшествии в особняке, породившем все последующие события серии Resident Evil. В обновленной версии сохранены сюжет и игровой процесс оригинальной игры, дополненные потрясающей HD-графикой, звуком в формате 5.1, возможностью выбора улучшенных элементов управления и поддержкой широкоформатных телевизоров. Приготовьтесь раскрыть ужасные секреты, скрывающиеся в колыбели зла.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Шутеры",
-        "Боевики",
-        "Хоррор"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "746028010162",
-      "sku": "",
-      "external_id": "iu7fOo7CHONB0KTbsLdT",
-      "url": "http://arenapsgm.ru/tproduct/746028010162-resident-0-ps4-ps5",
-      "seo_title": "Resident 0 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Resident 0 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Resident 0 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "resident-evil-2-ps4-ps5",
-      "title": "Resident Evil 2 PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/uDFoGvnMTTCLVmTwjj0njGWC.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/uDFoGvnMTTCLVmTwjj0njGWC.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/zHPzPHSEg4dYPhCa5QpeZ7Pa.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/DdmurAe6GbT0Wm5v5K5TYxBA.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/vtSHKB7uRxrhXbRZLu2Jy59N.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/FXchvLHRkzv816NTefCYWDcT.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/feR2jNZNJpMAenjNwUuw8pSM.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/53myJwn24eBpdyJfzhayhjJK.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/0YAbAaOWZtaUuKf16gXiWHir.jpg"
-      ],
-      "description": "Resident Evil 2 возвращается на PS4 и PS5 в новом облике. Пройдите кампании за Leon Kennedy и Claire Redfield в режиме от третьего лица. Зомби-город Raccoon City перерисован с помощью эксклюзивного движка RE Engine. Игра предлагает головоломки, ответвления сюжета и новые элементы для поклонников и новичков.",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Шутеры",
-        "Боевики",
-        "Хоррор"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "666838413472",
-      "sku": "",
-      "external_id": "F6kFDY5pn5Mx2JtBfEpR",
-      "url": "http://arenapsgm.ru/tproduct/666838413472-resident-evil-2-ps4-ps5",
-      "seo_title": "Resident Evil 2 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Resident Evil 2 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Resident Evil 2 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.77,
-      "release_date": "14/6/2022",
-      "publisher": "CE EUROPE LIMITED",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/229500",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/uDFoGvnMTTCLVmTwjj0njGWC.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "resident-evil-3-ps4-ps5",
-      "title": "Resident Evil 3 PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0206/WmriZBRlSeXWEEDLJOWW7MdW.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0206/WmriZBRlSeXWEEDLJOWW7MdW.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/amX94YWZ2iFAhKU0yAqdb1Cn.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/hUyyAWRVm2LhsrnqXsfHqNkj.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/XDfULeYR83HwjNZdTXURHe4z.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/sQ59HFbKxn5BD0wzUnvxBhs0.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/I7wYxWWOqJNouQiwPGE2ucnq.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/76lbpKg0KLNvz3KNMPZRlVV9.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0108/Vk12m1ffTnW2GMTuT30vAK6P.jpg"
-      ],
-      "description": "Resident Evil 3 доступна для PS4 и PS5. Владельцы версии для PS4 могут получить цифровую версию для PS5 без дополнительных расходов. Для загрузки на PS5 требуется вставить диск с PS4. В комплекте - сетевая игра Resident Evil Resistance (для PS4).",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Боевики",
-        "Шутеры",
-        "Хоррор"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "533012743222",
-      "sku": "",
-      "external_id": "nBnHkGgFcxci0hCi4E9Y",
-      "url": "http://arenapsgm.ru/tproduct/533012743222-resident-evil-3-ps4-ps5",
-      "seo_title": "Resident Evil 3 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Resident Evil 3 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Resident Evil 3 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.42,
-      "release_date": "14/6/2022",
-      "publisher": "CE EUROPE LIMITED",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/233069",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0206/WmriZBRlSeXWEEDLJOWW7MdW.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "resident-evil-5-ps4-ps5",
-      "title": "Resident Evil 5 PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA04284_00/2/i_ab12b7545ef4b63624e8b38807121ccc9b66e083b619f1e191c7381e487af585/i/icon0.png",
-      "screenshots": [
-        "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA04284_00/2/i_ab12b7545ef4b63624e8b38807121ccc9b66e083b619f1e191c7381e487af585/i/icon0.png",
-        "https://image.api.playstation.com/cdn/EP0102/CUSA04284_00/FREE_CONTENTBbTxfM6FY0S5mzrTit8n/PREVIEW_SCREENSHOT1_491457.jpg",
-        "https://image.api.playstation.com/cdn/EP0102/CUSA04284_00/FREE_CONTENTv10HTU11jcjbjP2w8PHR/PREVIEW_SCREENSHOT2_491457.jpg",
-        "https://image.api.playstation.com/cdn/EP0102/CUSA04284_00/FREE_CONTENTj3YDcoxNCGByKKBQXfH6/PREVIEW_SCREENSHOT3_491457.jpg",
-        "https://image.api.playstation.com/cdn/EP0102/CUSA04284_00/FREE_CONTENT8yAovcpA2wULVRxWns8i/PREVIEW_SCREENSHOT4_491457.jpg",
-        "https://image.api.playstation.com/cdn/EP0102/CUSA04284_00/FREE_CONTENTFAUNPrCJplhYQYIJRsNs/PREVIEW_SCREENSHOT5_491457.jpg",
-        "https://image.api.playstation.com/cdn/EP0102/CUSA04284_00/FREE_CONTENTrehywHEY5BWdoZHRUsyn/PREVIEW_SCREENSHOT6_491457.jpg",
-        "https://image.api.playstation.com/cdn/EP0102/CUSA04284_00/FREE_CONTENTcfQO8aE57a7MqxC60vWo/PREVIEW_SCREENSHOT7_491457.jpg"
-      ],
-      "description": "Resident Evil 5 выходит на PS4 и PS5 в формате Full HD с повышенной частотой кадров. Игру можно играть как в одиночку, так и с другом. Включены все ранее выпущенные дополнения: задания «Lost in Nightmares» и «Desperate Escape», режим «Конфликт», новые фигурки, костюмы и режим «Объединённые наёмники».",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Шутеры",
-        "Боевики",
-        "Хоррор"
-      ],
-      "platforms": "PS4",
-      "platform_ps4": true,
-      "platform_ps5": false,
-      "platforms_choice": false,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "979869241862",
-      "sku": "",
-      "external_id": "EiCpjlPtHfRfVF4FBYfs",
-      "url": "http://arenapsgm.ru/tproduct/979869241862-resident-evil-5-ps4-ps5",
-      "seo_title": "Resident Evil 5 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Resident Evil 5 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Resident Evil 5 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.57,
-      "release_date": "28/6/2016",
-      "publisher": "CE EUROPE LIMITED",
-      "voice": "Английский",
-      "text_translation": "Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/232115",
-      "edition_banner": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA04284_00/2/i_ab12b7545ef4b63624e8b38807121ccc9b66e083b619f1e191c7381e487af585/i/icon0.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "resident-evil-7-biohazard-ps4-ps5",
-      "title": "Resident Evil 7: Biohazard PS4/PS5",
-      "mark": "",
-      "price_from": 300,
-      "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/V6IViuKogBMRtajqjnYrcj0e.png",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/V6IViuKogBMRtajqjnYrcj0e.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0311/bqbbuAl0rnggruNijh4WmtMA.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0311/x9pFsn1aLcbTq8fXCvjHksKs.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0311/FO4RZ15Ex82SP7sRhfPjwqkw.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0311/2fi511LI2ks6cPsbpQAClTvO.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0311/VErM9Pj86zb5IBSmo6zNf5HK.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0311/dqO1bAyOqZWDpWECyrvOdBn5.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202206/0311/6I9DCF7d9kTQwZfBF67eOxZf.jpg"
-      ],
-      "description": "Гнилые стены заброшенной фермы на американском Юге порождают чувство страха и одиночества. Жуткая «изолированная камера» — это новая страница в жанре survival horror. Движок RE Engine раздвигает границы ужаса — вы не сможете оторваться от экрана, настолько реалистичным будет изображение. Переживите новый чудовищный кошмар.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Шутеры",
-        "Боевики",
-        "Хоррор"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 300,
-          "14": 400,
-          "21": 600,
-          "28": 700
-        },
-        "p3": {
-          "7": 400,
-          "14": 500,
-          "21": 700,
-          "28": 800
-        }
-      },
-      "tilda_uid": "896969432402",
-      "sku": "",
-      "external_id": "tUbpenVholDE2PC6cyy7",
-      "url": "http://arenapsgm.ru/tproduct/896969432402-resident-evil-7-biohazard-ps4-ps5",
-      "seo_title": "Resident Evil 7: Biohazard PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Resident Evil 7: Biohazard PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Resident Evil 7: Biohazard PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.64,
-      "release_date": "14/6/2022",
-      "publisher": "CE EUROPE LIMITED",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/220037",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/V6IViuKogBMRtajqjnYrcj0e.png",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
-      "slug": "resident-evil-triple-pack-ps4-ps5",
-      "title": "Resident Evil Triple Pack PS4/PS5",
-      "mark": "",
-      "price_from": 250,
-      "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor3530-3264-4233-b265-646663393430/78964660.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor3530-3264-4233-b265-646663393430/78964660.jpg",
-        "https://static.tildacdn.com/stor6561-6633-4266-b262-333563666463/16bc547690ac7ed3b457254d4e3a9a0f.jpg",
-        "https://static.tildacdn.com/stor3135-3463-4363-a637-303761666337/3b0799137c35997baed00125414968e0.jpg",
-        "https://static.tildacdn.com/stor6666-3136-4137-a466-643335333837/eb5af05eda566cceffd30ebbd0305241.jpg",
-        "https://static.tildacdn.com/stor3932-3031-4263-b634-633032306163/c40e6f8870e779c4c9268bae4cbff438.jpg",
-        "https://static.tildacdn.com/stor3934-6630-4563-a666-396538343364/afa9ff082501d2b2ad01d80c6793b355.jpg"
-      ],
-      "description": "'Три известнейших знаковых игры в жанре survival horror, Resident Evil 4, Resident Evil 5 и Resident Evil 6, выходят на PS4™ в одном экономичном комплекте, куда включены все загружаемые режимы, костюмы и дополнения — это все, о чем только может мечтать истинный поклонник серии Resident Evil.\nВашему вниманию предлагаются три леденящих душу кампании, на протяжение которых ансамбль популярных персонажей сражается с самыми кошмарными чудовищами, которых только видел мир Resident Evil.'\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
-      "categories": [
-        "Лента на главной",
-        "Все игры",
-        "Боевики",
-        "Шутеры",
-        "Хоррор"
-      ],
-      "platforms": "PS4, PS5",
-      "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "tilda_uid": "726307448642",
-      "sku": "",
-      "external_id": "bGvpBeHTJeYvbV6IHanB",
-      "url": "http://arenapsgm.ru/tproduct/726307448642-resident-evil-triple-pack-ps4-ps5",
-      "seo_title": "Resident Evil Triple Pack PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Resident Evil Triple Pack PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Resident Evil Triple Pack PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
-      "rent_days": [
-        7,
-        14,
-        21,
-        28
-      ]
-    },
-    {
       "slug": "robocop-rogue-city-unfinished-business-ps5",
       "title": "RoboCop: Rogue City - Unfinished Business PS5",
       "mark": "",
@@ -6038,6 +5752,184 @@
       "text_translation": "Русский, Английский",
       "store_url": "https://store.playstation.com/en-tr/concept/10014077",
       "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2615/bcb4ef965b7b1f82a3711335fd39cb46425307fb0186e642.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "serious-sam-4-ps4-ps5",
+      "title": "Serious Sam 4 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202111/1511/IQzF7q0xYo2OyLncIAqISEOo.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202111/1511/IQzF7q0xYo2OyLncIAqISEOo.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202111/1900/n4mD6dnButTtm92tgIwbe9s8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202111/1900/pX87HZLUMXsFiGm4YMOy67wL.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202111/1900/yWKEcuzLRwiDR4F9SPdOJDG1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202111/1900/2dc4vZrxpELQDr7xbBKDyYqP.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202111/1900/k6fqOQoXWw2indhA0kdMTbJ0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202111/1900/IL2CbSTyNvQCULNlcLxkDAMr.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202111/1900/SrVLlec43VVKOgbtjJgvXcLh.jpg"
+      ],
+      "description": "Serious Sam 4 - шутер от первого лица с огромным количеством врагов и разрушительным оружием. Сэм Стоун ведёт борьбу против орд Ментала, включая известных и новых врагов. Игра предлагает беспрецедентный хаос на планете, где армия солдат вступает в бои с межгалактическими захватчиками.",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "102741266942",
+      "sku": "",
+      "external_id": "4ZV0yAf54li5ZYGJ8Elp",
+      "url": "http://arenapsgm.ru/tproduct/102741266942-serious-sam-4-ps4-ps5",
+      "seo_title": "Serious Sam 4 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Serious Sam 4 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Serious Sam 4 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.08,
+      "release_date": "22/12/2021",
+      "publisher": "Devolver Digital",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10002922",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202111/1511/IQzF7q0xYo2OyLncIAqISEOo.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "serious-sam-collection-ps4-ps5",
+      "title": "Serious Sam Collection PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0418/0NIzIVSvoZm4CGeLaod9aKe8.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0418/0NIzIVSvoZm4CGeLaod9aKe8.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/BAzVYpuTHTrnLHoOgP7ish1K.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/CZEkRIMCJ0dgf13ETCTDbad6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/Or4yD2drYMem62HzfwfK8F32.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/ur5WspdXWYhq643F0B7kals4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/FGPq3NygYReDyHtp1sMCP1ov.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/HWMHUohuh2Hmj6lIKkV58iRQ.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/TmcvE2Is0YQUKJI43OToK1k8.jpg"
+      ],
+      "description": "Серьёзный Сэм - это бешеный шутер с кучей оружия и уничтожением врагов в разных мирах от Египта до Южной Америки. В игре можно играть одиночно или в команде, включая онлайн-режимы с до 16 игроками. Коллекция собирает все части серии Serious Sam HD и Serious Sam 3: BFE с дополнениями.",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS4",
+      "platform_ps4": true,
+      "platform_ps5": false,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "727101110352",
+      "sku": "",
+      "external_id": "UGJpei37TxRx0147FnbB",
+      "url": "http://arenapsgm.ru/tproduct/727101110352-serious-sam-collection-ps4-ps5",
+      "seo_title": "Serious Sam Collection PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Serious Sam Collection PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Serious Sam Collection PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.4,
+      "release_date": "17/11/2020",
+      "publisher": "Devolver Digital",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/204506",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0418/0NIzIVSvoZm4CGeLaod9aKe8.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "serious-sam-siberian-mayhem-ps5",
+      "title": "Serious Sam: Siberian Mayhem PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/1520/ly42NkVcw3AIATr0OeBKhy9d.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202209/1520/ly42NkVcw3AIATr0OeBKhy9d.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202209/1916/7rirCD0yRm5FanT8A9BrseX5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202209/1916/jFrOfpWZ6r7C5fahYUVG84AJ.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202209/1916/A7JNaRqR4JEhC90roMdMDGW9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202209/1916/FRUoNsdR27q5l2l0xUEHWqej.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202209/1916/6A5zNnz4sbFJZ5b2QzWLgUcl.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202210/1019/Bv43YTdG3EMBcPkHgqySxXX3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202210/1019/8XYBGAAPNOSzDYmVfcXT1ZO4.jpg"
+      ],
+      "description": "Serious Sam: Siberian Mayhem — новое самостоятельное дополнение ко вселенной классической серии шутеров. Присоединяйтесь к борьбе против Ментала, отправившись в путешествие по суровым землям России, и проложите себе путь в этой утерянной главе приключений Сэма Стоуна.\nС возвращением в мир «Serious Sam 4»! Siberian Mayhem — это новая отдельная глава приключений «Крутого» Сэма Стоуна. Исследуйте просторы России в попытке настичь предателя генерала Брэнда, который всегда на шаг впереди Сэма. Путь будет долгим и ой каким занимательным!\nДополнение Serious Sam: Siberian Mayhem разработано Timelock Studio совместно с Croteam и представляет новый взгляд на уже знакомое приключение, полное забытых историй, неизведанных мест и фирменных перестрелок Сэма с ордами Ментала. Все на бой, товарищи!\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {},
+        "p3": {}
+      },
+      "tilda_uid": "499342563512",
+      "sku": "",
+      "external_id": "TTdKRpbxhOB9OPVjPjbH",
+      "url": "http://arenapsgm.ru/tproduct/499342563512-serious-sam-siberian-mayhem-ps5",
+      "seo_title": "Serious Sam: Siberian Mayhem PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Serious Sam: Siberian Mayhem PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Serious Sam: Siberian Mayhem PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.01,
+      "release_date": "6/10/2022",
+      "publisher": "Devolver Digital",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/10004759",
+      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202209/1520/ly42NkVcw3AIATr0OeBKhy9d.png",
       "rent_days": [
         7,
         14,
@@ -6738,33 +6630,32 @@
       ]
     },
     {
-      "slug": "terminator-resistance-enhanced-ps5",
-      "title": "Terminator: Resistance Enhanced PS5",
+      "slug": "the-order-1886-ps4-ps5",
+      "title": "The Order 1886 PS4/PS5",
       "mark": "",
       "price_from": 250,
       "price_old": null,
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/l4L73TU9UomgxrcZRwJV8af8.png",
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/LSToXWZ9UvC5NBaruzxKbp4W.png",
       "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/l4L73TU9UomgxrcZRwJV8af8.png",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/Fifv0vYUiAPEsNYdeh2tEF6D.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/nRjreCmwa2wd3w2lrgGrNbtq.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/mnyyxC1N1GGnwxD4nlHidKMI.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/Vl32AhZ16dnxOrcuaPrIpkUF.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/M3symlbjqyjFIhhNLyyVtLJ2.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/JNj5bKa3AitNlNRxeI2o7f8l.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/bgAS3ClvxIABEYVCBmHitwuV.jpg"
+        "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/LSToXWZ9UvC5NBaruzxKbp4W.png",
+        "https://image.api.playstation.com/cdn/EP9000/CUSA00076_00/FREE_CONTENTmuVLXmkJUKTskbkFeYqL/The%20Order_01.png",
+        "https://image.api.playstation.com/cdn/EP9000/CUSA00076_00/FREE_CONTENTmuVLXmkJUKTskbkFeYqL/The Order_01.png",
+        "https://image.api.playstation.com/cdn/EP9000/CUSA00076_00/FREE_CONTENTh34PSJdrrq6TPy7rguET/The%20Order_02.png",
+        "https://image.api.playstation.com/cdn/EP9000/CUSA00076_00/FREE_CONTENTh34PSJdrrq6TPy7rguET/The Order_02.png",
+        "https://image.api.playstation.com/cdn/EP9000/CUSA00076_00/FREE_CONTENTOTvroxFd7IdewcOk8fyN/The%20Order_03.png",
+        "https://image.api.playstation.com/cdn/EP9000/CUSA00076_00/FREE_CONTENTOTvroxFd7IdewcOk8fyN/The Order_03.png",
+        "https://image.api.playstation.com/cdn/EP9000/CUSA00076_00/FREE_CONTENTSeazhPhelyXYurFTRS0o/The%20Order_04.png"
       ],
-      "description": "Terminator: Resistance Enhanced - шутер от первого лица, где вы участвуете в войне будущего, предшествующей финальному сражению с машинами. Взлёт на PS5 с улучшенной графикой и скоростью загрузки. Играя как лазутчик или выживший, вы влияете на судьбу сопротивления и сталкиваетесь с силами «Скайнет».",
+      "description": "В 1886 году Лондон живёт в страхе перед древним сверхъестественным угрозой. Как Галахад, вы присоединяетесь к элитному ордену и вступаете в битву за будущее человечества, используя передовое для своего времени оружие и технологии.",
       "categories": [
         "Лента на главной",
         "Все игры",
-        "Только PS5",
         "Боевики",
         "Шутеры"
       ],
-      "platforms": "PS5",
-      "platform_ps4": false,
-      "platform_ps5": true,
+      "platforms": "PS4",
+      "platform_ps4": true,
+      "platform_ps5": false,
       "platforms_choice": false,
       "prices": {
         "p2": {
@@ -6780,19 +6671,19 @@
           "28": 900
         }
       },
-      "tilda_uid": "120473372292",
+      "tilda_uid": "971607018172",
       "sku": "",
-      "external_id": "j4KY4pOGMIe8Y2AXvNSb",
-      "url": "http://arenapsgm.ru/tproduct/120473372292-terminator-resistance-enhanced-ps5",
-      "seo_title": "Terminator: Resistance Enhanced PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда Terminator: Resistance Enhanced PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Terminator: Resistance Enhanced PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": 4.38,
-      "release_date": "30/4/2021",
-      "publisher": "Reef Entertainment",
-      "voice": "Английский",
+      "external_id": "kbGNfYgEVASP1DTplJkn",
+      "url": "http://arenapsgm.ru/tproduct/971607018172-the-order-1886-ps4-ps5",
+      "seo_title": "The Order 1886 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда The Order 1886 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры The Order 1886 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.29,
+      "release_date": "20/2/2015",
+      "publisher": "Sony Interactive Entertainment",
+      "voice": "Русский, Английский",
       "text_translation": "Русский, Английский",
-      "store_url": "https://store.playstation.com/en-tr/concept/10001332",
-      "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/l4L73TU9UomgxrcZRwJV8af8.png",
+      "store_url": "https://store.playstation.com/en-tr/concept/205041",
+      "edition_banner": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/LSToXWZ9UvC5NBaruzxKbp4W.png",
       "rent_days": [
         7,
         14,
@@ -6801,31 +6692,33 @@
       ]
     },
     {
-      "slug": "the-division-2-ps4-ps5",
-      "title": "The Division 2 PS4/PS5",
+      "slug": "titanfall-2-ps4-ps5",
+      "title": "Titanfall 2 PS4/PS5",
       "mark": "",
       "price_from": 250,
       "price_old": null,
-      "image_url": "https://static.tildacdn.com/stor6361-3730-4135-b637-393438356466/32023986.jpg",
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA04013_00/2/i_836b5bbd7a8d122c6f8829b90b1d26565468b822a9470987764b9ed15a509cb5/i/icon0.png",
       "screenshots": [
-        "https://static.tildacdn.com/stor6361-3730-4135-b637-393438356466/32023986.jpg",
-        "https://static.tildacdn.com/stor3866-3862-4434-b961-333335376531/cdc3a1db2f44b1c10480673c234ad1df.jpg",
-        "https://static.tildacdn.com/stor3231-3866-4437-b030-373165636466/a97d30b080abf6fd4f3f3745d2956c8c.jpg",
-        "https://static.tildacdn.com/stor3766-6361-4062-b931-323562666664/06e67c5673d0c3a4176d256572ef15a2.jpg",
-        "https://static.tildacdn.com/stor3434-3563-4433-b739-333761323361/5e7b6f6818116089121e47a3234e749f.jpg",
-        "https://static.tildacdn.com/stor6538-3865-4564-b661-613935656238/5e673f39b267e46718228e0925561454.jpg"
+        "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA04013_00/2/i_836b5bbd7a8d122c6f8829b90b1d26565468b822a9470987764b9ed15a509cb5/i/icon0.png",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA04013_00/FREE_CONTENTPhGXT7wuokaApJltcc6T/titanfall_01.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA04013_00/FREE_CONTENTVwfPGtEG9oNlueRFZNSG/titanfall_02.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA04013_00/FREE_CONTENTiT8PThoJ8cunqhUobikm/titanfall_03.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA04013_00/FREE_CONTENT2um8Mhbqqt4IKUtoUsRs/titanfall_04.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA04013_00/FREE_CONTENTGlAwqfJX4wlDmYA0fmZV/titanfall_05.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA04013_00/FREE_CONTENTP0sV9C9dOVeK2ipAXzZh/titanfall_06.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA04013_00/FREE_CONTENTgyORQ5a3LhNQvKGAl56Z/titanfall_07.jpg"
       ],
-      "description": "Вступайте в Спецотряд – элитную группу агентов из гражданского населения – и спасите страну от коллапса, исследуя открытый мир Вашингтона – живой и враждебный.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "description": "Titanfall 2 от Respawn Entertainment доступен для PS4 и PS5. Игра предлагает одиночную кампанию и улучшенный многопользовательский режим. Поддерживается онлайн-режим с количеством игроков от 2 до 16. Для участия в мультиплеере требуется подписка PlayStation®Plus DUALSHOCK®4 с функцией вибрации.",
       "categories": [
         "Лента на главной",
         "Все игры",
-        "Шутеры",
-        "Боевики"
+        "Боевики",
+        "Шутеры"
       ],
-      "platforms": "PS4, PS5",
+      "platforms": "PS4",
       "platform_ps4": true,
-      "platform_ps5": true,
-      "platforms_choice": true,
+      "platform_ps5": false,
+      "platforms_choice": false,
       "prices": {
         "p2": {
           "7": 250,
@@ -6840,19 +6733,78 @@
           "28": 900
         }
       },
-      "tilda_uid": "353673262392",
+      "tilda_uid": "290580791302",
       "sku": "",
-      "external_id": "CazB7zK0CfuyBEmkc5Bz",
-      "url": "http://arenapsgm.ru/tproduct/353673262392-the-division-2-ps4-ps5",
-      "seo_title": "The Division 2 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
-      "seo_descr": "Аренда The Division 2 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры The Division 2 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
-      "rating": null,
-      "release_date": "",
-      "publisher": "",
-      "voice": "",
-      "text_translation": "",
-      "store_url": "",
-      "edition_banner": "",
+      "external_id": "MiHbGErEGDlH85GGub1r",
+      "url": "http://arenapsgm.ru/tproduct/290580791302-titanfall-2-ps4-ps5",
+      "seo_title": "Titanfall 2 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Titanfall 2 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Titanfall 2 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.57,
+      "release_date": "28/10/2016",
+      "publisher": "EA Swiss Sarl",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/221813",
+      "edition_banner": "https://image.api.playstation.com/cdn/EP0006/CUSA04013_00/H4Ae7nxX1YVncbk5t0yoQYQ29QtAMzzF.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "tom-clancy-s-ghost-recon-breakpoint-deluxe-edition-ps4-ps5",
+      "title": "Tom Clancy's Ghost Recon Breakpoint Deluxe Edition PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202109/0713/yde6GT9WPbcAUL1QyqjumHs9.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/img/rnd/202109/0713/yde6GT9WPbcAUL1QyqjumHs9.png",
+        "https://image.api.playstation.com/vulcan/img/cfn/113073Q0UO5CIkNPjpceomTZa_QdY7Lglgrg42abAl9D0w5YM8QyjrE0TqCzV2LeuAbDHIvMVH1TXgJliFpURoET5fw4h7nP.jpg",
+        "https://image.api.playstation.com/vulcan/img/cfn/11307vtKlNH-6r2Ig4OFnmfKTFeo4d4xJ1FVI-du8u44OHW4KO2iW7tUz5R0vdGK2COe3e5PiZH4FsdulDizqvnmuEULzJg4.jpg",
+        "https://image.api.playstation.com/vulcan/img/cfn/113072amwCu3FtgSTzaWfHGK-gY8BILzWZHK97MwrhxCCFqMW2JybJ5N3EJL1MdvWKSn1C28-2tnp2fHk8HlaiFEuqg0ivmL.jpg",
+        "https://image.api.playstation.com/vulcan/img/cfn/11307lUFZs3nN62STlkhPBq5pEsunsmWUiIf1lGjEeQnEkmkjy_sOJ0qC9OYaVQfdGUTvxI_8Rk_nPzeBTkHLR7aUc4CMyAu.jpg"
+      ],
+      "description": "Tom Clancy's Ghost Recon Breakpoint Deluxe Edition для PS4 и PS5 включает базовую игру и набор «Заброска» с тактическим снаряжением, ракетницами и улучшениями. Создайте своего «Призрака» с тысячами вариантов экипировки и модифицированных инструментов. Управляйте дронами, проникаете в вражеские базы и ведёте бой в разных режимах - от кампании до PvP.",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS4",
+      "platform_ps4": true,
+      "platform_ps5": false,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "155357528932",
+      "sku": "",
+      "external_id": "mOBymn40n0gKLkb7mh54",
+      "url": "http://arenapsgm.ru/tproduct/155357528932-tom-clancy-s-ghost-recon-breakpoint-deluxe-edition-ps4-ps5",
+      "seo_title": "Tom Clancy's Ghost Recon Breakpoint Deluxe Edition PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Tom Clancy's Ghost Recon Breakpoint Deluxe Edition PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Tom Clancy's Ghost Recon Breakpoint Deluxe Edition PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.14,
+      "release_date": "4/10/2019",
+      "publisher": "Ubisoft",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/233112",
+      "edition_banner": "https://image.api.playstation.com/vulcan/img/rnd/202109/0713/yde6GT9WPbcAUL1QyqjumHs9.png",
       "rent_days": [
         7,
         14,
@@ -7146,6 +7098,66 @@
         150,
         165,
         180
+      ]
+    },
+    {
+      "slug": "metro-2033-ps4-ps5",
+      "title": "Метро 2033 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://static.tildacdn.com/stor6238-6139-4239-a661-643636343063/27254222.jpg",
+      "screenshots": [
+        "https://static.tildacdn.com/stor6238-6139-4239-a661-643636343063/27254222.jpg",
+        "https://static.tildacdn.com/stor3734-3263-4862-a663-306332343333/24747373.jpg",
+        "https://static.tildacdn.com/stor6665-3738-4131-b133-663566363331/30480715.jpg",
+        "https://static.tildacdn.com/stor3733-3033-4237-a462-623636663266/12367422.jpg",
+        "https://static.tildacdn.com/stor6439-3030-4463-b563-636632646363/27009823.jpg",
+        "https://static.tildacdn.com/stor3636-6132-4435-a232-353230376239/53076494.jpg"
+      ],
+      "description": "• Спуститесь в глубины московского метро – один из самых атмосферных миров за всю историю игр предстанет перед вами с потрясающей обновленной графикой следующего поколения и частотой обновления кадров 60FPS.\n• Переживите ужасы русского апокалипсиса – наденьте противогаз, дайте отпор ужасающим мутантам и враждебным людям и выживите в смертоносной окружающей среде.\nПо мотивам всемирно известного романа Дмитрия Глуховского .\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5",
+      "platform_ps4": true,
+      "platform_ps5": true,
+      "platforms_choice": true,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "339496171642",
+      "sku": "",
+      "external_id": "H22b0BZ2DZTIIUiFClFb",
+      "url": "http://arenapsgm.ru/tproduct/339496171642-2033-ps4-ps5",
+      "seo_title": "Метро 2033 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Метро 2033 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Метро 2033 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": null,
+      "release_date": "",
+      "publisher": "",
+      "voice": "",
+      "text_translation": "",
+      "store_url": "",
+      "edition_banner": "",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
       ]
     }
   ]
