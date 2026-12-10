@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-10T13:52:05Z",
-  "generated_at": "2026-12-10T14:10:34Z",
-  "count": 11667,
+  "catalog_id": "2026-12-10T15:28:30Z",
+  "generated_at": "2026-12-10T15:31:50Z",
+  "count": 11671,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-10T13:54:04Z",
+      "catalog_added_at": "2026-12-10T15:30:39Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-10T13:54:04Z",
+      "catalog_added_at": "2026-12-10T15:30:39Z",
       "rent_days": [
         1,
         7,
@@ -2931,6 +2931,141 @@
       "catalog_added_at": "2026-12-10T10:16:00Z"
     },
     {
+      "id": "plane-mechanic-simulator",
+      "slug": "plane-mechanic-simulator",
+      "sku": "rent-plane-mechanic-simulator",
+      "title": "Plane Mechanic Simulator PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Simulator, Симулятор, Приключение",
+      "categories": [],
+      "publisher": "ULTIMATE GAMES",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/ff759bf8a0d50074daf6a0653832ac87944fb6df2304ea2d.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/a248b0a521628653b5b9191a8f393388a372f35425e26e16.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/de92af694135391d5a2fa4dcd8208d5382c6118951089c82.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/ba7a9e5b632f43af5d27600ed3c9abd61a51cfd91c248814.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/c4ae2d756ad65dc18f037fc07d4768bce91c4189d8bbe688.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/b9e83f4d000b359156a2f8703bcbe585e2818b8ea501a18b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/003e86c3635d0a98a605d760e1da72054766387e911c1dca.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/c7a10a8eb46dec23869dab4a0975716dd0bd1f4365487906.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/be85c9a41f77fc2d850a12347c946ada19a1dddac5980204.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020420",
+      "description": "Представляю вам Plane Mechanic Simulator для PS5 - настоящую симуляцию авиатехника, где каждый винтик на счету.\n\nВам предстоит стать высококвалифицированным механиком: откручивайте болты, смазывайте шатуны и подбирайте детали в огромном арсенале. Всё делается под детальный контроль, как у настоящего профессионала.\n\nСимулятор не прощает ошибок - сломанное оборудование сразу видно на экране. Отключите уведомления и погрузитесь в мир авиатехники вместе с нами!",
+      "seo_title": "Plane Mechanic Simulator PS5 аренда игры",
+      "seo_descr": "Аренда Plane Mechanic Simulator PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T15:28:16Z"
+    },
+    {
+      "id": "grocery-store-tidy-up",
+      "slug": "grocery-store-tidy-up",
+      "sku": "rent-grocery-store-tidy-up",
+      "title": "Grocery Store Tidy Up PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Казуальная, Головоломка",
+      "categories": [],
+      "publisher": "Indie Games Starter Sp. z o.o.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0221/29a9e94b38b4aead578b8960f097114c7a3c45c136861ad6.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/190e84073fe30f13174f300e4228bd4c0436e92f21cd1924.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/0232134310ea54810e6ebbfa56046344c512cbbd03c9a90e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/5e0538737507a18bdfe86069b39440fc6e03d80619e88db4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/3a73b7e1be323044093c09544912d4116922e6e771d1425e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/1b8fe03cf04f45ed328627826ec978de3f2e9980c00cae09.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021776",
+      "description": "Игра для тех, кто устал от чистки пылесосом и уборки кухни. В Grocery Store Tidy Up ты управляешь магазином и должна успевать не только продавать товары, но ещё и содержать всё в порядке.\n\nТебя ждёт бесконечный поток заказов, беготня по складам и постоянная борьба с беспорядком. Главное - успеть убирать складчики и прилавки вовремя, чтобы клиенты остались довольны.",
+      "seo_title": "Grocery Store Tidy Up PS5 аренда игры",
+      "seo_descr": "Аренда Grocery Store Tidy Up PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T15:28:03Z"
+    },
+    {
       "id": "border-town",
       "slug": "border-town",
       "sku": "rent-border-town",
@@ -2996,6 +3131,140 @@
       "seo_descr": "Аренда Border Town PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-10T10:16:00Z"
+    },
+    {
+      "id": "bad-inmate",
+      "slug": "bad-inmate",
+      "sku": "rent-bad-inmate",
+      "title": "Bad Inmate PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Казуальная, Simulator",
+      "categories": [],
+      "publisher": "SIA Hyper Reality",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 1.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2212/4cef0d6f5eec1974b66e5b24d0029a7d64214ab74f32ea20.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2212/3aeda0b9eccde2bd8673ba6d308ae9e22fd01c2901d907c5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2212/8487cfcc5002aef0700f664756e03fe3a9d120ad7c3b57c7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2212/d65f80649f6a489c75f108c0877a8e513a2837abec15b838.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2212/6d1a3f5777da61a4d4c9cd82e0ad5403f7ac9f6af939de25.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2212/ca1d3a533bb1d70cd61c62fe2810e953d8ea3086a6426271.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019892",
+      "description": "Кто сказал, что тюрьма - это всегда скучно? В Bad Inmate за кулисами тюремного режима скрывается дерзкая интрига о любви и преступлениях, где каждое решение может решить все.\n\nГлавный герой попадает в закрытый лагерь для самых опасных преступников, чтобы выдержать испытание на прочность. Здесь его ждет не только жесткий контроль над образом жизни, но и попытка совершить идеальное злодеяние, которое изменит всё.\n\nПопытайся разобраться в хаосе этого мира и понять, что именно лежит в основе этой истории.",
+      "seo_title": "Bad Inmate PS5 аренда игры",
+      "seo_descr": "Аренда Bad Inmate PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T15:27:49Z"
+    },
+    {
+      "id": "arctic-eggs",
+      "slug": "arctic-eggs",
+      "sku": "rent-arctic-eggs",
+      "title": "Arctic Eggs PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "INPLERON LTD",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1912/d6640e74880428bcc642b88f886b60d763f52b83316f7bc7.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1912/50a4f517773afd5a3ce19b363f8444e65f470fa1b2c38d0d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1912/0ba884a7ea730ed7adda7f7225b07a63b06dcead9912d31d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1912/6587de108894dcc022d6211293257a944d5dcd231807cd3b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2314/ad285da5c0b6696f40c4e45f008012cdf6e5cb4fe6cf0e13.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2314/d8e5634bd511b85b6f82892497d156b334badf9c10b86330.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2314/7574f953210b30d1fc9bc27a192ea199fe5be695d58e1d60.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202606/1912/79b96193c74c8d4b0262768bd626ce970fdd81b1dc4035fb.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10017985",
+      "description": "Снежные короли вернулись в Арктику с новой порцией безумных приключений. Arctic Eggs на PS5 - это динамичная аркада, где каждый ход может пошатнуть баланс даже самого опытного игрока.\n\nВам предстоит собрать легендарные яйца и противостоять хаосу ледяной пустоши. Игра подарит яркие эмоции и заставляет захватывать дыхание от каждой новой комбинации.",
+      "seo_title": "Arctic Eggs PS5 аренда игры",
+      "seo_descr": "Аренда Arctic Eggs PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T15:27:30Z"
     },
     {
       "id": "agent-skunk-stink-ops",
@@ -106888,14 +107157,7 @@
       "price_min": 286,
       "lang_label": "На русском языке!",
       "genre": "Экшен",
-      "categories": [
-        "Все игры",
-        "Новинка главная шапка",
-        "Новинки",
-        "Только PS5",
-        "Шутеры",
-        "Приключения"
-      ],
+      "categories": [],
       "publisher": "CE EUROPE LIMITED",
       "voice": "Русский, Английский",
       "text_translation": "Русский, Английский",
@@ -106913,9 +107175,9 @@
       ],
       "store_url": "https://store.playstation.com/en-tr/concept/10002075",
       "description": "В Pragmata на PS5 - вы с Хью и Андриодом Дианой теряете связь с Землёй после катастрофы на лунной станции.  \n\nПоиск пути домой превращается в борьбу за выживание - через обрушившиеся здания, где тени прошлого ждут вас и скрывают тайны.  \n\nХью сражается физически, а Диана - технически. Нужно объединять их навыки, чтобы прорываться вперёд.  \n\nЛуна не дремлет. И вы тоже не сможете просто уйти от этого.",
-      "seo_title": "PRAGMATA на PS5 аренда игры",
-      "seo_descr": "Аренда PRAGMATA на PS5. Примечание: контент может быть доступен как часть одного или нескольких наборов. Перед приобретением проверьте содержимое, чтобы избежать повторных транзакций. Быстрый доступ после оплаты.",
-      "external_id": "S0jvl81GgB-jbaAuJuyU",
+      "seo_title": "PRAGMATA PS5 аренда игры",
+      "seo_descr": "Аренда PRAGMATA PS5 на PlayStation.",
+      "external_id": "",
       "catalog_added_at": "2026-12-10T13:58:35Z"
     },
     {
