@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-10T16:13:35Z",
-  "generated_at": "2026-12-10T16:16:50Z",
-  "count": 11671,
+  "catalog_id": "2026-12-10T21:27:46Z",
+  "generated_at": "2026-12-10T21:30:58Z",
+  "count": 11673,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-10T16:15:44Z",
+      "catalog_added_at": "2026-12-10T21:29:43Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-10T16:15:44Z",
+      "catalog_added_at": "2026-12-10T21:29:43Z",
       "rent_days": [
         1,
         7,
@@ -3064,6 +3064,139 @@
       "seo_descr": "Аренда Grocery Store Tidy Up PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-10T16:16:37Z"
+    },
+    {
+      "id": "brew-dash",
+      "slug": "brew-dash",
+      "sku": "rent-brew-dash",
+      "title": "Brew & Dash PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Аркада",
+      "categories": [],
+      "publisher": "Alchemy Games",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2017/328cf1b84f33776ede78afd115299103fb2fdc7af96a5f5e.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/165d5c716c903739c2f7548cf69c70286823f648f1a15756.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/e031b66f387c8ad015c6e70de1cbd263608adca195f0719b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/3699ce28a8f5307a4685004e9f4e42848d135094111b8d90.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/84ad7f65c9d22c59282195673e8af3b1f95309b100c3e617.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0315/5240a1507ce276b2cc7980c730eef42062f5bd5de4a3b21c.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020971",
+      "description": "На PlayStation 5 вышла веселая ролевая игра «Brew & Dash», в которой нужно устроить настоящий пивоваренный бум! Ты берешь на себя роль мастера-пивовара и управляешь огромной фабрикой, где кипит жизнь.\n\nВ игре столько задач: от закупки ингредиентов до запуска готовой продукции, и все это должно успеть пройти через конвейер перед тем, как достучаться до клиента. Срывать дедлайны или портить качество напитка - серьезный риск для твоей репутации.\n\nПолностью погружаешься в мир, где каждый заказ важен, а правильный выбор ингредиентов делает продукт уникальным и захватывающим!",
+      "seo_title": "Brew & Dash PS5 аренда игры",
+      "seo_descr": "Аренда Brew & Dash PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T21:27:30Z"
+    },
+    {
+      "id": "boxing-underdog",
+      "slug": "boxing-underdog",
+      "sku": "rent-boxing-underdog",
+      "title": "Boxing Underdog PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Спорт, Файтинг, Симулятор",
+      "categories": [],
+      "publisher": "Damian Boczek - Gawliczek",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.46,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/b5d353dd14cfaaa4f4cce05724f6066c089914228789a46e.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2511/5a209af271e1e4996bac2a5230a75e690ab1338102292179.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2511/d7f1e8ea81f59803f5535ed51f0cbd6096d3b839adc2f426.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2511/2eae3c4fd016229e1d162d21eba1312dedbe85478e342e95.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2511/8f36abe1b04b24b254c238c3f56e81483d6174f132b8b9fa.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2511/909b8fe3ce43395d2d8da82c9a831923febcd0db4913059f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2511/c3e31d6aec619947601fd814570b5c3b4b208443122c5e29.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10009235",
+      "description": "Крутая экшн-драма в реальном времени, где каждый бой решает судьбу целой страны. Вы играете за подпольного боксера из пролетарского района, который должен одержать победу на Олимпиаде, чтобы спасти свою семью от нищеты.\n\nВместо стандартных аниме-персонажей вы столкнетесь с живыми людьми: агрессивными соперниками, менторами и случайными прохожевыми, которые могут вмешаться в поединок.\n\nФизика ударов здесь работает по-настоящему - каждый рывок имеет вес, а комбо строятся на интуиции и реакции, а не на заранее заложенных скриптах.",
+      "seo_title": "Boxing Underdog PS5 аренда игры",
+      "seo_descr": "Аренда Boxing Underdog PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-10T21:27:06Z"
     },
     {
       "id": "border-town",
