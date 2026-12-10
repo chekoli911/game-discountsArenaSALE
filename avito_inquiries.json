@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T07:58:08+03:00",
-  "updated_at_msk": "10.12.2026 07:58",
+  "updated_at": "2026-12-10T09:58:29+03:00",
+  "updated_at_msk": "10.12.2026 09:58",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3710,
+  "total": 3711,
   "unique_games": 1193,
   "in_demand": 276,
   "one_off": 737,
@@ -4752,14 +4752,13 @@
       "title": "Marvel's Avengers Endgame Edition PS4/PS5",
       "item_id": "3893870276",
       "url": "https://avito.ru",
-      "count": 51,
+      "count": 52,
       "demand": "high",
-      "avg_price": 309,
+      "avg_price": 308,
       "min_price": 209,
       "max_price": 350,
       "last_price": 287,
       "prices": [
-        287,
         209,
         287,
         287,
@@ -4770,6 +4769,7 @@
         257,
         257,
         257,
+        287,
         287,
         287,
         287,
@@ -4973,7 +4973,7 @@
         50,
         51,
         51,
-        51
+        52
       ],
       "hourly": [
         1,
@@ -5168,7 +5168,7 @@
         0,
         1,
         0,
-        0
+        1
       ],
       "price_series": [
         350,
@@ -5366,7 +5366,7 @@
         287
       ],
       "first_at": "2026-06-01T22:20:43+03:00",
-      "last_at": "2026-12-08T13:55:55+03:00"
+      "last_at": "2026-12-10T07:57:14+03:00"
     },
     {
       "id": "grand-theft-auto-v-playstation5-ps5",
@@ -720422,6 +720422,12 @@
   ],
   "recent": [
     {
+      "title": "Marvel's Avengers Endgame Edition PS4/PS5",
+      "price": 287,
+      "price_string": "287 ₽",
+      "at": "2026-12-10T07:57:14+03:00"
+    },
+    {
       "title": "Reanimal: The Prisoner PS5",
       "price": 286,
       "price_string": "286 ₽",
@@ -720654,12 +720660,6 @@
       "price": 319,
       "price_string": "319 ₽",
       "at": "2026-12-07T21:21:59+03:00"
-    },
-    {
-      "title": "Horse Tales: Emerald Valley Ranch PS4/PS5",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-07T21:01:26+03:00"
     }
   ]
 }
