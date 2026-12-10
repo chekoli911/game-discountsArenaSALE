@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T02:04:06Z",
-  "server_time_utc": "2026-12-09T02:04:06Z",
+  "updated_at": "2026-12-10T02:03:09Z",
+  "server_time_utc": "2026-12-10T02:03:09Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-10T02:00:00Z",
-  "expires_at": "2026-12-10T02:00:00Z",
+  "next_rotation_at": "2026-12-11T02:00:00Z",
+  "expires_at": "2026-12-11T02:00:00Z",
   "prices_p2": {
     "7": 100,
     "14": 100,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-10T02:00:00Z"
+    "next_rotation_at": "2026-12-11T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "payday-3-ps5",
+      "title": "Payday 3 PS5",
+      "description": "Поздравляем всех, кто любит азарт и командную игру! PAYDAY 3 - долгожданный сиквел легендарного шутера. Вы точно помните драйв первой части, когда банда Пайдей накрывала самые важные банки мира? Это тот самый стиль игры, которого просто не существует больше нигде.\n\nВторой сезон обещает быть ещё более напряжённым. Спустя пару лет после беспредела в Вашингтоне, группа снова выходит из тени. Им нужно найти и уничтожить тех, кто мешает им наконец выйти на пенсию. Охрана и «коллеги по цеху» теперь следят за ними как за горячими котлетами.\n\nВряд ли найдётся другой проект с таким уникальным геймплейм, который объединяет тактику, стрельбу и неумолимый кинематографичный сюжет.",
+      "image_url": "https://static.tildacdn.com/stor3737-6265-4465-b361-313430376663/92682172.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2410/cfa2e3ad0a57419b13c8a1fd44a6b955a5e1d1a87ff90c7c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2410/58860d5d5a870b87a7387f280b4ed72bd1852cc677586337.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2410/8d89d6cd31c2d2e902cbf36b5f2928eabb448da6cf1632df.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2410/a7dada86052985c619552875c733e41098b0eb462a0cbed6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2410/6dc84cdd20ce0f7d0cc8a47391dc39389cc3ff428b99e853.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2410/52eb11b6796b0918b587fa58bf5651162ce995f765080e56.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2410/47d616b34c3e2eb33fc626cfd2c48ad53ad3120487496091.jpg"
+      ],
+      "release_date": "21/9/2023",
+      "publisher": "Starbreeze Publishing AB",
+      "platforms": "PS5",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 3.0,
+      "store_url": "https://store.playstation.com/en-tr/concept/10007263",
+      "tilda_uid": "341484630922",
+      "sku": "",
+      "external_id": "2ONKBjn7AUrOxN9oB22X",
+      "url": "http://arenapsgm.ru/tproduct/341484630922-payday-3-ps5",
+      "expires_at": "2026-12-11T02:00:00Z",
+      "published_at": "2026-12-10T02:03:09Z",
+      "prices": {
+        "p2": {
+          "7": 100,
+          "14": 100,
+          "21": 100,
+          "28": 100
+        },
+        "p3": {
+          "7": 200,
+          "14": 200,
+          "21": 200,
+          "28": 200
+        }
+      },
+      "prices_p2": {
+        "7": 100,
+        "14": 100,
+        "21": 100,
+        "28": 100
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Поздравляем всех, кто любит азарт и командную игру! PAYDAY 3 - долгожданный сиквел легендарного шутера, где банда Пайдей снова накрывает главные банки мира.\n\nВторой сезон обещает быть ещё более напряжённым: после беспредела в Вашингтоне группа снова выходит из тени, чтобы найти и уничтожить тех, кто мешает им выйти на пенсию."
+    }
+  ],
+  "history": [
     {
       "slug": "alien-isolation-ps4-ps5",
       "title": "Alien: Isolation PS4/PS5",
@@ -48,34 +101,31 @@
       "sku": "",
       "external_id": "p1ImKxx3YKVH3AmlF2k4",
       "url": "http://arenapsgm.ru/tproduct/955271796722-alien-isolation-ps4-ps5",
-      "expires_at": "2026-12-10T02:00:00Z",
       "published_at": "2026-12-09T02:04:06Z",
       "prices": {
         "p2": {
-          "7": 100,
-          "14": 100,
-          "21": 100,
-          "28": 100
+          "7": 255,
+          "14": 390,
+          "21": 450,
+          "28": 550
         },
         "p3": {
-          "7": 200,
-          "14": 200,
-          "21": 200,
-          "28": 200
+          "7": 355,
+          "14": 490,
+          "21": 550,
+          "28": 650
         }
       },
       "prices_p2": {
-        "7": 100,
-        "14": 100,
-        "21": 100,
-        "28": 100
+        "7": 255,
+        "14": 390,
+        "21": 450,
+        "28": 550
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "«Alien: Isolation» снова заставит вас дрожать от страха, погружая в пугающую реальность заброшенной станции через 15 лет после фильма. Вам предстоит выживать перед лицом безжалостного ксеноморфа и доведенных до отчаяния людей, где спасет только ваш разум."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "flatout-4-total-insanity-ps4",
       "title": "FlatOut 4: Total Insanity PS4",
@@ -2982,56 +3032,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Год назад Джейд проникла в мир Хиллии – теперь ты тоже можешь быть её репортером.  \n\nСражайтесь, скрывайтесь, бегите и сражайтесь с головоломками – всё это в одном живом мире. Игра выглядит лучше, работает плавнее и теперь поддерживает 4К и 60 FPS."
-    },
-    {
-      "slug": "mad-max-ps4-ps5",
-      "title": "Mad Max PS4/PS5",
-      "description": "Стань Безумным Максом - одиночным воякой в мире, где всё сгорело и только машины остаются.  \n\nТы будешь бороться - на руках, за рулём, в битвах с бандами и безжалостными диктаторами пустошей.  \n\nМакс несгибаемый. Он хочет оставить безумие позади и найти покой в таинственной «Безмолвной Равнине».  \n\nПрогуливайся по пустыне, ищи ресурсы, строй машину - всё это будет реальностью.",
-      "image_url": "https://static.tildacdn.com/stor3962-3362-4965-b861-333837343839/84044297.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/cdn/EP1018/CUSA00054_00/FREE_CONTENTygQPeBAHPBEUFCKdkOjH/Mad_Max_01.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA00054_00/FREE_CONTENT3YLvadN34caxtrnSD6cy/Mad_Max_02.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA00054_00/FREE_CONTENTQXAzFvErJOonVONJ6cT6/Mad_Max_03.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA00054_00/FREE_CONTENTZvl7ZfY9imxNjmTO4Ikd/Mad_Max_04.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA00054_00/FREE_CONTENTI2hBRteo7njtdobaV1Q3/Mad_Max_05.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA00054_00/FREE_CONTENTm4Q2GwYUyjGR2kEAVMgc/Mad_Max_06.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA00054_00/FREE_CONTENT8IlkvIntjqOMrMphZcmD/Mad_Max_07.jpg"
-      ],
-      "release_date": "1/9/2015",
-      "publisher": "WARNER BROS. INTERACTIVE",
-      "platforms": "PS4",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.47,
-      "store_url": "https://store.playstation.com/en-tr/concept/202765",
-      "tilda_uid": "437217874432",
-      "sku": "",
-      "external_id": "PBXe0r1UPaen0lfJPnxr",
-      "url": "http://arenapsgm.ru/tproduct/437217874432-mad-max-ps4ps5",
-      "published_at": "2026-10-12T02:01:33Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Стань Безумным Максом - одиночным воякой в мире, где сгорело всё и остаются только машины.  \nПрогуливайся по пустыне, ищи ресурсы, строй машину - всё это будет реальностью."
     }
   ]
 }
