@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-11T13:13:23Z",
-  "generated_at": "2026-12-11T14:10:36Z",
-  "count": 11690,
+  "catalog_id": "2026-12-11T15:20:37Z",
+  "generated_at": "2026-12-11T15:24:35Z",
+  "count": 11691,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -71,8 +71,8 @@
       "description": "Представьте, что вы живете в Лас-Вегасе и Сан-Анджелесе на полную катушку. Это не просто игра, а целая вселенная с новыми персонажами, сюжетом и миром.",
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
-      "external_id": "9YfsfwvId2PK_a33Fic6",
-      "catalog_added_at": "2026-12-11T13:52:54Z",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T15:23:09Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-11T13:15:24Z",
+      "catalog_added_at": "2026-12-11T15:23:09Z",
       "rent_days": [
         1,
         7,
@@ -3605,6 +3605,72 @@
       "seo_descr": "Аренда Silver Palace PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-11T04:18:46Z"
+    },
+    {
+      "id": "i-am-jesus-christ",
+      "slug": "i-am-jesus-christ",
+      "sku": "rent-i-am-jesus-christ",
+      "title": "I Am Jesus Christ PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Simulator, Симулятор, Приключение",
+      "categories": [],
+      "publisher": "PlayWay plc",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "11.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/8998970b0d19fb95b738b524a6e105bb614cff03ab5a33fe.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/c468decc592607db9c976e1e40abcde0a8fb45d68e857bfa.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/63ca1e2c04314f0a5943bc946874dc34b14e806a949ce893.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/a714807dc504e7e54dad880a31e370664006eec7fcbea562.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/5ef89633464f16f6e590704820c1a2638300f02ea719ac0c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/1b0ec76a78683554ade16c07c81f5cb6427205ee1f3775d0.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020620",
+      "description": "Вот короткое креативное описание для карточки аренды игры на PlayStation.\nФормат: 2-4 коротких абзаца на русском, живо и по делу, без HTML и без markdown.\nНе пиши про цены, аренду П2/П3, сроки и контакты - только про саму игру.\nНе используй длинное тире.\n\nИсходный текст:\nI Am Jesus Christ PS5",
+      "seo_title": "I Am Jesus Christ PS5 аренда игры",
+      "seo_descr": "Аренда I Am Jesus Christ PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T15:20:16Z"
     },
     {
       "id": "gloosh",
