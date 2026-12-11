@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-11T07:31:01Z",
-  "generated_at": "2026-12-11T08:08:12Z",
-  "count": 11682,
+  "catalog_id": "2026-12-11T09:28:02Z",
+  "generated_at": "2026-12-11T09:32:10Z",
+  "count": 11685,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-11T07:33:00Z",
+      "catalog_added_at": "2026-12-11T09:31:02Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-11T07:33:00Z",
+      "catalog_added_at": "2026-12-11T09:31:02Z",
       "rent_days": [
         1,
         7,
@@ -347,20 +347,14 @@
       "price_min": 497,
       "lang_label": "",
       "genre": "Ролевая игра",
-      "categories": [
-        "Предзаказы",
-        "Все игры",
-        "Новинка главная шапка",
-        "Новинки",
-        "Только PS5"
-      ],
+      "categories": [],
       "publisher": "CI GAMES S.A.",
       "voice": "",
       "text_translation": "",
       "rating": 0.0,
       "release_date": "29.04.2027",
       "is_preorder": true,
-      "is_new": true,
+      "is_new": false,
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1016/ff873757fbfa87b5b431817fe02812b26a9d279dcedd7d3f.png",
       "screenshots": [
         "https://image.api.playstation.com/vulcan/ap/rnd/202612/0917/138636a4c6d250c8bb25e662dc3aca1bfa149fe0cc5aa739.jpg",
@@ -373,10 +367,10 @@
         "https://image.api.playstation.com/vulcan/ap/rnd/202601/2310/7f14eace217e4f6a855bb86679c0889baffcf9822c0a5613.jpg"
       ],
       "store_url": "https://store.playstation.com/en-tr/product/EP4321-PPSA25166_00-0253600544845400",
-      "description": "Предзаказ на Lords of the Fallen II уже открыт! Это не просто новая игра - это вызов самому Бозу. Игрок должен подняться, дабы пал Бог, и именно за эту идею создатели взяли наш мир.\n\nСамая жуткая часть в том, что мы снова живем в Королевстве Умбра, которое настигла вечная тьма. Граница между живыми и мертвыми стирается с каждым днем, а вы - носитель легендарной лампы, единственный, кто может перемещаться между этими мирами, чтобы вернуть утерянную силу.\n\nИграй в стильном боевом динамике со сложными тактическими механиками, где каждый удар решает исход схватки. Овладей уникальными способностями и сразись с гигантскими боссами, которые не прощают ошибок.",
-      "seo_title": "Lords of the Fallen II на PS5 аренда игры",
-      "seo_descr": "Аренда Lords of the Fallen II на PS5. «Предзаказ - Требует немедленной оплаты» Подробнее о предварительном заказе, в том числе и о его отмене, можно узнать из Условий обслуживания и Лицензионного… Быстрый доступ после оплаты.",
-      "external_id": "m_UWTbE_aGMLRMavzM9F",
+      "description": "Предзаказ на Lords of the Fallen II требует немедленной оплаты, а детали можно проверить в условиях сервиса Sony. Автоматическая загрузка включается только если у вас уже настроен автовход в систему и сеть.\n\nОформив предзаказ сразу, вы получите два крутых эксклюзива: грозную косу Косакрёстоносца с пламенной надписью и жест Дьявольские рогa для стильных дуэлей.\n\nИгра погружает в мир тьмы Умбры, где человечество оказалось покинутым после битвы с Богом. Нужно вернуть древнюю силу, иначе смерть поглотит всех без прощания.",
+      "seo_title": "Lords of the Fallen II PS5 аренда игры",
+      "seo_descr": "Аренда Lords of the Fallen II PS5 на PlayStation.",
+      "external_id": "",
       "catalog_added_at": "2026-12-11T08:08:08Z"
     },
     {
@@ -3322,8 +3316,8 @@
       "text_translation": "Русский, Английский",
       "rating": 5.0,
       "release_date": "11.12.2026",
-      "is_preorder": true,
-      "is_new": false,
+      "is_preorder": false,
+      "is_new": true,
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0812/52f727cb3099b2e3bdf0cc2da936b69f7f72096b114a92e2.png",
       "screenshots": [],
       "store_url": "https://store.playstation.com/en-tr/concept/10021522",
@@ -3401,6 +3395,75 @@
       "seo_descr": "Аренда Winter Resort Simulator 3 PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-11T04:18:46Z"
+    },
+    {
+      "id": "starfall-defenders-2",
+      "slug": "starfall-defenders-2",
+      "sku": "rent-starfall-defenders-2",
+      "title": "Starfall Defenders 2 PS4",
+      "platform": "PS4",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Стратегия",
+      "categories": [],
+      "publisher": "THOMAS CLAUS UND FRANK MENZEL",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 4.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3015/a56fd6917f442bde15f1b33341bb16f128aeac3e20d25a64.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3015/1efbb625ac03b6bb4b9a21dd8be6867c7056082862113945.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3015/5b1dbb200ce3a74ba28167da325fa8ef381c9840b4c3dbe1.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3015/7d06186a14c0fc44e8a40975e95a6ec7eda8a893ed268738.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3015/7ea46ff94cedb09d80941058c4b7f2951c382e259e862915.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3015/56dc36397ee9b9d44d458fd4c41f2b0aa8335de70b5c3efb.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3015/2dc85422fd7a8333067377a318c3418d1cae888e8a8b8e2f.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3015/91272e57a5b608b932d9de89f995b962cccd4badad77641a.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3015/aa3d21b28f0307a43e2ffeb92a7207d8e6742d2110137a1f.jpeg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021813",
+      "description": "Космическая битва, где каждый выстрел решает судьбу галактики. Стань защитником звездной системы в этой динамичной аркаде от разработчиков серии Starfall Defenders.\n\nУправление здесь интуитивное, а тактика требует настоящего внимания к деталям. Вы будете командовать флотом кораблей, координировать удары и сражаться против волн врагов, которые не намерены сдаваться.\n\nПогрузись в атмосферу масштабных космических боев и почувствуй, как загорается экран от каждой яркой вспышки взрыва. Это идеальный выбор для тех, кто любит активный геймплей и захватывающую историю.",
+      "seo_title": "Starfall Defenders 2 PS4 аренда игры",
+      "seo_descr": "Аренда Starfall Defenders 2 PS4 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T09:27:41Z"
     },
     {
       "id": "stage-tour",
@@ -3608,6 +3671,75 @@
       "catalog_added_at": "2026-12-10T16:16:37Z"
     },
     {
+      "id": "hell-village-a-horror-story",
+      "slug": "hell-village-a-horror-story",
+      "sku": "rent-hell-village-a-horror-story",
+      "title": "Hell Village: A Horror Story PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Хоррор",
+      "categories": [],
+      "publisher": "Benoit Varasse trading as Pix Arts",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/5590bffd42d6dd437c23c317532772f76abbccb8c5922160.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/9602b174385034fba75f050331382640323ea21f543fea78.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/aaa306801778d175153ddf9cb209fe9d3ebbdfa29b0220a1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/e715853b45e5e77e684afb0d97b4f6361fa9331995e31f50.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/2d2d7e766852bdcb3d7533924e753fc28c6441da65534dc6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/bccc1638f210e3c086e2d5967145096950d96ed30215dc19.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/b9acc2bcfcbfb1dbb6eddb0e7a2e505232411edac2010ebb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/9785545cf02b35441dede55e52ff42292ba4750d07c81222.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/fbdb0bfd7c33e5a9b02364720a8976c6242b88e92275520f.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021729",
+      "description": "Hell Village - это пугающая история о призрачной деревне, где живы лишь самые жуткие истории. В этой игре вы будете искать выход из замкнутого круга страха, сталкиваясь с мрачными тайнами и неумолимыми силами природы. Атмосфера создаётся на уровне: гул леса, скрип веток в тишине и внезапные появления фигур без лиц - всё это работает против игрока так же эффективно, как и реальные призраки в деревне.\n\nЗдесь нет места для расслабления или лёгкой игры. Каждый шаг требует внимания, каждое решение может стоить жизни, а психологическое давление нарастает с каждой новой страницей сюжета. Это идеальный выбор тем, кто не боится настоящего ужаса и хочет погрузиться в историю, от которой захватывает дух и хочется убежать из комнаты.",
+      "seo_title": "Hell Village: A Horror Story PS5 аренда игры",
+      "seo_descr": "Аренда Hell Village: A Horror Story PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T09:27:19Z"
+    },
+    {
       "id": "halver",
       "slug": "halver",
       "sku": "rent-halver",
@@ -3741,6 +3873,74 @@
       "seo_descr": "Аренда Grocery Store Tidy Up PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-10T16:16:37Z"
+    },
+    {
+      "id": "golf-orbit",
+      "slug": "golf-orbit",
+      "sku": "rent-golf-orbit",
+      "title": "Golf Orbit PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Спорт, Казуальная, Аркада",
+      "categories": [],
+      "publisher": "QUBICGAMES SP. Z O.O.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 4.32,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/6fa6f8253474068ff00c73eada467538e3e9472062dafc45.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/37a4ed94a861fd5a8f07ca8dbbc487c5a6ebfef9817b66a7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/d061aebc9369213f9ebb3d969efe58da5011d7be37e4f730.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/a934bad2a9fc77082c4334c6a90be4f0d18179b6f93099bc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/9b9cacac5addd6bcf922e75139ac4f6156e272c7151429f0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/b6e42f3a3cc6c9058b6a132d42086841ed65c90dfca65213.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/fd98dc06c2570a494fa4b93f4949998f2f6a15fb10a8b132.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/da38952fbdead01f38e834a20101e0656e421575c3d45f8b.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020479",
+      "description": "Вот игра, которая не для гиков, а именно для тех, кто любит потеть на свежем воздухе даже под дождем.\n\nВам придется бегать по огромному полю и добиваться мяча с помощью ракетки - это же просто супер-классика. Но самое интересное: можно крутить головой, как в Теннисе, чтобы выбить шарик из рук соперника.\n\nГлавная фишка - вылетайте из поля на небо, летите выше всех и бросайтесь обратно. Это ощущение от игры на настоящем стадионе просто космическое, а физика здесь работает максимально реалистично.",
+      "seo_title": "Golf Orbit PS5 аренда игры",
+      "seo_descr": "Аренда Golf Orbit PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T09:26:57Z"
     },
     {
       "id": "brew-dash",
