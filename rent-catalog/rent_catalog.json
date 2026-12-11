@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-11T00:54:30Z",
-  "generated_at": "2026-12-11T01:36:09Z",
-  "count": 11673,
+  "catalog_id": "2026-12-11T03:26:33Z",
+  "generated_at": "2026-12-11T03:29:34Z",
+  "count": 11675,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-11T00:56:23Z",
+      "catalog_added_at": "2026-12-11T03:28:22Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-11T00:56:23Z",
+      "catalog_added_at": "2026-12-11T03:28:22Z",
       "rent_days": [
         1,
         7,
@@ -2795,6 +2795,135 @@
       "catalog_added_at": "2026-12-09T22:30:08Z"
     },
     {
+      "id": "gloosh",
+      "slug": "gloosh",
+      "sku": "rent-gloosh",
+      "title": "Gloosh! PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Казуальная, Гонки",
+      "categories": [],
+      "publisher": "Cube Games",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "11.12.2026",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0812/52f727cb3099b2e3bdf0cc2da936b69f7f72096b114a92e2.png",
+      "screenshots": [],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021522",
+      "description": "Вот карточка с игрой Gloosh для PlayStation 5. Это уникальная аркада, где нужно угадывать расписание гостей в доме, чтобы не пропускать вечеринки. Сделай несколько попыток - и ты станешь легендой ночных событий!",
+      "seo_title": "Gloosh! PS5 аренда игры",
+      "seo_descr": "Аренда Gloosh! PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T03:26:22Z"
+    },
+    {
+      "id": "winter-resort-simulator-3",
+      "slug": "winter-resort-simulator-3",
+      "sku": "rent-winter-resort-simulator-3",
+      "title": "Winter Resort Simulator 3 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Симулятор",
+      "categories": [],
+      "publisher": "AEROSOFT GMBH",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 3.35,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0209/be6302d37adf4b025d2857b97ed2f63a440a6fd5a04106a2.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1114/f5fc7863fff82cb25db0fc24f2ab9e63fc955d8fc68aaddb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1114/114b85437b2d3734935d3802eab4581edfee0d5d110c87c7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1114/948f2e89276059bedbadfd190feb1825d35adb854c4e5ae2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1114/3c1c6f7d3cddad29a7a23ad779b01d4a0f1ff5e40af5bd1d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1114/3a6122a6f11466f969a5111f9806c866a6338c192120cc2b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1114/e2ee4d8bde332c01af6d59b57886b639f12d112c095b534f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1114/fbb8b087b162b7344eedb1771c8d042b9ed0677b7e5ea7bb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1114/59a3041bc510570645724716664e7f4e927016dcec18057a.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10016309",
+      "description": "Зимний курортный симулятор 3 на PlayStation 5 - это свежий взгляд на то, как мы проводим время в заснеженных горных деревнях.\n\nВ этой игре ты можешь не просто строить и украшать свой домик, но и полноценно участвовать в жизни зимнего курорта: организовывать каток, управлять рестораном или даже проводить праздничные мероприятия для гостей.\n\nОткрой для себя новые механики управления ресурсами, улучши инфраструктуру и почувствуй уют настоящей горной сказки прямо у себя дома.",
+      "seo_title": "Winter Resort Simulator 3 PS5 аренда игры",
+      "seo_descr": "Аренда Winter Resort Simulator 3 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T03:25:45Z"
+    },
+    {
       "id": "stage-tour",
       "slug": "stage-tour",
       "sku": "rent-stage-tour",
@@ -2998,6 +3127,75 @@
       "seo_descr": "Аренда Plane Mechanic Simulator PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-10T16:16:37Z"
+    },
+    {
+      "id": "halver",
+      "slug": "halver",
+      "sku": "rent-halver",
+      "title": "Halver PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "Sobaka Studio LLP",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 1.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2618/d788c2d1d01b67ebdde89102e2f3632c7275fea8ecb4b563.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1713/3cfc87d3d524dca17fd735a5d4a9e0c09b211f2d03e41560.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/866420880c1335382ea3df53e135394ef030e6253e6ef165.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/26ab961427ae48efbd98fce6c7fed4b6ddc6fb62e96740b7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/a89b0470190c9832e298974eeac34976d65fa332c2b52070.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/49a11f026c227dbda97f25f580d1df654aad319a9bb826ec.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/35e4e3db026d8df32c076adebaadcb2cb6c605c9e9bf6df6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/715b03141061bcc79d10dc597db2539bc0b4ae4e284d2205.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/ba130889c398b97bb405ee8e64ec879f914c1b5a1cdee6d8.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020698",
+      "description": "Всем привет! Давайте поиграем в «Галвер» на консоли PlayStation - это отличный выбор, если вы ищете что-то динамичное и с интригой.\n\nЭто не просто стрелялка. Здесь каждая минута захватывает: нужно быстро реагировать, анализировать обстановку и делать правильные решения на лету. Игра построена так, чтобы постоянно держать в напряжении и заставлять искать новые пути выхода из ситуации.\n\nЕсли вы любите экшн с элементами тактики и не боитесь быстрых темпов - Halver точно поднимет вам настроение. Попробуйте и убедитесь сами!",
+      "seo_title": "Halver PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Halver PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T03:26:07Z"
     },
     {
       "id": "grocery-store-tidy-up",
@@ -785295,72 +785493,6 @@
       "description": "Зомби в деле - и это не просто шутка.  \nCall of Duty: Black Ops III с дополнением Zombies Chronicles - полноценный ужас в каждом движении. У вас есть 8 переработанных карт для зомби-режима, 20 флаконов Liquid Divinium и два новых жевательных перка. Даже оружие можно подключить к камуфляжу «Улучшайзер» - специально для зомби.  \n\nКампания, сетевая игра и режим \"Зомби\" - всё на одном диске. Всё работает с PS4 и PS5, но онлайн-режим требует PlayStation Plus.  \n\nСистема включает DUALSHOCK 4 с вибрацией, поддержку HD-выходов и загрузку по правилам PlayStation Network - просто используйте, если согласны с условиями.",
       "seo_title": "Call of Duty Black Ops IIII PS4/PS5 аренда игры",
       "seo_descr": "Аренда Call of Duty Black Ops IIII PS4/PS5 на PlayStation.",
-      "external_id": "",
-      "catalog_added_at": "2020-01-01T00:00:00Z",
-      "from_vserent_cod": true
-    },
-    {
-      "id": "call-of-duty-black-ops-7",
-      "slug": "call-of-duty-black-ops-7",
-      "sku": "rent-call-of-duty-black-ops-7",
-      "title": "Call of Duty Black Ops 7 PS4/PS5",
-      "platform": "PS4 и PS5",
-      "prices": {
-        "p2": {
-          "1": 751,
-          "7": 939,
-          "14": 1690,
-          "21": 1990,
-          "28": 2390,
-          "56": 4302
-        },
-        "p3": {
-          "1": 903,
-          "7": 1129,
-          "14": 1890,
-          "21": 2190,
-          "28": 2590,
-          "56": 4662
-        }
-      },
-      "prices_p2": {
-        "1": 751,
-        "7": 939,
-        "14": 1690,
-        "21": 1990,
-        "28": 2390,
-        "56": 4302
-      },
-      "prices_p3": {
-        "1": 903,
-        "7": 1129,
-        "14": 1890,
-        "21": 2190,
-        "28": 2590,
-        "56": 4662
-      },
-      "price_min": 751,
-      "lang_label": "На языке оригинала",
-      "genre": "Шутер",
-      "categories": [
-        "Call of Duty"
-      ],
-      "publisher": "Activision",
-      "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
-      "release_date": "",
-      "is_preorder": false,
-      "is_new": false,
-      "image_url": "https://static.tildacdn.com/stor3163-6432-4231-b062-663035313662/14161903.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor3035-3235-4263-a264-336339333133/edcb9a4d44395caadd62794c48f31f90.jpg",
-        "https://static.tildacdn.com/stor3562-3439-4231-b865-663965303638/97b9a977df97bad7631d771ec7ad2f0f.jpg"
-      ],
-      "store_url": "",
-      "description": "Call of Duty: Black Ops 7 - та самая драма, что ты ждёшь.  \nКорейский полуостров в битве, где каждый шаг - риск, а каждая сцена - напряжение.  \n\nТы будешь видеть, как война переплетается с личной судьбой - и как гибель одного превращает другого в охотника-убийцу.  \n\nИгра не просто в бою - она погружает в мрачный, насыщенный атмосферой мир без выхода из него.",
-      "seo_title": "Call of Duty Black Ops 7 PS4/PS5 аренда игры",
-      "seo_descr": "Аренда Call of Duty Black Ops 7 PS4/PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2020-01-01T00:00:00Z",
       "from_vserent_cod": true
