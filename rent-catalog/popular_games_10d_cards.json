@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-10",
-  "updated_at": "2026-12-10T20:14:14.946575+03:00",
+  "built_date_msk": "2026-12-11",
+  "updated_at": "2026-12-11T03:00:25.641019+03:00",
   "days": 10,
-  "count": 10,
+  "count": 9,
   "items": [
     {
       "rank": 1,
-      "pct": 42,
+      "pct": 52,
       "title": "Hela: of Mice & Magic PS5",
       "title_src": "Hela: of Mice & Magic PS5",
       "slug": "hela-of-mice-magic",
@@ -18,17 +18,7 @@
     },
     {
       "rank": 2,
-      "pct": 10,
-      "title": "Froggy Hates Snow PS5",
-      "title_src": "Froggy Hates Snow PS5",
-      "slug": "froggy-hates-snow",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2813/af10e9dbd6a2c2b88ddd5e19e5395bd96fb179cf01622f63.png",
-      "price_min": 286,
-      "price_day": 286
-    },
-    {
-      "rank": 3,
-      "pct": 7,
+      "pct": 12,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -37,48 +27,8 @@
       "price_day": 874
     },
     {
-      "rank": 4,
-      "pct": 7,
-      "title": "God of War Sons of Sparta PS5",
-      "title_src": "God of War Sons of Sparta PS5",
-      "slug": "god-of-war-sons-of-sparta",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0519/7260437aae9056d5bd34225e4fce98ca8bb0ef1cd8e6471f.png",
-      "price_min": 279,
-      "price_day": 279
-    },
-    {
-      "rank": 5,
-      "pct": 7,
-      "title": "Outward Definitive Edition PS4/PS5",
-      "title_src": "Outward Definitive Edition PS4/PS5",
-      "slug": "outward-definitive-edition",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2613/HFOUQfILDi1zwup0ac6wXDH3.png",
-      "price_min": 286,
-      "price_day": 286
-    },
-    {
-      "rank": 6,
-      "pct": 7,
-      "title": "Mafia: The Old Country PS5",
-      "title_src": "Mafia: The Old Country PS5",
-      "slug": "mafia-the-old-country",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/06f677b905f8794395b855a0de3e9fcb42b567e78c50aaed.png",
-      "price_min": 286,
-      "price_day": 286
-    },
-    {
-      "rank": 7,
-      "pct": 7,
-      "title": "Shrek 2 Remastered PS5",
-      "title_src": "Shrek 2 Remastered PS5",
-      "slug": "shrek-2-remastered",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1520/55a2d8335f4cf30e94ae7747778dc007fda46a2c963e44ac.png",
-      "price_min": 591,
-      "price_day": 591
-    },
-    {
-      "rank": 8,
-      "pct": 7,
+      "rank": 3,
+      "pct": 8,
       "title": "Split Fiction PS5",
       "title_src": "Split Fiction PS5",
       "slug": "split-fiction",
@@ -87,24 +37,64 @@
       "price_day": 359
     },
     {
-      "rank": 9,
-      "pct": 3,
-      "title": "Baldur's Gate 3 PS5",
-      "title_src": "Baldurs Gate 3 PS5",
-      "slug": "baldur-s-gate-3",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/ba706e54d68d10a0eb6ab7c36cdad9178c58b7fb7bb03d28.png",
-      "price_min": 519,
-      "price_day": 519
-    },
-    {
-      "rank": 10,
-      "pct": 3,
+      "rank": 4,
+      "pct": 4,
       "title": "Minecraft PS5",
       "title_src": "Minecraft PS5",
       "slug": "minecraft",
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0401/670c294ded3baf4fa11068db2ec6758c63f7daeb266a35a1.png",
       "price_min": 232,
       "price_day": 232
+    },
+    {
+      "rank": 5,
+      "pct": 4,
+      "title": "Twin Mirror PS4",
+      "title_src": "Twin Mirror PS4/PS5",
+      "slug": "twin-mirror",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/1202/z5tGmstkqZ5YZ8U4DvKNcpbZ.png",
+      "price_min": 280,
+      "price_day": 280
+    },
+    {
+      "rank": 6,
+      "pct": 4,
+      "title": "Rayman Legends Retold PS5",
+      "title_src": "Rayman Legends Retold PS5",
+      "slug": "rayman-legends-retold",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
+      "price_min": 591,
+      "price_day": 591
+    },
+    {
+      "rank": 7,
+      "pct": 4,
+      "title": "The Evil Within 2 PS4",
+      "title_src": "The Evil Within 2 PS4",
+      "slug": "the-evil-within-2",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0100/iLBYSuHyeGG5CVXTkSm4MKTo.png",
+      "price_min": 200,
+      "price_day": 200
+    },
+    {
+      "rank": 9,
+      "pct": 4,
+      "title": "SPRAWL zero PS5",
+      "title_src": "SPRAWL zero PS5",
+      "slug": "sprawl-zero",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1611/7f05e28ef2867f6993a708afef1019c96f7b9d392b7435a3.png",
+      "price_min": 286,
+      "price_day": 286
+    },
+    {
+      "rank": 10,
+      "pct": 4,
+      "title": "DIRT 5 PS4/PS5",
+      "title_src": "Dirt 5 PS4/PS5",
+      "slug": "dirt-5",
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202007/2111/AU9y67cQ8s4t6S0Tg2peRQ5s.png",
+      "price_min": 200,
+      "price_day": 200
     }
   ]
 }
