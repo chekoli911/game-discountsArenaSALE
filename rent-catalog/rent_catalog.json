@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-11T09:28:02Z",
-  "generated_at": "2026-12-11T09:32:10Z",
-  "count": 11685,
+  "catalog_id": "2026-12-11T09:56:44Z",
+  "generated_at": "2026-12-11T10:00:16Z",
+  "count": 11690,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-11T09:31:02Z",
+      "catalog_added_at": "2026-12-11T09:59:07Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-11T09:31:02Z",
+      "catalog_added_at": "2026-12-11T09:59:07Z",
       "rent_days": [
         1,
         7,
@@ -372,6 +372,138 @@
       "seo_descr": "Аренда Lords of the Fallen II PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-11T08:08:08Z"
+    },
+    {
+      "id": "injustice-3",
+      "slug": "injustice-3",
+      "sku": "rent-injustice-3",
+      "title": "Injustice 3 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Файтинг",
+      "categories": [],
+      "publisher": "WARNER BROS INTERACTIVE ENTERTAINMENT",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "26.04.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0518/b832bb102fbdb80de9389b39e5113a05ca3533eb3a96a06a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/8bfd5e5e098db3f8eca859fe0b3103ed426f3ccd6f41ffc2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/dbde2535da18aabbc865865dc1a29c4ffdb3a5c630861dcd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/6950187bb40be1d6e8ecbf5d132298b1e6a3805bf008c449.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/3057062d2509d41c53aa53d4352d98e415fef18ee568dec8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/405548ef77d7766061736f6107c5de68af599ef12b54cc67.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/UP1018-PPSA27684_00-INJUSTICE3000000",
+      "description": "Injustice 3 - кульминация самой обсуждаемой серии файтингов от NetherRealm Studios. Супермен пытается вернуть контроль над миром после трагедии с Лоис Лейн, а Бэтмен организует Сопротивление против диктатуры организации «Режим».\n\nВ игре можно выбрать из огромного списка супергероев и злодеев DC: от классических фаворитов до новых действующих лиц. Каждый боец имеет уникальный стиль боя, основанный на его сверхсилах и богатой истории вселенной.\n\nСистема снаряжения позволяет создать своего идеального бойца в стиле легендарных персонажей из разных эпох, а арены переносят вас в знакомые локации Метрополиса или совершенно новые места для захватывающих дуэлей.",
+      "seo_title": "Injustice 3 PS5 аренда игры",
+      "seo_descr": "Аренда Injustice 3 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T09:53:29Z"
+    },
+    {
+      "id": "injustice-3-premium-edition",
+      "slug": "injustice-3-premium-edition",
+      "sku": "rent-injustice-3-premium-edition",
+      "title": "Injustice 3: Premium Edition PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Файтинг",
+      "categories": [],
+      "publisher": "WARNER BROS INTERACTIVE ENTERTAINMENT",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "21.04.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/c9c6623187da0f5e1db9023cfa9df61e254966102671a6aa.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/8bfd5e5e098db3f8eca859fe0b3103ed426f3ccd6f41ffc2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/dbde2535da18aabbc865865dc1a29c4ffdb3a5c630861dcd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/6950187bb40be1d6e8ecbf5d132298b1e6a3805bf008c449.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/3057062d2509d41c53aa53d4352d98e415fef18ee568dec8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/405548ef77d7766061736f6107c5de68af599ef12b54cc67.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/UP1018-PPSA27684_00-INJ3PREMIUM00000",
+      "description": "Почувствовал вкус настоящей битвы! Injustice 3 - это кульминация всей серии от NetherRealm Studios, где собираются любимые герои и злодеи DC. Тут можно выбрать персонажа с душой: от классиков вроде Харли Квинн до новых действующих лиц, впервые появившихся в этой истории.\n\nКрасота в деталях: каждый боец уникален, вдохновлён силой, характером и многолетней историей вселенной DC. Система снаряжения позволяет оживить культовые образы из разных эпох - создавай бойцов по собственному вкусу. А битва разворачивается на аренах, которые переносят в классические и новые локации этой вселенной.\n\nЭто финал серии файтингов, где каждый удар отчётлив и важен. Битва за справедливость уже началась - время сражаться.",
+      "seo_title": "Injustice 3: Premium Edition PS5 аренда игры",
+      "seo_descr": "Аренда Injustice 3: Premium Edition PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T09:53:55Z"
     },
     {
       "id": "final-fantasy-vii-revelation",
@@ -769,6 +901,213 @@
       "seo_descr": "Аренда FINAL FANTASY VII REVELATION Premium Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-09-04T07:19:38Z"
+    },
+    {
+      "id": "spyro-a-realm-beyond",
+      "slug": "spyro-a-realm-beyond",
+      "sku": "rent-spyro-a-realm-beyond",
+      "title": "Spyro: A Realm Beyond PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "Activision",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "01.04.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/124c7d00966300243905901ea72a95df2146c08249bb579a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/b7382fe5be51f11f00dc9ac7e3b3fa62452061a4f0e3eeda.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/274637542426c2a192a12f9df98fb1101aec295bcfeb576b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/eba640e0a657dec017e0bc01f1d24ce93f8fb4b6adcf4350.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/70e46b65fe10bf30133f482e486268ad30bda4fc8413a74d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/bf7b58fad9851071c3cb2f8255ee74ec286c649003243722.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/1ce4508998a84056a21e4ad36e14216548e96520f4330b3c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/4f3960bca5d4cb1fbb3bd28ba7c6ea8c301a70628872e120.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/fdb2fb7ff57355e979c26587b3c0ca9d3c588451832e5fae.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/UP0002-PPSA26526_00-SARBGAME00000001",
+      "description": "Вот короткое креативное описание для карточки аренды игры на PlayStation:\n\nИгра: Spyro: A Realm Beyond PS5\n\nПредзаказ - Требует немедленной оплаты. Подробнее о предварительном заказе, в том числе и о его отмене, можно узнать из Условий обслуживания и Лицензионного соглашения Sony Entertainment Network. Автоматическая загрузка осуществляется, если на системе PS5™ включены настройки «Автоматический вход в систему» и «Автоматический вход в сеть».\n\nСделайте предзаказ и получите: Отправьтесь в захватывающее приключение вместе с драконом Spyro™! Spyro™ попадает в волшебное царство Эместрия, странную и яркую страну, в которой древняя, до времени дремавшая магия внезапно пробуждается с его появлением. Эта мистическая энергия может помочь Spyro™ вернуться домой, но он не единственный, кто за ней охотится. Мусорщики, древние злодеи, некогда изгнанные из этого мира, вернулись, чтобы вторгнуться в Эместрию и выкачать из нее магию. Теперь Spyro™ должен заручиться помощью новых союзников, чтобы дать отпор этой свирепой орде - и, будем надеяться, найти путь домой.\n\nРасправьте крылья и исследуйте открытый мир Эместрии, встаньте на защиту этого королевства, прежде чем оно изменится навсегда. Проложите себе путь через королевство, выполняя серию пикирований, подъемов и крутых поворотов, перемещаясь по миру так, как вам удобно. Парите над опустошенными болотами, лавируйте между вражескими аванпостами и возноситесь над бескрайними лесами в свободном полете. Отправьтесь в путешествие по обширным и разнообразным регионам Эместрии, от безмятежного убежища Аркадийской Долины до пылающих, израненных войной песков Тлеющих Дюн.\n\nОткройте для себя мир с богатой флорой, любопытными зверьками и свирепыми хищниками. Уничтожайте врагов с воздуха или сражайтесь в ближнем бою, используя совершенно новый и захватывающий стиль боя. Запускайте огненные шары издалека и вступайте в схватку с мародерами, используя когти. Хватайте и швыряйте врагов друг в друга, а затем обрушивайте на них огненный дождь, чтобы отбросить их прочь.\n\nРаскройте своего внутреннего дракона и выберите навыки для нового приключения. Раскройте древние тайны, чтобы овладеть искусством полета и научиться использовать легендарную магию. Поднимитесь на новый уровень и станьте героем, который так нужен в Эместрии.",
+      "seo_title": "Spyro: A Realm Beyond PS5 аренда игры",
+      "seo_descr": "Аренда Spyro: A Realm Beyond PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T09:54:19Z"
+    },
+    {
+      "id": "spyro-realms-and-reignited-bundle-deluxe-edition",
+      "slug": "spyro-realms-and-reignited-bundle-deluxe-edition",
+      "sku": "rent-spyro-realms-and-reignited-bundle-deluxe-edition",
+      "title": "Spyro: Realms and Reignited Bundle - Deluxe Edition PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "Activision",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "29.03.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0423/ab2e40fc23336716b9cb428a5f24ad2a719085229ce390a4.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0818/7749070d934f04654b7d708c38c53b97957e244432763d6d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0818/462ac11fc04e3c358245eeb8d52b4d3542e53962acb54327.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0818/ce965a5bf91124f8a5b80bf574f4e4d9c95d01bb66fa04b5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0818/a78f52a187fec158de5971ad047c8f67252f8367d0186f17.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0818/8f8877781378e46aa56239c7a9391e369af17301769419f5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0818/cb068db72671a25b84153c82b18b5163b6b510f398a9b201.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0818/b6008c1ed73753b9849e1b0ebaa98b28980648518940be96.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0818/dc09c8841a3ec9541d2a54a0ab45e8563f4ccca074963f22.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/UP0002-PPSA26526_00-SPYRODELUXESRT00",
+      "description": "Попался дракон! Забирай Spyro в коллективном пакете «Realms and Reignited» и сразу получишь трилогию - верни классический геймплей в HD-качестве с новыми скинами, а также предзаказ на спин-офф «A Realm Beyond», чтобы получить уникального персонажа Чонки Спайро и начать игру раньше всех.\n\nВся классика возвращается: огненный дух, гравитационные прыжки и знакомые враги теперь играют плавнее и детальнее, а в новом приключении ты сможешь походить за других героев - от темного варвара до мистических творцов магии.",
+      "seo_title": "Spyro: Realms and Reignited Bundle - Deluxe Edition PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Spyro: Realms and Reignited Bundle - Deluxe Edition PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T09:56:22Z"
+    },
+    {
+      "id": "spyro-a-realm-beyond-digital-deluxe-edition",
+      "slug": "spyro-a-realm-beyond-digital-deluxe-edition",
+      "sku": "rent-spyro-a-realm-beyond-digital-deluxe-edition",
+      "title": "Spyro: A Realm Beyond - Digital Deluxe Edition PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "Activision",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "29.03.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3023/4a921ba68c3d41c1b21b957a1e960efc56ece3694c2b54b1.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/b7382fe5be51f11f00dc9ac7e3b3fa62452061a4f0e3eeda.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/274637542426c2a192a12f9df98fb1101aec295bcfeb576b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/eba640e0a657dec017e0bc01f1d24ce93f8fb4b6adcf4350.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/70e46b65fe10bf30133f482e486268ad30bda4fc8413a74d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/bf7b58fad9851071c3cb2f8255ee74ec286c649003243722.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/1ce4508998a84056a21e4ad36e14216548e96520f4330b3c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/4f3960bca5d4cb1fbb3bd28ba7c6ea8c301a70628872e120.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/fdb2fb7ff57355e979c26587b3c0ca9d3c588451832e5fae.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/UP0002-PPSA26526_00-SPYROARBDELUXE00",
+      "description": "Игра Spyro: A Realm Beyond - это яркое приключение, где древняя магия пробуждается в волшебном царстве Эместрия. Но с появлением дракона сюда вернулись злодеи, чтобы украсть эту силу, и теперь юному герою нужно найти союзников, чтобы вернуть мир к жизни.\n\nИгровой процесс предлагает массу веселья: парите над бескрайними лесами или лавируйте между аванпостами врагов в открытом мире, полном живых существ и опасностей. Новый стиль боя позволит уничтожать соперников с воздуха когтями или сбрасывать на них огненные шары.\n\nЦифровое издание Deluxe включает саму игру для PS5, а также 10 уникальных скинов ручной работы, от классического до мистических образцов, которые обязательно добавят изюминку вашему полету над Эместрией.",
+      "seo_title": "Spyro: A Realm Beyond - Digital Deluxe Edition PS5 аренда игры",
+      "seo_descr": "Аренда Spyro: A Realm Beyond - Digital Deluxe Edition PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-11T09:55:44Z"
     },
     {
       "id": "the-apothecary-diaries-the-false-imperial-brothe",
