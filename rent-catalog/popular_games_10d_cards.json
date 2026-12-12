@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-11",
-  "updated_at": "2026-12-11T22:30:48.129361+03:00",
+  "built_date_msk": "2026-12-12",
+  "updated_at": "2026-12-12T03:00:13.606938+03:00",
   "days": 10,
-  "count": 9,
+  "count": 8,
   "items": [
     {
       "rank": 1,
-      "pct": 52,
+      "pct": 48,
       "title": "Hela: of Mice & Magic PS5",
       "title_src": "Hela: of Mice & Magic PS5",
       "slug": "hela-of-mice-magic",
@@ -18,7 +18,7 @@
     },
     {
       "rank": 2,
-      "pct": 12,
+      "pct": 16,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -35,16 +35,6 @@
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2918/90ad70c1ef581f93454184750cba9e0ca37bc7e30a4d1f55.png",
       "price_min": 359,
       "price_day": 359
-    },
-    {
-      "rank": 4,
-      "pct": 4,
-      "title": "Minecraft PS5",
-      "title_src": "Minecraft PS5",
-      "slug": "minecraft",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0401/670c294ded3baf4fa11068db2ec6758c63f7daeb266a35a1.png",
-      "price_min": 232,
-      "price_day": 232
     },
     {
       "rank": 5,
