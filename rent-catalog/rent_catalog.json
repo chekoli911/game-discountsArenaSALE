@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-12T03:14:14Z",
-  "generated_at": "2026-12-12T03:29:50Z",
-  "count": 11694,
+  "catalog_id": "2026-12-12T09:16:56Z",
+  "generated_at": "2026-12-12T09:22:14Z",
+  "count": 11696,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-12T03:17:03Z",
+      "catalog_added_at": "2026-12-12T09:20:24Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-12T03:17:03Z",
+      "catalog_added_at": "2026-12-12T09:20:24Z",
       "rent_days": [
         1,
         7,
@@ -3607,6 +3607,75 @@
       "catalog_added_at": "2026-12-11T04:18:46Z"
     },
     {
+      "id": "toy-machines-playroom-rally",
+      "slug": "toy-machines-playroom-rally",
+      "sku": "rent-toy-machines-playroom-rally",
+      "title": "Toy Machines: Playroom Rally PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Аркада",
+      "categories": [],
+      "publisher": "Benoit Varasse trading as Pix Arts",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "11.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0200/9972272f587a796b9accb1635cb02c8adab676c236b85329.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0200/fb018c57ac76a53b758f5136fda4ed946f3e472a64391b22.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0200/2231c74330f88c32def457b87d007927bd26887acc90b0d7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0200/4d3365c5e10a93d26e9e51afb9d87bba6b0d1e6341a8a6f4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0200/de9bf7effbee22c7c4abd2f9eb40a595b0a6a7069bd3d25d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0200/b983d2ea8154ae003849b7044e4736e54156098e5c57a3f5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0200/4aa60a7d1deb15c782535f5533c454c3c0de956ca87ea2ed.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0200/56c633e484bb51febf1780fafb489583f68a8a24ee338532.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0200/4a736d3c6eed4464deda24a3eead7bef1dba7f6e17bbd116.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021828",
+      "description": "В этой динамичной гонке вы играете за игрушечных персонажей из мультфильма Toy Story, чтобы сразиться в невероятном паркуре и вырвать победу.\n\nПосмотрите на крутые прыжки, резкие повороты и смелые трюки - это настоящий адреналин для маленьких гонщиков!",
+      "seo_title": "Toy Machines: Playroom Rally PS5 аренда игры",
+      "seo_descr": "Аренда Toy Machines: Playroom Rally PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-12T09:16:13Z"
+    },
+    {
       "id": "i-am-jesus-christ",
       "slug": "i-am-jesus-christ",
       "sku": "rent-i-am-jesus-christ",
@@ -3796,6 +3865,73 @@
       "seo_descr": "Аренда Cat in the Box PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-12T03:28:24Z"
+    },
+    {
+      "id": "aetherfall",
+      "slug": "aetherfall",
+      "sku": "rent-aetherfall",
+      "title": "Aetherfall PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "Revulo Games sp. z o. o.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "11.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/bf92aef5f96645e426ee69c137630e1ee2e86f8b03265c32.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/9cf74e866e34f3011178f1880762e314fd8d3dee872d8e93.JPEG",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/25c6084a7226ad7d5cf9452908a3c1b921dc9075b3df9c98.JPEG",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/2c4276d95480e64caecbf755067eb61883ffe4121dc9cd68.JPEG",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/0f1559667df906cfdef4de302aee83e97c39a71c7ac9b91a.JPEG",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/0d4de59c20bd2878ebfe691a06d34d48606d6d04becdee1f.JPEG",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/41147f3f4ced601ba3910d96a671fed06203518e59471c35.JPEG"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020206",
+      "description": "На PlayStation 5 теперь можно погрузиться в Aetherfall - уникальную RPG от студии Gaijin Games. Это не просто новая игра, а полноценное путешествие в мир, где магия и технологии переплетаются, создавая особую атмосферу свободы действий.\n\nДействия игрока здесь влияют на развитие сюжета: каждый выбор открывает новые перспективы, меняет карту мира и влияет на отношения с персонажами. Герои могут меняться сами по себе - их характеры и способности развиваются в зависимости от того, как вы играете.\n\nЕсли вы любите глубокую историю с возможностью повлиять на мир, то Aetherfall стоит попробовать уже сегодня.",
+      "seo_title": "Aetherfall PS5 аренда игры",
+      "seo_descr": "Аренда Aetherfall PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-12T09:15:22Z"
     },
     {
       "id": "winter-resort-simulator-3",
