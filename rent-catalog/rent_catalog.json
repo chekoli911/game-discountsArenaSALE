@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-12T09:16:56Z",
-  "generated_at": "2026-12-12T09:35:14Z",
-  "count": 11696,
+  "catalog_id": "2026-12-12T15:15:25Z",
+  "generated_at": "2026-12-12T15:20:35Z",
+  "count": 11698,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-12T09:20:24Z",
+      "catalog_added_at": "2026-12-12T15:18:56Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-12T09:20:24Z",
+      "catalog_added_at": "2026-12-12T15:18:56Z",
       "rent_days": [
         1,
         7,
@@ -3607,6 +3607,71 @@
       "catalog_added_at": "2026-12-11T04:18:46Z"
     },
     {
+      "id": "pro-blackjack",
+      "slug": "pro-blackjack",
+      "sku": "rent-pro-blackjack",
+      "title": "Pro Blackjack PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Party",
+      "categories": [],
+      "publisher": "Benoit Varasse trading as Pix Arts",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "12.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0405/95229820430b25c34b1f34c18b2aec485042910d6ae43370.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0405/1761482b354fe5e3ca2e2d31812669701a5ff9645f61add0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0405/21f5c7d1ba2ee5c952b4d83f238610fb248bb35dee236ec4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0405/b1761ad343dee88ef34da8df8d736e8ddc28f40602337a6e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0405/489eb368815bb7b91bb294a34c77d01841aec5d9d0ab3681.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021869",
+      "description": "Нужна игра с азартом на вечер? Pro Blackjack от Sony - это то самое, что ты ждешь! Тысячи виртуальных колод и автоматический пересчет карт делают процесс удивительно плавным.\n\nВ отличие от старых школьных настолок или упрощенных онлайн-версий, здесь реальные правила, настоящая динамика и ощущение настоящего казино прямо в консоли.",
+      "seo_title": "Pro Blackjack PS5 аренда игры",
+      "seo_descr": "Аренда Pro Blackjack PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-12T15:14:52Z"
+    },
+    {
       "id": "toy-machines-playroom-rally",
       "slug": "toy-machines-playroom-rally",
       "sku": "rent-toy-machines-playroom-rally",
@@ -3673,7 +3738,7 @@
       "seo_title": "Toy Machines: Playroom Rally PS5 аренда игры",
       "seo_descr": "Аренда Toy Machines: Playroom Rally PS5 на PlayStation.",
       "external_id": "",
-      "catalog_added_at": "2026-12-12T09:33:24Z"
+      "catalog_added_at": "2026-12-12T09:16:13Z"
     },
     {
       "id": "i-am-jesus-christ",
@@ -3931,7 +3996,7 @@
       "seo_title": "Aetherfall PS5 аренда игры",
       "seo_descr": "Аренда Aetherfall PS5 на PlayStation.",
       "external_id": "",
-      "catalog_added_at": "2026-12-12T09:33:24Z"
+      "catalog_added_at": "2026-12-12T09:15:22Z"
     },
     {
       "id": "winter-resort-simulator-3",
@@ -4001,6 +4066,75 @@
       "seo_descr": "Аренда Winter Resort Simulator 3 PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-11T04:18:46Z"
+    },
+    {
+      "id": "wigged-out",
+      "slug": "wigged-out",
+      "sku": "rent-wigged-out",
+      "title": "Wigged Out PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Казуальная, Спорт, Party",
+      "categories": [],
+      "publisher": "Encircle Games AS",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "10.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2312/813039173b8645be13d3bbcdc2750f3ea506f7b42ad2f639.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0513/a48a9051b9d12946c6d3ce26cfc1e4297c41963b49f5c8d6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0513/bfc174666be567910a7ffefcd50049c49d65ae94c08a2eb2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0513/f8c72babcf2dc4c405fe4fc8ae6fc0d28a910627033960f9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0513/9f9980478002abf1a5894b2965aa8fd6838e9c627f481162.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0513/c23c236ed2e69905fc3f5917ed9a06666670d52c20e6c72e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0513/6b38100233f030f6865bc8453b44fd2fbf89ed1e272f6aad.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0513/0ccb606d835a65e9e5d0e686fa21c21a62d593405c1b024f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0513/dfa24872ed2762ee25072b87e2b06cee37f733193799db65.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10013912",
+      "description": "Добро пожаловать в мир «Wigged Out» на PlayStation 5! Это динамичная аркада, где главная фишка - вы просто не можете остановиться и у вас это обязательно выйдет.\n\nВам предстоит сражаться со злыми боссами в уникальных костюмах, а главное - вы будете делать всё по очереди. В этом сеттинге можно по-разному интерпретировать «по очереди»: либо по порядку, либо топорно быстро, как из одного куска!\n\nЭто отличный выбор для вечеринок и дружеских дуэлей, ведь здесь каждый хочет отнять у оппонента его самый популярный костюм.",
+      "seo_title": "Wigged Out PS5 аренда игры",
+      "seo_descr": "Аренда Wigged Out PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-12T15:14:19Z"
     },
     {
       "id": "starfall-defenders-2",
