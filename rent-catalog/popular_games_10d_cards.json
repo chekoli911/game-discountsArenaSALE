@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-12",
-  "updated_at": "2026-12-12T13:13:28.269614+03:00",
+  "built_date_msk": "2026-12-13",
+  "updated_at": "2026-12-13T01:37:31.525832+03:00",
   "days": 10,
   "count": 8,
   "items": [
     {
       "rank": 1,
-      "pct": 48,
+      "pct": 39,
       "title": "Hela: of Mice & Magic PS5",
       "title_src": "Hela: of Mice & Magic PS5",
       "slug": "hela-of-mice-magic",
@@ -18,7 +18,7 @@
     },
     {
       "rank": 2,
-      "pct": 16,
+      "pct": 17,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -28,27 +28,7 @@
     },
     {
       "rank": 3,
-      "pct": 8,
-      "title": "Split Fiction PS5",
-      "title_src": "Split Fiction PS5",
-      "slug": "split-fiction",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2918/90ad70c1ef581f93454184750cba9e0ca37bc7e30a4d1f55.png",
-      "price_min": 359,
-      "price_day": 359
-    },
-    {
-      "rank": 5,
-      "pct": 4,
-      "title": "Twin Mirror PS4",
-      "title_src": "Twin Mirror PS4/PS5",
-      "slug": "twin-mirror",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/1202/z5tGmstkqZ5YZ8U4DvKNcpbZ.png",
-      "price_min": 280,
-      "price_day": 280
-    },
-    {
-      "rank": 6,
-      "pct": 4,
+      "pct": 7,
       "title": "Rayman Legends Retold PS5",
       "title_src": "Rayman Legends Retold PS5",
       "slug": "rayman-legends-retold",
@@ -57,8 +37,8 @@
       "price_day": 591
     },
     {
-      "rank": 7,
-      "pct": 4,
+      "rank": 4,
+      "pct": 7,
       "title": "The Evil Within 2 PS4",
       "title_src": "The Evil Within 2 PS4",
       "slug": "the-evil-within-2",
@@ -67,24 +47,44 @@
       "price_day": 200
     },
     {
-      "rank": 9,
-      "pct": 4,
-      "title": "SPRAWL zero PS5",
-      "title_src": "SPRAWL zero PS5",
-      "slug": "sprawl-zero",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1611/7f05e28ef2867f6993a708afef1019c96f7b9d392b7435a3.png",
-      "price_min": 286,
-      "price_day": 286
+      "rank": 5,
+      "pct": 7,
+      "title": "Clive Barker's Hellraiser: Revival PS5",
+      "title_src": "Clive Barkers Hellraiser: Revival PS5",
+      "slug": "clive-barker-s-hellraiser-revival",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
+      "price_min": 390,
+      "price_day": 390
     },
     {
-      "rank": 10,
-      "pct": 4,
-      "title": "DIRT 5 PS4/PS5",
-      "title_src": "Dirt 5 PS4/PS5",
-      "slug": "dirt-5",
-      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202007/2111/AU9y67cQ8s4t6S0Tg2peRQ5s.png",
-      "price_min": 200,
-      "price_day": 200
+      "rank": 6,
+      "pct": 7,
+      "title": "REANIMAL: The Prisoner PS5",
+      "title_src": "REANIMAL: The Prisoner PS5",
+      "slug": "reanimal-the-prisoner",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1609/0185a2283b294c0d3252a8477023c6ee4c2389274cc25f6e.png",
+      "price_min": 279,
+      "price_day": 279
+    },
+    {
+      "rank": 7,
+      "pct": 7,
+      "title": "Split Fiction PS5",
+      "title_src": "Split Fiction PS5",
+      "slug": "split-fiction",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2918/90ad70c1ef581f93454184750cba9e0ca37bc7e30a4d1f55.png",
+      "price_min": 359,
+      "price_day": 359
+    },
+    {
+      "rank": 9,
+      "pct": 3,
+      "title": "Twin Mirror PS4",
+      "title_src": "Twin Mirror PS4/PS5",
+      "slug": "twin-mirror",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/1202/z5tGmstkqZ5YZ8U4DvKNcpbZ.png",
+      "price_min": 280,
+      "price_day": 280
     }
   ]
 }
