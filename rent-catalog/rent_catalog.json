@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-12T01:18:39Z",
-  "generated_at": "2026-12-12T01:36:58Z",
-  "count": 11693,
+  "catalog_id": "2026-12-12T03:14:14Z",
+  "generated_at": "2026-12-12T03:29:50Z",
+  "count": 11694,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-12T01:21:07Z",
+      "catalog_added_at": "2026-12-12T03:17:03Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-12T01:21:07Z",
+      "catalog_added_at": "2026-12-12T03:17:03Z",
       "rent_days": [
         1,
         7,
@@ -3731,6 +3731,71 @@
       "seo_descr": "Аренда Gloosh! PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-11T04:18:46Z"
+    },
+    {
+      "id": "cat-in-the-box",
+      "slug": "cat-in-the-box",
+      "sku": "rent-cat-in-the-box",
+      "title": "Cat in the Box PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Приключение, Головоломка",
+      "categories": [],
+      "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "11.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/bb491ba179a6c12792f581ae955ab37d71717bd9bd5e4c1e.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/98f37150bbad4ce10fe2e0a7c09c9fd7bf13b7f6aa7f049c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/6d7f20efa74f7322f359053b32030ae7331d77ab61a241a0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/12e4f97437c2c4efeb9ec1affadaa391146ebd42df2e0e4b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/4658e3ae8fbd157a43ed759b4494c3aa197cc3cdead0bce6.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021089",
+      "description": "Скучно сидеть в одиночестве на PlayStation? Устроим кота-обнимуху!\n\nВас ждет настоящая интерактивная игра с живым ИИ, который будет смотреть на вас как в зеркало. Если вы улыбнетесь - ушки подтянутся вверх, а если отчего-то рассмейетесь вслух, то котята заиграют веселой музыкой.\n\nЭто идеальный способ разрядить обстановку: погладьте пушище и позвольте ему играть с вами.",
+      "seo_title": "Cat in the Box PS5 аренда игры",
+      "seo_descr": "Аренда Cat in the Box PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-12T03:28:24Z"
     },
     {
       "id": "winter-resort-simulator-3",
@@ -32582,7 +32647,7 @@
       "release_date": "22.10.2026",
       "is_preorder": false,
       "is_new": true,
-      "image_url": "https://static.tildacdn.com/stor6165-6633-4335-b232-386263613839/d6965415c9fc80d08757f8613fc5e84a.jpg",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.png",
       "screenshots": [
         "https://static.tildacdn.com/stor6339-6330-4339-b561-316166313261/1db7a3ae62cc68e3ff9bced255e27357.jpg",
         "https://static.tildacdn.com/stor3364-3463-4638-b364-386130323233/95583cb113198571a87856a061bc3d44.jpg",
@@ -32649,7 +32714,7 @@
       "release_date": "22.10.2026",
       "is_preorder": false,
       "is_new": true,
-      "image_url": "https://static.tildacdn.com/stor3737-3636-4665-b032-656361373964/788f7ec68708663cb74b7059067c92bf.jpg",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png",
       "screenshots": [
         "https://static.tildacdn.com/stor6339-6330-4339-b561-316166313261/1db7a3ae62cc68e3ff9bced255e27357.jpg",
         "https://static.tildacdn.com/stor3364-3463-4638-b364-386130323233/95583cb113198571a87856a061bc3d44.jpg",
@@ -786296,7 +786361,7 @@
         "https://static.tildacdn.com/stor6436-3765-4233-b665-613639373136/78693931.jpg"
       ],
       "store_url": "",
-      "description": "Пришло время снова стать героем секретных операций. Call of Duty: Black Ops 6 обещает перезагрузить жанр с упором на скрытность и интригу, где каждое твое решение может определить исход миссии.\n\nОсобенно впечатляет новая система тактического шпионажа - теперь можно проникать в чужие базы не только стелсом, но и используя уникальные спецсредства, которые появляются в каждом дополнении.\n\nКлассика жанра на новом уровне: динамичные бои, хардкорный мультиплеер и атмосфера холодной войны, о которой невозможно забыть.",
+      "description": "Корейская война вновь поднимается на первый план - Северная Корея атакует, а Прайс остаётся в тени, борясь за выживание.  \n\nСюжет резко меняется: от боёв на фронте до жутких событий в Нью-Йорке - всё становится мрачнее и эмоциональнее.  \n\nВы увидите не просто сражения - это глубокие переломы, где личные истории переплетаются с масштабными конфликтами.  \n\nСамый жёсткий, но настоящий взгляд на войну - в Call of Duty: Modern Warfare 4. 🎮💥",
       "seo_title": "Call of Duty: Black Ops 6 PS4/PS5 аренда игры",
       "seo_descr": "Аренда Call of Duty: Black Ops 6 PS4/PS5 на PlayStation.",
       "external_id": "",
@@ -786712,7 +786777,7 @@
         "https://static.tildacdn.com/stor3562-3439-4231-b865-663965303638/97b9a977df97bad7631d771ec7ad2f0f.jpg"
       ],
       "store_url": "",
-      "description": "Пришло время для настоящего триллера. Call of Duty: Black Ops 7 снова вернулась к истокам, обещая погружение в историю шпионажа и досье на уровне, который просто завораживает.\n\nВот что вас ждет внутри: мрачная атмосфера, безумные сюжеты про агентов спецслужб и тотальная свобода действий в мире, где каждая секунда может стать решающей для выживания.\n\nЭто не просто новая игра - это возвращение к духу Black Ops, который всегда держал игроков на пределе.",
+      "description": "Call of Duty: Black Ops 7 - та самая драма, что ты ждёшь.  \nКорейский полуостров в битве, где каждый шаг - риск, а каждая сцена - напряжение.  \n\nТы будешь видеть, как война переплетается с личной судьбой - и как гибель одного превращает другого в охотника-убийцу.  \n\nИгра не просто в бою - она погружает в мрачный, насыщенный атмосферой мир без выхода из него.",
       "seo_title": "Call of Duty Black Ops 7 PS4/PS5 аренда игры",
       "seo_descr": "Аренда Call of Duty Black Ops 7 PS4/PS5 на PlayStation.",
       "external_id": "",
