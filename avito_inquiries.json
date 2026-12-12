@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T01:31:23+03:00",
-  "updated_at_msk": "13.12.2026 01:31",
+  "updated_at": "2026-12-13T02:31:43+03:00",
+  "updated_at_msk": "13.12.2026 02:31",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3788,
+  "total": 3789,
   "unique_games": 1211,
   "in_demand": 280,
   "one_off": 742,
@@ -4191,7 +4191,7 @@
       "title": "UFC 6 Ultimate Edition PS5",
       "item_id": "8277145222",
       "url": "https://avito.ru",
-      "count": 62,
+      "count": 63,
       "demand": "high",
       "avg_price": 257,
       "min_price": 257,
@@ -4415,7 +4415,7 @@
         57,
         59,
         62,
-        62
+        63
       ],
       "hourly": [
         0,
@@ -4613,7 +4613,7 @@
         0,
         2,
         3,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -4814,7 +4814,7 @@
         257
       ],
       "first_at": "2026-08-18T10:07:46+03:00",
-      "last_at": "2026-12-12T12:19:53+03:00"
+      "last_at": "2026-12-13T01:45:56+03:00"
     },
     {
       "id": "marvel-s-avengers-endgame-edition-ps4-ps5",
@@ -742213,6 +742213,12 @@
   ],
   "recent": [
     {
+      "title": "UFC 6 Ultimate Edition PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-13T01:45:56+03:00"
+    },
+    {
       "title": "Descenders PS4",
       "price": 257,
       "price_string": "257 ₽",
@@ -742445,12 +742451,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-12T03:20:01+03:00"
-    },
-    {
-      "title": "UFC 6 Ultimate Edition PS5",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-12T00:07:26+03:00"
     }
   ]
 }
