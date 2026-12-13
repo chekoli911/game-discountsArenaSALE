@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12T01:46:10Z",
+  "updated_at": "2026-12-13T01:54:06Z",
   "page_url": "https://arenapsgm.ru/",
   "buy_url": "https://t.me/m/NrVGWXJpOGNi",
-  "total": 574,
+  "total": 691,
   "sections": [
     {
       "key": "preorders",
       "title": "Предзаказы",
       "file": "sections/preorders.json",
-      "count": 10,
+      "count": 18,
       "home": true,
       "banner": true
     },
@@ -16,7 +16,7 @@
       "key": "header",
       "title": "Шапка",
       "file": "sections/header.json",
-      "count": 110,
+      "count": 127,
       "home": false,
       "banner": false
     },
@@ -24,7 +24,7 @@
       "key": "novinki",
       "title": "Новинки",
       "file": "sections/novinki.json",
-      "count": 158,
+      "count": 173,
       "home": true,
       "banner": false
     },
@@ -32,7 +32,7 @@
       "key": "action",
       "title": "Боевики",
       "file": "sections/action.json",
-      "count": 275,
+      "count": 334,
       "home": true,
       "banner": false
     },
@@ -40,7 +40,7 @@
       "key": "adventure",
       "title": "Приключения",
       "file": "sections/adventure.json",
-      "count": 300,
+      "count": 354,
       "home": true,
       "banner": false
     },
@@ -48,7 +48,7 @@
       "key": "shooters",
       "title": "Шутеры",
       "file": "sections/shooters.json",
-      "count": 122,
+      "count": 139,
       "home": true,
       "banner": false
     },
@@ -56,7 +56,7 @@
       "key": "horror",
       "title": "Хоррор",
       "file": "sections/horror.json",
-      "count": 88,
+      "count": 104,
       "home": true,
       "banner": false
     },
@@ -64,7 +64,7 @@
       "key": "rpg",
       "title": "РПГ",
       "file": "sections/rpg.json",
-      "count": 65,
+      "count": 77,
       "home": true,
       "banner": false
     },
@@ -72,7 +72,7 @@
       "key": "sport",
       "title": "Спорт",
       "file": "sections/sport.json",
-      "count": 45,
+      "count": 53,
       "home": true,
       "banner": false
     },
@@ -80,7 +80,7 @@
       "key": "racing",
       "title": "Гонки",
       "file": "sections/racing.json",
-      "count": 28,
+      "count": 32,
       "home": true,
       "banner": false
     },
@@ -88,7 +88,7 @@
       "key": "coop",
       "title": "Игры на двоих",
       "file": "sections/coop.json",
-      "count": 73,
+      "count": 85,
       "home": true,
       "banner": false
     },
@@ -96,7 +96,7 @@
       "key": "strategy",
       "title": "Стратегии и симуляторы",
       "file": "sections/strategy.json",
-      "count": 44,
+      "count": 47,
       "home": true,
       "banner": false
     },
@@ -104,7 +104,7 @@
       "key": "platformers",
       "title": "Платформеры",
       "file": "sections/platformers.json",
-      "count": 47,
+      "count": 57,
       "home": true,
       "banner": false
     },
@@ -112,7 +112,7 @@
       "key": "cinema",
       "title": "Интерактивное кино",
       "file": "sections/cinema.json",
-      "count": 22,
+      "count": 25,
       "home": true,
       "banner": false
     },
@@ -120,7 +120,7 @@
       "key": "vr",
       "title": "VR",
       "file": "sections/vr.json",
-      "count": 10,
+      "count": 14,
       "home": true,
       "banner": false
     },
@@ -128,7 +128,7 @@
       "key": "ps5",
       "title": "Только PS5",
       "file": "sections/ps5.json",
-      "count": 179,
+      "count": 198,
       "home": true,
       "banner": false
     },
@@ -136,7 +136,7 @@
       "key": "fortnite",
       "title": "Fortnite",
       "file": "sections/fortnite.json",
-      "count": 10,
+      "count": 12,
       "home": false,
       "banner": false
     },
@@ -144,7 +144,7 @@
       "key": "all",
       "title": "Все игры",
       "file": "sections/all.json",
-      "count": 535,
+      "count": 641,
       "home": false,
       "banner": false
     }
@@ -153,82 +153,82 @@
     {
       "key": "preorders",
       "title": "Предзаказы",
-      "count": 10
+      "count": 18
     },
     {
       "key": "novinki",
       "title": "Новинки",
-      "count": 158
+      "count": 173
     },
     {
       "key": "action",
       "title": "Боевики",
-      "count": 275
+      "count": 334
     },
     {
       "key": "adventure",
       "title": "Приключения",
-      "count": 300
+      "count": 354
     },
     {
       "key": "shooters",
       "title": "Шутеры",
-      "count": 122
+      "count": 139
     },
     {
       "key": "horror",
       "title": "Хоррор",
-      "count": 88
+      "count": 104
     },
     {
       "key": "rpg",
       "title": "РПГ",
-      "count": 65
+      "count": 77
     },
     {
       "key": "sport",
       "title": "Спорт",
-      "count": 45
+      "count": 53
     },
     {
       "key": "racing",
       "title": "Гонки",
-      "count": 28
+      "count": 32
     },
     {
       "key": "coop",
       "title": "Игры на двоих",
-      "count": 73
+      "count": 85
     },
     {
       "key": "strategy",
       "title": "Стратегии и симуляторы",
-      "count": 44
+      "count": 47
     },
     {
       "key": "platformers",
       "title": "Платформеры",
-      "count": 47
+      "count": 57
     },
     {
       "key": "cinema",
       "title": "Интерактивное кино",
-      "count": 22
+      "count": 25
     },
     {
       "key": "vr",
       "title": "VR",
-      "count": 10
+      "count": 14
     },
     {
       "key": "ps5",
       "title": "Только PS5",
-      "count": 179
+      "count": 198
     },
     {
       "key": "all",
       "title": "Все игры",
-      "count": 535
+      "count": 641
     }
   ],
   "home_order": [
