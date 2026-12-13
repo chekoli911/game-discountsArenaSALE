@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T02:03:21Z",
-  "server_time_utc": "2026-12-12T02:03:21Z",
+  "updated_at": "2026-12-13T02:05:27Z",
+  "server_time_utc": "2026-12-13T02:05:27Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-13T02:00:00Z",
-  "expires_at": "2026-12-13T02:00:00Z",
+  "next_rotation_at": "2026-12-14T02:00:00Z",
+  "expires_at": "2026-12-14T02:00:00Z",
   "prices_p2": {
     "7": 100,
     "14": 100,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-13T02:00:00Z"
+    "next_rotation_at": "2026-12-14T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "star-wars-battlefront-ps4-ps5",
+      "title": "Star Wars: Battlefront PS4/PS5",
+      "description": "Здесь раздается зловещий грохот AT-AT, шагающего по мерзлой тундре планеты Хот. Вслед имперским спидербайкам, несущимся по дебрям Эндора, сверкают выстрелы бластеров повстанцев.\n\nВ небе идут напряженные бои между крестокрылами и СИД-истребителями. Примите участие в эпических битвах во вселенной ЗВЕЗДНЫХ ВОЙН, о которых вы всегда мечтали, и совершите новые подвиги в игре STAR WARS Battlefront.",
+      "image_url": "https://static.tildacdn.com/stor6262-6236-4536-b934-666561373362/76551444.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTUl8dTIapNu46Viu2ClXm/BATTLEFRONT_01.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTJZCALi8N1v1QrewfnjQi/BATTLEFRONT_02.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTHZnZzi31s0zb9odvRPgt/BATTLEFRONT_03.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTi0H9uVBOdmwmPzTzciLf/BATTLEFRONT_04.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTgN9H9FKBGRs44wZQyFQT/BATTLEFRONT_05.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTyax6R5e4JeSstl8PEKnW/BATTLEFRONT_06.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA00634_00/FREE_CONTENTFLIf9s7f2KbiDeVLuM9F/BATTLEFRONT_07.jpg"
+      ],
+      "release_date": "17/11/2015",
+      "publisher": "EA Swiss Sarl",
+      "platforms": "PS4",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.45,
+      "store_url": "https://store.playstation.com/en-tr/concept/213119",
+      "tilda_uid": "715346588352",
+      "sku": "",
+      "external_id": "ofaVo5COTCFVAAPJpplp",
+      "url": "http://arenapsgm.ru/tproduct/715346588352-star-wars-battlefront-ps4-ps5",
+      "expires_at": "2026-12-14T02:00:00Z",
+      "published_at": "2026-12-13T02:05:27Z",
+      "prices": {
+        "p2": {
+          "7": 100,
+          "14": 100,
+          "21": 100,
+          "28": 100
+        },
+        "p3": {
+          "7": 200,
+          "14": 200,
+          "21": 200,
+          "28": 200
+        }
+      },
+      "prices_p2": {
+        "7": 100,
+        "14": 100,
+        "21": 100,
+        "28": 100
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Взрывы бластеров и грохот AT-AT заполнили тундрю планеты Хот. Империальские спидербайки теперь летят по Эндору вместе с повстанцами.\n\nПришло время присоединиться к эпическим битвам звездных войн в новой игре Star Wars Battlefront."
+    }
+  ],
+  "history": [
     {
       "slug": "mad-max-ps4-ps5",
       "title": "Mad Max PS4/PS5",
@@ -50,34 +103,31 @@
       "sku": "",
       "external_id": "PBXe0r1UPaen0lfJPnxr",
       "url": "http://arenapsgm.ru/tproduct/437217874432-mad-max-ps4-ps5",
-      "expires_at": "2026-12-13T02:00:00Z",
       "published_at": "2026-12-12T02:03:21Z",
       "prices": {
         "p2": {
-          "7": 100,
-          "14": 100,
-          "21": 100,
-          "28": 100
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 200,
-          "14": 200,
-          "21": 200,
-          "28": 200
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 100,
-        "14": 100,
-        "21": 100,
-        "28": 100
+        "7": 250,
+        "14": 400,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "Забудь про старые фильмы - настоящая история начинается здесь на PS4 и PS5. Ты стал Безумным Максом в мире Пустоши, где выживание зависит только от твоего автомобиля.\n\nЭто игра от третьего лица с яростными боями: рукопашной и за рулем. Сделай ставку на свою легендарную машину, найди ресурсы для постройки зверя и дойди до легендарной Безмолвной Равнины…"
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "virtua-fighter-5-ultimate-showdown-ps4-ps5",
       "title": "Virtua Fighter 5: Ultimate Showdown PS4/PS5",
@@ -2983,54 +3033,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Shadow of the Colossus возвращается - каждый шаг как сон, каждый удар - как финал.  \n16 гигантов, лазь по телам и режь один раз - на PS4/PS5."
-    },
-    {
-      "slug": "diablo-4-vessel-of-hatred-ps4-ps5",
-      "title": "Diablo 4 + Vessel of Hatred PS4/PS5",
-      "description": "Диаболо 4 - снова в атаке!  \nНовое дополнение Vessel of Hatred приносит в мир Diablo IV грубую, мрачную энергию Мефисто. Помешайте его замыслам и почувствуйте, как тьма растягивается вокруг вас.\n\nВот он - новый класс наследника духов, который становится сильнее с каждым боем благодаря бдительным духам. Вперёд в джунгли Наханта, где всё непроходимо и опасно - а врагов там ещё больше.\n\nНовые подземелья, наёмники, совместные испытания - и не просто так, но и с усилением всех героев. Вселенная Diablo IV обогащается, а вы - уже в ней.  \n\nАренда игры - в чате 📩 @ArenaPSGMadmin",
-      "image_url": "https://static.tildacdn.com/stor3864-6230-4334-b161-323731303163/21164490.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor3864-6230-4334-b161-323731303163/21164490.jpg",
-        "https://static.tildacdn.com/stor3261-3730-4164-b962-323230623531/18679037.jpg",
-        "https://static.tildacdn.com/stor6666-3261-4638-a362-343938316330/97274062.jpg",
-        "https://static.tildacdn.com/stor3432-3133-4430-a162-656266323630/72596480.jpg",
-        "https://static.tildacdn.com/stor6239-3135-4664-b433-306633613462/50135393.jpg"
-      ],
-      "release_date": "",
-      "publisher": "",
-      "platforms": "",
-      "voice": "",
-      "text_translation": "",
-      "rating": null,
-      "store_url": "",
-      "tilda_uid": "374428121232",
-      "sku": "",
-      "external_id": "ZxU8DuZ0TJ2fl2lV9C5V",
-      "url": "http://arenapsgm.ru/gamescatalog/tproduct/374428121232-diablo-4-vessel-of-hatred-ps4ps5",
-      "published_at": "2026-10-15T02:01:54Z",
-      "prices": {
-        "p2": {
-          "7": 899,
-          "14": 1690,
-          "21": 1990,
-          "28": 2390
-        },
-        "p3": {
-          "7": 999,
-          "14": 1790,
-          "21": 2090,
-          "28": 2490
-        }
-      },
-      "prices_p2": {
-        "7": 899,
-        "14": 1690,
-        "21": 1990,
-        "28": 2390
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Диаболо 4 дарит новую тьму – класс наследника духов растёт с каждым боем.  \nНовые подземелья, враги и усилённые герои - мир становится опаснее и глубже."
     }
   ]
 }
