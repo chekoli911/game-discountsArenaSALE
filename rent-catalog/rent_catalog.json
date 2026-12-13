@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-13T15:50:08Z",
-  "generated_at": "2026-12-13T16:10:35Z",
-  "count": 11699,
+  "catalog_id": "2026-12-13T21:30:25Z",
+  "generated_at": "2026-12-13T21:41:57Z",
+  "count": 11702,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-13T15:52:27Z",
+      "catalog_added_at": "2026-12-13T21:34:54Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-13T15:52:27Z",
+      "catalog_added_at": "2026-12-13T21:34:54Z",
       "rent_days": [
         1,
         7,
@@ -3605,6 +3605,209 @@
       "seo_descr": "Аренда Silver Palace PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-11T04:18:46Z"
+    },
+    {
+      "id": "super-night-riders-seasons",
+      "slug": "super-night-riders-seasons",
+      "sku": "rent-super-night-riders-seasons",
+      "title": "Super Night Riders Seasons PS4",
+      "platform": "PS4",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Гонки, Аркада",
+      "categories": [],
+      "publisher": "miyu.works",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "13.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/469dfdd7a5a5c98c51ccf16a29f3a9c1309d864dfd9c870a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2913/7de2f264c7cf8ca498d4263e0bb9495886aaff15f8b5b128.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2913/fc83c02baa57f76cbba147c4a269a6f70d1f0905e57959de.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2913/712aaa2b3f5f855fbc586fe2d02df2abc49c53c4bf0965a2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2913/2d7a073214eb36283d537d0f3f37a60de84bab9db3c93a1e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2913/ab18fc5c4cd407d191edd682c73c76a763f9803883e0e362.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2913/a436468d9d6f650cda5ae707d127725451da0f4f8c10c8b1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2913/0b8aa283469e3aa48e20422ec8cd1f0aa986f92b60d5456f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2913/b20d138a185fe3217f8b2ccf99de9f1f27797a420da2d472.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020966",
+      "description": "Вечерняя поездка на мотоцикле в новом сезоне Super Night Riders уже доступна на PS4! Это свежая глава любимой серии, где снова не хватает времени и хочется покорить новые трассы.\n\nПодобери идеальную пару: селфайдер или байк-кросс. Включи музыку из легендарного саундтрека и выежай на скорости - в этом сезоне уже ждут свежие локации и куча новых приключений.",
+      "seo_title": "Super Night Riders Seasons PS4 аренда игры",
+      "seo_descr": "Аренда Super Night Riders Seasons PS4 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-13T21:29:57Z"
+    },
+    {
+      "id": "slotline-slot-car-incremental",
+      "slug": "slotline-slot-car-incremental",
+      "sku": "rent-slotline-slot-car-incremental",
+      "title": "Slotline: Slot Car Incremental PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Гонки",
+      "categories": [],
+      "publisher": "Booster Box Ltd",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "13.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0512/39a80e8c65b26409ee0af689dd81fd7a6e6edea56f579d66.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0514/f707cd005a5cd605c461af105b21676462e050ad1d089791.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0514/7c316a2f372830f5d856b071116668ccb6b5e3663aa3b04f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0514/8ec63e5dd5648740b361ad517fb762ddb1a9108943bd211b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0514/4ede8e6d88c61f606a477aaabce0b60c06e5a1380e2458de.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0514/5d970c700f341e0f0619b0584cc2febe2c598439b933d4bb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0514/ccc06a5646ac097cd70cad94c69ed2e47ccbeadbd8fd3e85.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0514/bece1554f82166a2106c10f38ac1a2ce18a397b662b00160.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021422",
+      "description": "Наконец-то можно было бы поиграть в настоящие гонки на шпильках, но вместо этого нас ждет крошечная гоночная трасса, где все измерения сжаты в одну линию. Суть игры проста: запускаешь машинку и пытаешься добраться до финиша как можно быстрее.\n\nГлавная фишка тут - это не скорость самого автомобиля, а его маленькая длина. Чем короче машина, тем меньше она занимает на дороге и тем быстрее ты сможешь проехать, но при этом тебе придется тратиться на более дорогие модели, чтобы они работали исправно.\n\nНастоящее удовольствие приходит, когда ты наконец-то покупаешь идеальную гоночную машинку нужного размера. Тогда трасса превращается в настоящий ринг с препятствиями, где нужно не просто ехать быстро, а мастерски маневрировать и уворачиваться от всяких преград.",
+      "seo_title": "Slotline: Slot Car Incremental PS5 аренда игры",
+      "seo_descr": "Аренда Slotline: Slot Car Incremental PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-13T21:29:26Z"
+    },
+    {
+      "id": "christmas-inc",
+      "slug": "christmas-inc",
+      "sku": "rent-christmas-inc",
+      "title": "Christmas Inc PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Казуальная, Казуальная, Brain Training",
+      "categories": [],
+      "publisher": "Take IT Studio! Sp. z o.o.",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "13.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2414/957ed133dd12e47fcb244adaa34944971d56dcab65a6e6c8.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2608/a3c6c469c6bb404209eb6885b6803dd70680b9f3ae6e34e1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2608/f03e466f0f8e8420fab3c2bf06bb1ae7fb26e0ba6cb8761c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2608/a921d9d84adbec627487d2909f7ffab7562fe6cf98b3d985.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2608/2bfae8febd1533029bec9c6ac4414632f1310ae9c4571ff0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2608/a29b8e6eed461353e36af84ed018b5b1ee1b9a7041430a0f.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021559",
+      "description": "Хочешь создать уютную атмосферу рождественских праздников прямо в своей гостиной? Christmas Inc на PlayStation 5 приглашает к столпу волшебства и семейного тепла, которое невозможно выдумать нереально.\n\nСюжетная линия захватывает с первых минут, предлагая уникальный опыт взаимодействия с персонажами, которые будут держать вас в напряжении. Это не просто игра про праздник - это настоящая история о преданности, любви и том, как важно быть вместе даже когда мир кажется другим.\n\nПогрузитесь в атмосферу старины, слушайте трепетные рассказы и наслаждайтесь моментами чистого волшебства. Christmas Inc - это уникальная возможность почувствовать дух праздника без лишних сложностей и с душой.",
+      "seo_title": "Christmas Inc PS5 аренда игры",
+      "seo_descr": "Аренда Christmas Inc PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-13T21:28:54Z"
     },
     {
       "id": "quanmedia-minigames-party-collection",
