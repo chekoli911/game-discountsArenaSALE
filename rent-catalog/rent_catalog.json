@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-14T09:18:13Z",
-  "generated_at": "2026-12-14T09:37:48Z",
-  "count": 11702,
+  "catalog_id": "2026-12-14T16:46:47Z",
+  "generated_at": "2026-12-14T16:52:42Z",
+  "count": 11704,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-14T09:22:41Z",
+      "catalog_added_at": "2026-12-14T16:48:09Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-14T09:22:41Z",
+      "catalog_added_at": "2026-12-14T16:48:09Z",
       "rent_days": [
         1,
         7,
@@ -3540,6 +3540,74 @@
       "catalog_added_at": "2026-12-09T22:30:08Z"
     },
     {
+      "id": "titanic-escape-simulator",
+      "slug": "titanic-escape-simulator",
+      "sku": "rent-titanic-escape-simulator",
+      "title": "Titanic Escape Simulator PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение, Ролевая игра, Симулятор",
+      "categories": [],
+      "publisher": "Axyos Games Entertainment LLC",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 3.0,
+      "release_date": "14.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1818/a6ff5f74d511851d748c723a362934ac568a33091f4e3f7b.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0613/d35cdfaff4c1592a30ccd3b1e3e1c0998d39c409446e0179.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0613/9796794cb3a266fd179ad186707e78a5c56e75781c0b07d9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0613/4fe659fb5f6a09a50cf5be905c19c5d9783b78b88a9248b1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0613/0e1d725fce9f17ddf2457005d9bc79b032c0e16af490047d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0613/27ecf44e7dc4a90b1f957c3fe68a8e0efc30c838463c46c0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0613/3196bc14689008d7f6d2050a10541789cb09b01f87266fe7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0613/3f2adea7aa425ae8ec0d9c548ab058fbcad99913aaa2ee98.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020828",
+      "description": "Всем привет! Если вы ещё не видели эту игру - срочно скачайте «Титаник» на PlayStation 5, там же и другие крутые проекты из этой серии.\n\nЭто уникальная симуляция с открытым миром, где нужно пережить катастрофический рейс лайнера и спастись в ледяной воде. Включите звук - атмосфера ужаса и драмы будет по-настоящему погружать.",
+      "seo_title": "Titanic Escape Simulator PS5 аренда игры",
+      "seo_descr": "Аренда Titanic Escape Simulator PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-14T16:52:31Z"
+    },
+    {
       "id": "stardust-wish-of-witch",
       "slug": "stardust-wish-of-witch",
       "sku": "rent-stardust-wish-of-witch",
@@ -3606,7 +3674,7 @@
       "seo_title": "STARDUST: Wish of Witch PS5 аренда игры",
       "seo_descr": "Аренда STARDUST: Wish of Witch PS5 на PlayStation.",
       "external_id": "",
-      "catalog_added_at": "2026-12-14T09:37:01Z"
+      "catalog_added_at": "2026-12-14T09:17:35Z"
     },
     {
       "id": "silver-palace",
@@ -3740,6 +3808,74 @@
       "seo_descr": "Аренда Shapes to Hell PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-14T03:15:05Z"
+    },
+    {
+      "id": "dome-keeper",
+      "slug": "dome-keeper",
+      "sku": "rent-dome-keeper",
+      "title": "Dome Keeper PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "Raw Fury AB",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "14.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2114/879c6c477909f6c1ad40b6aec954bc6ddfa577895f8962ca.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2114/6b6f25201733deb86692e6c62f2bdfa562df34744108d6b9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2114/a2b77ee1b76ce8a67d7de9d3f6c4b93a3b5a769fb0133bb7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2114/8376ef127f1fc5b3b061f4bcfa865b3a77efedd77c1f66f5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2114/d35b23b8780363cee12bfd256f37afc3729369754db90320.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2114/7adc28e952d2d4c5ee088f04ef9650db2d201608c080df7c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2114/5fa296bae7f899d4780f6dd424ae4963c147c72d0898c858.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/2114/a1ff4c5145b6b51759ca84dcf1e4bb1035e47f58baab37c1.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10017481",
+      "description": "Дом-наблюдатель на PlayStation 5 - это атмосферная головоломка от студии Dendy, где нужно выживать в мире, полностью окружённом водой. Вы играете за жителя гигантского купола, чья главная задача - не дать воде затопить свой дом и при этом найти способ выбраться наружу.\n\nИгра сочетает в себе элементы пазла и хоррора с неожиданными механиками строительства. В процессе вы будете открывать новые зоны купола, собирать ресурсы для улучшения жилья и решать загадки, которые постепенно раскрываются по мере продвижения сюжета.",
+      "seo_title": "Dome Keeper PS5 аренда игры",
+      "seo_descr": "Аренда Dome Keeper PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-14T16:52:31Z"
     },
     {
       "id": "super-night-riders-seasons",
