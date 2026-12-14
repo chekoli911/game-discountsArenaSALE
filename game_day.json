@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T02:05:27Z",
-  "server_time_utc": "2026-12-13T02:05:27Z",
+  "updated_at": "2026-12-14T02:03:32Z",
+  "server_time_utc": "2026-12-14T02:03:32Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-14T02:00:00Z",
-  "expires_at": "2026-12-14T02:00:00Z",
+  "next_rotation_at": "2026-12-15T02:00:00Z",
+  "expires_at": "2026-12-15T02:00:00Z",
   "prices_p2": {
     "7": 100,
     "14": 100,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-14T02:00:00Z"
+    "next_rotation_at": "2026-12-15T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "serious-sam-collection-ps4-ps5",
+      "title": "Serious Sam Collection PS4/PS5",
+      "description": "Погнали спасать мир от инопланетян вместе с легендарным Сэмом Стоуном! Это тот самый взрывной экшен, который просто обязана быть в вашем арсенале. Путешествуйте из руин Древнего Египта на пестрые арены Южной Америки и уничтожайте бесконечные полчища врагов. У вас есть всё: дробовики, лазеры, гранатометы, огромная пушка и тот самый легендарный миниган.\n\nУстали играть в одиночку? Соберите команду до 16 игроков онлайн или покажите друзьям свои силы в локальном кооперативе. Можно зайти в кампанию или попробовать режим выживания на одного - это же просто весело! А потом перекиньте бразды правления и сразитесь с другими игроками в классических режимах «бой на смерть» и его командах.\n\nВ набор Serious Sam Collection вошли все три части HD: The First Encounter, The Second Encounter и 3: BFE. Всё включая дополнения The Legend of the Beast и Jewel of the Nile - настоящий ретро-фестиваль в одном флаконе!",
+      "image_url": "https://static.tildacdn.com/stor6361-6261-4134-a237-376161636638/35936347.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/BAzVYpuTHTrnLHoOgP7ish1K.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/CZEkRIMCJ0dgf13ETCTDbad6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/Or4yD2drYMem62HzfwfK8F32.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/ur5WspdXWYhq643F0B7kals4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/FGPq3NygYReDyHtp1sMCP1ov.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/HWMHUohuh2Hmj6lIKkV58iRQ.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202011/0423/TmcvE2Is0YQUKJI43OToK1k8.jpg"
+      ],
+      "release_date": "17/11/2020",
+      "publisher": "Devolver Digital",
+      "platforms": "PS4",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.4,
+      "store_url": "https://store.playstation.com/en-tr/concept/204506",
+      "tilda_uid": "727101110352",
+      "sku": "",
+      "external_id": "UGJpei37TxRx0147FnbB",
+      "url": "http://arenapsgm.ru/tproduct/727101110352-serious-sam-collection-ps4-ps5",
+      "expires_at": "2026-12-15T02:00:00Z",
+      "published_at": "2026-12-14T02:03:32Z",
+      "prices": {
+        "p2": {
+          "7": 100,
+          "14": 100,
+          "21": 100,
+          "28": 100
+        },
+        "p3": {
+          "7": 200,
+          "14": 200,
+          "21": 200,
+          "28": 200
+        }
+      },
+      "prices_p2": {
+        "7": 100,
+        "14": 100,
+        "21": 100,
+        "28": 100
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Погнали спасать мир от инопланетян вместе с легендарным Сэмом Стоуном! Это тот самый взрывной экшен, который просто обязана быть в вашем арсенале. Путешествуйте из руин Древнего Египта на пестрые арены Южной Америки и уничтожайте бесконечные полчища врагов.\n\nУ вас есть всё: дробовики, лазеры, гранатометы, огромная пушка и тот самый легендарный миниган…"
+    }
+  ],
+  "history": [
     {
       "slug": "star-wars-battlefront-ps4-ps5",
       "title": "Star Wars: Battlefront PS4/PS5",
@@ -50,34 +103,31 @@
       "sku": "",
       "external_id": "ofaVo5COTCFVAAPJpplp",
       "url": "http://arenapsgm.ru/tproduct/715346588352-star-wars-battlefront-ps4-ps5",
-      "expires_at": "2026-12-14T02:00:00Z",
       "published_at": "2026-12-13T02:05:27Z",
       "prices": {
         "p2": {
-          "7": 100,
-          "14": 100,
-          "21": 100,
-          "28": 100
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 200,
-          "14": 200,
-          "21": 200,
-          "28": 200
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 100,
-        "14": 100,
-        "21": 100,
-        "28": 100
+        "7": 250,
+        "14": 400,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "Взрывы бластеров и грохот AT-AT заполнили тундрю планеты Хот. Империальские спидербайки теперь летят по Эндору вместе с повстанцами.\n\nПришло время присоединиться к эпическим битвам звездных войн в новой игре Star Wars Battlefront."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "mad-max-ps4-ps5",
       "title": "Mad Max PS4/PS5",
@@ -2983,56 +3033,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "1989 год. Тебя зовут Генри - ты ушёл от жизни, чтобы жить на вершине горы в Вайоминге.  \n\nТы дозорный, но что-то тревожит: дрожь в мозгу, тишина - и выбор: помочь людям или оставаться в молчании. Игра дня - Firewatch."
-    },
-    {
-      "slug": "shadow-of-the-colossus-ps4-ps5",
-      "title": "Shadow of the Colossus PS4/PS5",
-      "description": "Шедевр возвращается - Shadow of the Colossus на PS4/PS5.  \nПоследний удар в мире, где каждый шаг - как в снах.  \n\n16 гигантских существ ждут тебя в живой, красивой и динамичной реальности.  \nЛазай по их телам, находи уязвимые точки - и держи меч в руках, чтобы разорвать их с одного удара.  \n\nТакую игру ты уже не видел - теперь на консоли нового поколения.  \n\nАренда в нашем канале - просто клик.",
-      "image_url": "https://static.tildacdn.com/stor6632-3138-4863-b537-326531396532/80829676.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/cdn/EP9000/CUSA08809_00/FREE_CONTENThcUzVJS4BMnwucksb9FL/SHADOW%20OF%20THE%20COLOSSUS_01.jpg",
-        "https://image.api.playstation.com/cdn/EP9000/CUSA08809_00/FREE_CONTENThcUzVJS4BMnwucksb9FL/SHADOW OF THE COLOSSUS_01.jpg",
-        "https://image.api.playstation.com/cdn/EP9000/CUSA08809_00/FREE_CONTENTRqOufaIUhjFe6kroxi97/SHADOW%20OF%20THE%20COLOSSUS_02.jpg",
-        "https://image.api.playstation.com/cdn/EP9000/CUSA08809_00/FREE_CONTENTRqOufaIUhjFe6kroxi97/SHADOW OF THE COLOSSUS_02.jpg",
-        "https://image.api.playstation.com/cdn/EP9000/CUSA08809_00/FREE_CONTENTESh9Mve6hRbWk4jcWBvx/SHADOW%20OF%20THE%20COLOSSUS_03.jpg",
-        "https://image.api.playstation.com/cdn/EP9000/CUSA08809_00/FREE_CONTENTESh9Mve6hRbWk4jcWBvx/SHADOW OF THE COLOSSUS_03.jpg",
-        "https://image.api.playstation.com/cdn/EP9000/CUSA08809_00/FREE_CONTENTxP2QbD3I3yYMKenmF6j9/SHADOW%20OF%20THE%20COLOSSUS_04.jpg"
-      ],
-      "release_date": "7/2/2018",
-      "publisher": "Sony Interactive Entertainment",
-      "platforms": "PS4",
-      "voice": "Русский, Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.38,
-      "store_url": "https://store.playstation.com/en-tr/concept/225857",
-      "tilda_uid": "219460845092",
-      "sku": "",
-      "external_id": "a1GYBTgE6KmkgbXvzotp",
-      "url": "http://arenapsgm.ru/tproduct/219460845092-shadow-of-the-colossus-ps4ps5",
-      "published_at": "2026-10-16T02:01:54Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Shadow of the Colossus возвращается - каждый шаг как сон, каждый удар - как финал.  \n16 гигантов, лазь по телам и режь один раз - на PS4/PS5."
     }
   ]
 }
