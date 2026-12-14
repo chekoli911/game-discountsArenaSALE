@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "catalog_id": "20261214T031731Z",
-  "generated_at": "2026-12-14T03:17:33Z",
-  "total_games": 11600,
+  "catalog_id": "20261214T091906Z",
+  "generated_at": "2026-12-14T09:19:07Z",
+  "total_games": 11601,
   "chunk_size": 200,
-  "chunk_count": 58,
+  "chunk_count": 59,
   "chunks": [
     "ps_store_games_chunk_000.json",
     "ps_store_games_chunk_001.json",
@@ -63,7 +63,8 @@
     "ps_store_games_chunk_054.json",
     "ps_store_games_chunk_055.json",
     "ps_store_games_chunk_056.json",
-    "ps_store_games_chunk_057.json"
+    "ps_store_games_chunk_057.json",
+    "ps_store_games_chunk_058.json"
   ],
   "search_index": "ps_store_games_search.json",
   "legacy_monolith": "ps_store_games.json"
