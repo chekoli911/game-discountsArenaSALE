@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-14T02:03:32Z",
-  "server_time_utc": "2026-12-14T02:03:32Z",
+  "updated_at": "2026-12-14T10:41:09Z",
+  "server_time_utc": "2026-12-14T10:41:09Z",
   "page_url": "https://arenapsgm.ru/allgames",
   "next_rotation_at": "2026-12-15T02:00:00Z",
   "expires_at": "2026-12-15T02:00:00Z",
   "prices_p2": {
-    "7": 100,
-    "14": 100,
-    "21": 100,
-    "28": 100
+    "7": 200,
+    "14": 300,
+    "21": 400,
+    "28": 500
   },
   "p3_extra": 100,
   "settings": {
     "prices_p2": {
-      "7": 100,
-      "14": 100,
-      "21": 100,
-      "28": 100
+      "7": 200,
+      "14": 300,
+      "21": 400,
+      "28": 500
     },
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
@@ -25,6 +25,59 @@
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "robocop-rogue-city-unfinished-business-ps5-navsegda",
+      "title": "RoboCop: Rogue City - Unfinished Business PS5 НАВСЕГДА",
+      "description": "Вот текст поста:\n\n❗️ НАВСЕГДА возвращают RoboCop в Детройт, чтобы завершить незавершенное дело. Это не просто продолжение - это отдельная сюжетная линия после событий Rogue City, где вам придется прорваться на самый верх башни OmniTower и восстановить порядок там, где уже слишком поздно кричать «фриз».\n\nСражайтесь с новым поколением врагов: от летающих дронов до элитных отрядов в бронезащите и даже ботов-катаанов. Каждый этаж крепости полон ловушек, а вооружение RoboCop теперь включает легендарный Auto-9 и новую Cryo Cannon для идеальных добиваний.\n\nЭто отдельная миссия Unfinished Business с собственным сюжетом, новыми врагами и механиками, готовыми погрузить вас в холодное правосудие. Играйте без ограничений на своем основном профиле и завершите историю Робокопа вместе с нами!",
+      "image_url": "https://static.tildacdn.com/stor3935-3962-4138-a132-656137303938/76011173.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1608/c15d0c210e604201891db6a035228900761f1f70fb7ba748.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1608/feda7625a30c81616288afb68b1b914d19c362e9d847a3d1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1608/783569619066db1e09c6c75bb04969c66f98870f1c350fe6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1608/17bd58f58c8230e5354e9e0d7d7865acbfba04c59f865d89.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1608/08aec2966afb7d4a69903f6538f3199d0b3f1552a37f69d6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1608/02965507539ab407f5357ef9feb37a973c4ea5ea093b7b70.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202507/1608/3b3dade48c8d90b6094c9029ffc98a2c324093c1635d5590.jpg"
+      ],
+      "release_date": "17/7/2025",
+      "publisher": "NACON SA",
+      "platforms": "PS5",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.44,
+      "store_url": "https://store.playstation.com/en-tr/concept/10014077",
+      "tilda_uid": "993107654182",
+      "sku": "",
+      "external_id": "rnnKJGyvKeri1hy6sIo6",
+      "url": "http://arenapsgm.ru/p2p3/tproduct/993107654182-robocop-rogue-city-unfinished-business-ps5",
+      "expires_at": "2026-12-15T02:00:00Z",
+      "published_at": "2026-12-14T10:41:09Z",
+      "prices": {
+        "p2": {
+          "7": 200,
+          "14": 300,
+          "21": 400,
+          "28": 500
+        },
+        "p3": {
+          "7": 300,
+          "14": 400,
+          "21": 500,
+          "28": 600
+        }
+      },
+      "prices_p2": {
+        "7": 200,
+        "14": 300,
+        "21": 400,
+        "28": 500
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Вот текст поста:\n\nСожми текст до 2-3 очень коротких предложений для Telegram-поста про игру дня. Итог должен быть примерно в два раза короче обычного анонса.\nСделай 2 коротких абзаца: в первом одно главное предложение, во втором остальные.\nБез HTML, без markdown, без цен и призывов писать админу. Живой тон.\n\nВот текст поста:\n\n❗️ НАВСЕГДА возвращают…"
+    }
+  ],
+  "history": [
     {
       "slug": "serious-sam-collection-ps4-ps5",
       "title": "Serious Sam Collection PS4/PS5",
@@ -50,34 +103,31 @@
       "sku": "",
       "external_id": "UGJpei37TxRx0147FnbB",
       "url": "http://arenapsgm.ru/tproduct/727101110352-serious-sam-collection-ps4-ps5",
-      "expires_at": "2026-12-15T02:00:00Z",
       "published_at": "2026-12-14T02:03:32Z",
       "prices": {
         "p2": {
-          "7": 100,
-          "14": 100,
-          "21": 100,
-          "28": 100
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 200,
-          "14": 200,
-          "21": 200,
-          "28": 200
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 100,
-        "14": 100,
-        "21": 100,
-        "28": 100
+        "7": 250,
+        "14": 400,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "Погнали спасать мир от инопланетян вместе с легендарным Сэмом Стоуном! Это тот самый взрывной экшен, который просто обязана быть в вашем арсенале. Путешествуйте из руин Древнего Египта на пестрые арены Южной Америки и уничтожайте бесконечные полчища врагов.\n\nУ вас есть всё: дробовики, лазеры, гранатометы, огромная пушка и тот самый легендарный миниган…"
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "star-wars-battlefront-ps4-ps5",
       "title": "Star Wars: Battlefront PS4/PS5",
@@ -2983,56 +3033,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "В Cuphead ты играешь за Чашека или Кружека - как в старом кино с джазовой музыкой и мультиками на боссов.  \n\nТеперь в игре Золотая Чаша - новые боссы, навыки, блюда, чтобы Солонкин приготовил кулинарное чудо."
-    },
-    {
-      "slug": "firewatch-ps4-ps5",
-      "title": "Firewatch PS4/PS5",
-      "description": "1989 год. Тебя зовут Генри - и ты ушёл от жизни, чтобы жить на вершине горы в Вайоминге. Дозорный. Наблюдатель. Защищает лес.  \n\nНо однажды что-то не так: дрожь в мозгу, тревога - ты должен выйти из поста и проникнуть в тайну леса. Там нет ответов - только вопросы. И выбор: помогать людям или оставаться в тишине.  \n\nТы ведёшь себя как герой, но не знаешь, кто ты на самом деле. Потому что настоящий страх - это не пожар, а молчание.  \n\nИгра дня: Firewatch - спокойный, глубокий и живой взгляд в синие тени леса.",
-      "image_url": "https://static.tildacdn.com/stor3330-6464-4539-a235-316462323335/27919508.jpg",
-      "screenshots": [
-        "http://poseidon.dl.playstation.net/cdn/EP0144/CUSA04118_00/FREE_CONTENTHWPHPwqtjGsC1sFSxV2KNS_SL/1.jpg",
-        "http://poseidon.dl.playstation.net/cdn/EP0144/CUSA04118_00/FREE_CONTENTHfR8QEOGRe15hyyrFA6CNS_SL/2.jpg",
-        "http://poseidon.dl.playstation.net/cdn/EP0144/CUSA04118_00/FREE_CONTENTBiLVvcEcTMhjOfMQyBzmNS_SL/3.jpg",
-        "http://poseidon.dl.playstation.net/cdn/EP0144/CUSA04118_00/FREE_CONTENTf9epiLoEbFyt7xup8fGaNS_SL/4.jpg",
-        "http://poseidon.dl.playstation.net/cdn/EP0144/CUSA04118_00/FREE_CONTENTbX4SIzoL5Wc4HVYDDtW7NS_SL/5.jpg",
-        "http://poseidon.dl.playstation.net/cdn/EP0144/CUSA04118_00/FREE_CONTENT2yQVhZDUfqAQ67elnELuNS_SL/6.jpg",
-        "http://poseidon.dl.playstation.net/cdn/EP0144/CUSA04118_00/FREE_CONTENTHWKLRKS00WT54pNJiTh9NS_SL/7.jpg"
-      ],
-      "release_date": "9/2/2016",
-      "publisher": "CAMPO SANTO PRODUCTIONS LLC",
-      "platforms": "PS4",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.5,
-      "store_url": "https://store.playstation.com/en-tr/concept/216211",
-      "tilda_uid": "239483445232",
-      "sku": "",
-      "external_id": "Es2NIkeSrNu4MoyPYRUs",
-      "url": "http://arenapsgm.ru/tproduct/239483445232-firewatch-ps4ps5",
-      "published_at": "2026-10-17T02:02:00Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "1989 год. Тебя зовут Генри - ты ушёл от жизни, чтобы жить на вершине горы в Вайоминге.  \n\nТы дозорный, но что-то тревожит: дрожь в мозгу, тишина - и выбор: помочь людям или оставаться в молчании. Игра дня - Firewatch."
     }
   ]
 }
