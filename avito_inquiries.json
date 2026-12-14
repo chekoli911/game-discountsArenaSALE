@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T06:39:03+03:00",
-  "updated_at_msk": "14.12.2026 06:39",
+  "updated_at": "2026-12-14T07:39:12+03:00",
+  "updated_at_msk": "14.12.2026 07:39",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3835,
+  "total": 3836,
   "unique_games": 1225,
   "in_demand": 281,
   "one_off": 745,
@@ -11807,19 +11807,19 @@
       "title": "Gothic 3 Classic PS5",
       "item_id": "8411326200",
       "url": "https://avito.ru",
-      "count": 28,
+      "count": 29,
       "demand": "high",
-      "avg_price": 291,
+      "avg_price": 290,
       "min_price": 257,
       "max_price": 497,
       "last_price": 257,
       "prices": [
         257,
+        497,
+        497,
+        497,
+        497,
         257,
-        497,
-        497,
-        497,
-        497,
         257,
         257,
         257,
@@ -12032,7 +12032,7 @@
         28,
         28,
         28,
-        28
+        29
       ],
       "hourly": [
         0,
@@ -12231,7 +12231,7 @@
         0,
         0,
         0,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -12433,7 +12433,7 @@
         257
       ],
       "first_at": "2026-11-24T20:48:43+03:00",
-      "last_at": "2026-12-09T02:20:43+03:00"
+      "last_at": "2026-12-14T06:41:10+03:00"
     },
     {
       "id": "onimusha-wots-deluxe-edition-ps5",
@@ -754469,6 +754469,12 @@
   ],
   "recent": [
     {
+      "title": "Gothic 3 Classic PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-14T06:41:10+03:00"
+    },
+    {
       "title": "Mount & Blade: Warband PS4",
       "price": 257,
       "price_string": "257 ₽",
@@ -754701,12 +754707,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-13T10:04:16+03:00"
-    },
-    {
-      "title": "Epic Roller Coasters PS5",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-13T09:38:05+03:00"
     }
   ]
 }
