@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-15T04:46:56Z",
-  "generated_at": "2026-12-15T04:50:04Z",
-  "count": 11711,
+  "catalog_id": "2026-12-15T10:35:33Z",
+  "generated_at": "2026-12-15T10:45:42Z",
+  "count": 11713,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-15T04:48:42Z",
+      "catalog_added_at": "2026-12-15T10:37:00Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-15T04:48:42Z",
+      "catalog_added_at": "2026-12-15T10:37:00Z",
       "rent_days": [
         1,
         7,
@@ -3588,8 +3588,8 @@
       "text_translation": "Русский, Английский",
       "rating": 5.0,
       "release_date": "15.12.2026",
-      "is_preorder": true,
-      "is_new": false,
+      "is_preorder": false,
+      "is_new": true,
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/963d7dfc7c97e8e0139b46820eb9d99045fbeba3382d9404.png",
       "screenshots": [
         "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/c615110f24189951cae60390f3dc0c8c60e875f9decf3076.jpg",
@@ -3877,6 +3877,144 @@
       "seo_descr": "Аренда Shapes to Hell PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-14T03:15:05Z"
+    },
+    {
+      "id": "shadow-gangs-zero",
+      "slug": "shadow-gangs-zero",
+      "sku": "rent-shadow-gangs-zero",
+      "title": "Shadow Gangs Zero PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Аркада, Экшен",
+      "categories": [],
+      "publisher": "JKM CORP LTD",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 4.0,
+      "release_date": "14.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2622/e96a7c24f53b8f3c500dcaa1d4b4d121994c375781b6d3e1.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2623/c90e0244ab9faed8e925e4e9bc7bf737698482a05769765f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2623/37472368367e9e2c6859ae580616a919ae44f09fc98d47ba.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2623/00f2b28fa44a06ecee370aa75c22b00f041d53cca9372040.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2623/d57f315b9c0f55eede37061a1a08c85ac5290625000c0ad3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2623/64d2870b0b79a8b01b01f51f756daf49804e1c86c66fd5cd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2623/882d32d2ec4365e8c3314adac2573aa172461db35b33a42a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2623/26eb175c0d573f8286bbef2ca5c9efd13335e212922ff378.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2623/25cd5234bf918126339d0c308dbb254c24d6b438ac499900.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021822",
+      "description": "Взрывная новинка от Naughty Dog уже доступна для аренды на PlayStation 5! Shadow Gangs Zero - это динамичное экшн-приключение с открытым миром, где ты сможешь выжить в опасном мегаполисе под жуткими дождями.\n\nИстория разворачивается вокруг двух бандитов: одного из них ты играешь как Алекс, а второго - как Эдди. Управляй ими одновременно, выполняя миссии и сбивая с толку полицию в этом хаотичном городе.",
+      "seo_title": "Shadow Gangs Zero PS5 аренда игры",
+      "seo_descr": "Аренда Shadow Gangs Zero PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-15T10:45:09Z"
+    },
+    {
+      "id": "rock-paper-rumble",
+      "slug": "rock-paper-rumble",
+      "sku": "rent-rock-paper-rumble",
+      "title": "Rock, Paper, Rumble PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Стратегия",
+      "categories": [],
+      "publisher": "A-Z COMPUTERS",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 3.5,
+      "release_date": "14.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1822/21cec906b308e34f5266fbf409f983220b103c02b6e65f59.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/8cf48c593820866aa1b7e2fc611d2b3a5aa037c7d634956e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/82b755eca5e603c2547d664a13d1191dbf904ea0fb753cc7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/a3589a3f44eb2f2cb9dc0d3e27e500d71013c500950b3e2c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/a4c71064774d1aac6d698accd9c109f76f1d5ed9e7a42df4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/16eccad65c8d47a5f4c2f47ca3c40859fedb1fda71f79f64.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0316/a144dbc7329a5b4336c222e2d4b4a23cd16453f169a64434.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1823/9a1ef7bfa7c2329f31a12f7d243bd3c64f729a48a540bad7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1823/67c0b1df4997c03fa0158223e45b08a3352e856b574d127c.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021300",
+      "description": "Rock, Paper, Rumble на PlayStation 5 - это хитовый трип-хоп боевик с видом сверху и уникальной системой атак.\n\nВместо привычных ударов здесь вы будете бросать ледяные кубики, переплести бумажные ленты или использовать магию огненных шаров. Каждый тип атаки имеет свои плюсы и минусы, что делает бой настоящим тактическим тестом на скорость и смекалку.\n\nИгра динамичная, веселая и невероятно залипательная, идеально подходящая для дуэлей с друзьями на одной консоли.",
+      "seo_title": "Rock, Paper, Rumble PS5 аренда игры",
+      "seo_descr": "Аренда Rock, Paper, Rumble PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-15T10:45:09Z"
     },
     {
       "id": "moon-garden-first-light",
