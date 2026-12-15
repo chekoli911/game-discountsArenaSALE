@@ -1,10 +1,10 @@
 {
-  "version": 1797298528,
-  "catalog_id": "2026-12-14T20:26:23Z",
-  "generated_at": "2026-12-15T01:35:26Z",
-  "count": 11482,
+  "version": 1797300221,
+  "catalog_id": "2026-12-15T01:49:44Z",
+  "generated_at": "2026-12-15T02:03:39Z",
+  "count": 11704,
   "chunk_size": 100,
-  "chunk_count": 115,
+  "chunk_count": 118,
   "chunks": [
     "rent_catalog_chunk_000.json",
     "rent_catalog_chunk_001.json",
@@ -120,7 +120,10 @@
     "rent_catalog_chunk_111.json",
     "rent_catalog_chunk_112.json",
     "rent_catalog_chunk_113.json",
-    "rent_catalog_chunk_114.json"
+    "rent_catalog_chunk_114.json",
+    "rent_catalog_chunk_115.json",
+    "rent_catalog_chunk_116.json",
+    "rent_catalog_chunk_117.json"
   ],
   "full_catalog": "catalog/rent_catalog.json",
   "search_index": "rent_catalog_search.json",
