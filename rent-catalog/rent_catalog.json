@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-15T01:49:44Z",
-  "generated_at": "2026-12-15T02:21:15Z",
-  "count": 11704,
+  "catalog_id": "2026-12-15T03:17:48Z",
+  "generated_at": "2026-12-15T03:20:20Z",
+  "count": 11710,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-15T01:55:56Z",
+      "catalog_added_at": "2026-12-15T03:19:19Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-15T01:55:56Z",
+      "catalog_added_at": "2026-12-15T03:19:19Z",
       "rent_days": [
         1,
         7,
@@ -3810,6 +3810,208 @@
       "catalog_added_at": "2026-12-14T03:15:05Z"
     },
     {
+      "id": "moon-garden-first-light",
+      "slug": "moon-garden-first-light",
+      "sku": "rent-moon-garden-first-light",
+      "title": "Moon Garden: First Light PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "FMV Interactive Studio LLC",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "14.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1321/3e3873390fba5538b7a15cef144a00e3dcb4c19d37a2e6da.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0710/356c02878cb0eb76596ff32ff11374787d6943c9de40a6e1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0710/e2379e34bfaeeaa591f81cceac83db23c3ae5aaad250b21c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0710/93fa7ec28bf7fa8885f22b4a880f51981fbe87d53e58a8e6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0710/180c3b8db730f1739919f9c13237cf51fd06050af322b27a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0710/b1354451f3ccbea54ccc2779222979fcdf8f6db367dbc612.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0710/fd3af43e8f2d85a1c424ee5241e1f34614e23517bb6ed486.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0710/bd3a9ead5d163a23d19aa96314a0c3a8c6d5c2c0964f660a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0710/65aa8c58917683e30156812c056f48a79e73fbfa7ac00a66.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021204",
+      "description": "В Moon Garden вам предстоит принять участие в захватывающем исследовании планетарной системы, где красота природы переплетается с таинственной магической силой.\n\nИгрок играет роль одного из древних божеств - охотника за луной, которому предстоит собрать уникальную коллекцию из множества лунных цветов и растений. Это поможет восстановить его славу и вернуть утраченную силу.\n\nОсобенно привлекательно то, что в игре нет ни оружия, ни магии в привычном понимании. Вся сила находится внутри каждого игрока, а атмосфера требует от вас сосредоточенности и чистого сердца, чтобы чувствовать пульс вселенной.",
+      "seo_title": "Moon Garden: First Light PS5 аренда игры",
+      "seo_descr": "Аренда Moon Garden: First Light PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-15T03:17:35Z"
+    },
+    {
+      "id": "mille-feuille-stolen-harvest",
+      "slug": "mille-feuille-stolen-harvest",
+      "sku": "rent-mille-feuille-stolen-harvest",
+      "title": "Mille-Feuille Stolen Harvest PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Ролевая игра",
+      "categories": [],
+      "publisher": "Leonardo Prado Cosenza trading as Synnergy Circle Games",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "14.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0521/370c4ad8e1997aa5dab8bbdb7a36eb11c93210c131f8d40c.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0521/29d40db2281e9e7bf64c648c56b45dab89b8e9216d4c78cd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0521/e3887b13ed347f230216c30f03056114cf6b72cf34a634e4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0521/b9a883c7ace08b438c3d455595a4bf2d7f4c79db78794cc7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0521/0a38957d586c9e8e51024bcf8e8787b4f1cdfa6ad56ece67.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0521/88fa46482f5c6198d5708c972a6d87a560129d6374b81267.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021598",
+      "description": "Вот и она - долгожданная Милле-Фёй, но в новом, очень необычном guise. Стейджеры не просто собирают пирожки из конфетти, они воруют урожай! Задача проста: собери как можно больше пирогов, чтобы выбиться в лидеры и похвастаться своим высоким рейтингом.\n\nГлавная фишка игры - динамичный ритм. Сложные танцы с конфетти, ловкие комбинации из трех предметов и бесконечные бонусы, которые реально работают. Игра веселая, цветная и очень залипательная - идеально для разминки перед важным дедлайном или просто чтобы подвесить время.\n\nЕсли ты любишь ритмичные танцы, яркие цвета и не боишься собирать пирожки с невероятной скоростью - то это точно твой случай.",
+      "seo_title": "Mille-Feuille Stolen Harvest PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Mille-Feuille Stolen Harvest PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-15T03:17:25Z"
+    },
+    {
+      "id": "hubert",
+      "slug": "hubert",
+      "sku": "rent-hubert",
+      "title": "Hubert PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "Brocap Studio s.r.o.",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "14.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/c40cd23502dbf50a1945f173ff39650c481a6412634c4725.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/de56f8e0609a6ec6cc76d37f7838efed006dd9c2dc04304a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/40e3e9d123859f8d578f0a315d254a741a3f479e460db6d1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/9ce5ca13d91610b8b7cf836e5929377b75dbf88a214b0bb0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/45ee04ecd1c2088f1bcef0a865cca756b74513773eecbc05.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/35141e2df4bfd93cface474f6402dfcc96446816a8fc42f3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/e740ffe58e26a06a1825eb180aa3ae233472a4a925619175.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10015249",
+      "description": "Хотите поиграть в одну из самых ожидаемых симуляций гонок на PlayStation 5? Hubert ждет вас!\n\nВ этой игре вы управляете легендарным гонщиком, который прошел путь от новичка до главного победителя в сериале «Гонки Хьюберта». Но главное - это не просто сюжет. Здесь можно по-настоящему почувствовать драйв за рулем реальных автомобилей эпохи 1980-х и 90-х годов.\n\nОщутите шуршание резины, слышите звук мотора и живите историю легендарного Хьюберта прямо у себя дома на консоли.",
+      "seo_title": "Hubert PS5 аренда игры",
+      "seo_descr": "Аренда Hubert PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-15T03:16:44Z"
+    },
+    {
       "id": "dome-keeper",
       "slug": "dome-keeper",
       "sku": "rent-dome-keeper",
@@ -3876,6 +4078,208 @@
       "seo_descr": "Аренда Dome Keeper PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-14T16:52:31Z"
+    },
+    {
+      "id": "christmas-toys-restoration",
+      "slug": "christmas-toys-restoration",
+      "sku": "rent-christmas-toys-restoration",
+      "title": "Christmas Toys Restoration PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Казуальная, Казуальная, Симулятор",
+      "categories": [],
+      "publisher": "Take IT Studio! Sp. z o.o.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "14.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2508/0fd1abb0bc61be3b2702210f4118365f6d7faf6c43c7c316.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2607/320f12dff84f5d99c8f4f519cfc33c0df12cc5db25943fcd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2607/07a8a07c35d91ad991efb03d7a5ef2fbdff8aa524ffc5902.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2607/bb8d07b5641bcab4e07a3a56957562f47c40fd353ec3df77.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2607/121b958448af98ea7f96b70ca5c82f0b2a7c5404a3fc8f6b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2607/e03cba0e777a1ed342cf2f2861eede568327bdf1445479e0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2607/f12b3ea81ef8177856d77c7efd9e0c4d53d77e607908d6eb.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021781",
+      "description": "Вот крутая классика в одном коробке на PS5.\n\nНужно собрать гусеницу из кучи разных деталей и раскрасить её под ёлочку, чтобы она не дрогнула от мороза. А ещё предстоит найти все потерявшиеся игрушки по всей стране перед самой Рождеством, пока они не разлетелись на весь свет!\n\nЭто классическая головоломка с кучей скрытых предметов и пазлов-переплетов. Не давай себе провалиться в тупик - это может стоить целых три дня ожидания доставки из соседнего штата!",
+      "seo_title": "Christmas Toys Restoration PS5 аренда игры",
+      "seo_descr": "Аренда Christmas Toys Restoration PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-15T03:16:30Z"
+    },
+    {
+      "id": "chess-pills",
+      "slug": "chess-pills",
+      "sku": "rent-chess-pills",
+      "title": "Chess Pills PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "Cavylabs, LLC",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "14.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0523/828da0c44f7ee5c8e49d9e054e9028b6070928f529b2e106.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0600/b9c45f564bad7e4c7c741d34c4119ead9627c73f0cc44f5a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0600/9a8d6ae68c66c1aa5a37cdb1db15d57ce1a87808f53b4925.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0600/fb2b31e8bba288d723a83e06bbd8c531a4bee498578014f9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0600/73e9d2d7fa16ea9bdd0dfb1a3903b3d512a8ded798e4edcc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0600/b06950a0629ce27a101760064c76dc8e20cb76885c749ee1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0600/311cf12e8e350dc1217bc6898bfc5fb480d05d535b18b78b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0600/f9e4fd9365cf624684b074937e727416be24ca462c698b30.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019063",
+      "description": "Вот она - настоящая классика с современным дизайном! Chess Pills на PlayStation 5 - это не просто шахматы, а стильная игра от польских разработчиков, где каждая фигура имеет свою уникальную персонифицированную историю.\n\nЗабудьте о скучных таблицах. Здесь всё очень визуально: персонажи, анимации и атмосфера создают по-настоящему погружающий опыт, где каждый ход ощущается как сюжетное развитие истории.\n\nА главное - игра полностью совместима с контроллерами PlayStation 5, что делает её удобной и для новичков, и для профи.",
+      "seo_title": "Chess Pills PS5 аренда игры",
+      "seo_descr": "Аренда Chess Pills PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-15T03:17:15Z"
+    },
+    {
+      "id": "captain-puff-survivors",
+      "slug": "captain-puff-survivors",
+      "sku": "rent-captain-puff-survivors",
+      "title": "Captain Puff Survivors PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен, Ролевая игра",
+      "categories": [],
+      "publisher": "Valdir de Freitas Vicente trading as MVCAO Studios",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "14.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0107/361cabe55a72e27971023004e1c849bc7f6f6777e31d32d2.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/b8e266490e6e0b79a932694167f6ce146a8e59a0f6640275.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/165b7dd73551919b72aa1560a173b618eac860ac1071aa85.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/196aebd094622d67bd1fcf0473354cf4b0c160dbac35c225.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/b2537d9fc3cbbb483b608f42807ae075075678951c8798b8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/9dd0c70284a7ab8a52acba430ace85912c2dfd6d2245bfc5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/ab9db95e03cd68efaf02d69a65de18d554a4a7ebc2df42b2.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021867",
+      "description": "Представьте: вы - пухлый мультяшный персонаж, чья главная цель - выжить в этом безумном мире. Капитан Пффф и его команда должны бежать от прожорливых хищников, которые хотят съесть их на обед.\n\nЭто динамичный экшен-платформер с отличным чувством юмора. Каждое решение играет: уворачиваться от когтей или рисковать и набраться жирка - выбор всегда за вами.\n\nПодключите джойстик для полного погружения в веселые дуэли с голодными врагами и соберите достаточно еды, чтобы выжить до конца игры.",
+      "seo_title": "Captain Puff Survivors PS5 аренда игры",
+      "seo_descr": "Аренда Captain Puff Survivors PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-15T03:16:57Z"
     },
     {
       "id": "super-night-riders-seasons",
