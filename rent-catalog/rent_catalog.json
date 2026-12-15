@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-15T10:35:33Z",
-  "generated_at": "2026-12-15T10:45:42Z",
-  "count": 11713,
+  "catalog_id": "2026-12-15T16:35:23Z",
+  "generated_at": "2026-12-15T16:45:13Z",
+  "count": 11714,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-15T10:37:00Z",
+      "catalog_added_at": "2026-12-15T16:36:36Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-15T10:37:00Z",
+      "catalog_added_at": "2026-12-15T16:36:36Z",
       "rent_days": [
         1,
         7,
@@ -3609,6 +3609,66 @@
       "catalog_added_at": "2026-12-15T04:49:53Z"
     },
     {
+      "id": "flatout-4-total-insanity-vr",
+      "slug": "flatout-4-total-insanity-vr",
+      "sku": "rent-flatout-4-total-insanity-vr",
+      "title": "FlatOut 4: Total Insanity VR PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Гонки, Экшен",
+      "categories": [],
+      "publisher": "Impact Reality, INC.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 4.98,
+      "release_date": "15.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0319/a3ef12c7478edce852110ad6bf9c6b4465020dea581ed063.png",
+      "screenshots": [],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019969",
+      "description": "Представь себе настоящую гоночную безумницу в виртуальной реальности! FlatOut 4: Total Insanity - это не просто симулятор, а полный сюрреализм на PlayStation 5. Здесь нет никаких физических ограничений, только скорость, хаос и абсолютное удовольствие от управления.\n\nТы сможешь погрузиться в этот ад уже прямо в VR-шлеме, ощущая каждый удар колес и каждую резкую поворотку как бы на собственном авто. Игра предлагает невероятные возможности для креатива: разрушай трассы, меняй машины на лету и просто наслаждайся безумной физикой столкновений в высоком разрешении 4K.\n\nЭто идеальная разрядка после тяжелого дня - захватывающий, динамичный и бесконечный драйв только для тех, кто любит скорость больше всего на свете.",
+      "seo_title": "FlatOut 4: Total Insanity VR PS5 аренда игры",
+      "seo_descr": "Аренда FlatOut 4: Total Insanity VR PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-15T16:44:39Z"
+    },
+    {
       "id": "titanic-escape-simulator",
       "slug": "titanic-escape-simulator",
       "sku": "rent-titanic-escape-simulator",
@@ -3945,7 +4005,7 @@
       "seo_title": "Shadow Gangs Zero PS5 аренда игры",
       "seo_descr": "Аренда Shadow Gangs Zero PS5 на PlayStation.",
       "external_id": "",
-      "catalog_added_at": "2026-12-15T10:45:09Z"
+      "catalog_added_at": "2026-12-15T10:35:17Z"
     },
     {
       "id": "rock-paper-rumble",
@@ -4014,7 +4074,7 @@
       "seo_title": "Rock, Paper, Rumble PS5 аренда игры",
       "seo_descr": "Аренда Rock, Paper, Rumble PS5 на PlayStation.",
       "external_id": "",
-      "catalog_added_at": "2026-12-15T10:45:09Z"
+      "catalog_added_at": "2026-12-15T10:34:58Z"
     },
     {
       "id": "moon-garden-first-light",
