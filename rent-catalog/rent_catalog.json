@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-15T03:34:17Z",
-  "generated_at": "2026-12-15T03:36:35Z",
-  "count": 11710,
+  "catalog_id": "2026-12-15T04:36:08Z",
+  "generated_at": "2026-12-15T04:38:57Z",
+  "count": 11711,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-15T03:35:47Z",
+      "catalog_added_at": "2026-12-15T04:37:35Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-15T03:35:47Z",
+      "catalog_added_at": "2026-12-15T04:37:35Z",
       "rent_days": [
         1,
         7,
@@ -3538,6 +3538,75 @@
       "seo_descr": "Аренда Danganronpa 2x2 Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-09T22:30:08Z"
+    },
+    {
+      "id": "grid-loot",
+      "slug": "grid-loot",
+      "sku": "rent-grid-loot",
+      "title": "Grid & Loot PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Стратегия, Ролевая игра",
+      "categories": [],
+      "publisher": "Cube Games",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "15.12.2026",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/963d7dfc7c97e8e0139b46820eb9d99045fbeba3382d9404.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/c615110f24189951cae60390f3dc0c8c60e875f9decf3076.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/b74a6e9269f7882f94011fda08bbf64f0da1cd02990c4b3d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/46efea1a9119330f8b779d51161e5771e34d7a0b48f2b5ae.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/2a0985da67392367895780448f032f16a79c3c6fb03a1433.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/1fb03167ace82e047b3510e1275a5050e9b1f07ed8851d1c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/0cca2c402b181759f7fa4e319bc747e0881b38afcd334084.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/38ca3b266ecb4bb86d8f87c5e729333265eab62bf1459acb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2215/040d95156083710f28a9372d09ceb44d989c2d59988e336a.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021579",
+      "description": "Grid & Loot на PS5 - это когда классическая стратегия встречается с безумным хаосом. Ты управляешь огромной армией солдат и должен защитить свои позиции от вражеских войск, которые пытаются захватить твою базу в любой момент.\n\nГлавная фишка здесь в луте: солдаты постоянно находят сокровища на территории противника. Эти предметы можно перепродавать другим игрокам или просто потратить на улучшения, чтобы сделать свою армию ещё сильнее перед следующим столкновением.\n\nВ игре есть два режима: одиночная кампания и мультиплеер. В обоих случаях управление огромным количеством юнитов требует чуть-чуть нервов и такта, но именно в этом заключается вся прелесть.",
+      "seo_title": "Grid & Loot PS5 аренда игры",
+      "seo_descr": "Аренда Grid & Loot PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-15T04:35:52Z"
     },
     {
       "id": "titanic-escape-simulator",
