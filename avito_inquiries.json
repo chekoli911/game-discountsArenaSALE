@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T03:33:14+03:00",
-  "updated_at_msk": "15.12.2026 03:33",
+  "updated_at": "2026-12-15T04:33:24+03:00",
+  "updated_at_msk": "15.12.2026 04:33",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3863,
+  "total": 3864,
   "unique_games": 1237,
   "in_demand": 283,
   "one_off": 753,
@@ -4231,7 +4231,7 @@
       "title": "UFC 6 Ultimate Edition PS5",
       "item_id": "8277145222",
       "url": "https://avito.ru",
-      "count": 66,
+      "count": 67,
       "demand": "high",
       "avg_price": 257,
       "min_price": 257,
@@ -4457,7 +4457,7 @@
         62,
         65,
         66,
-        66
+        67
       ],
       "hourly": [
         0,
@@ -4657,7 +4657,7 @@
         3,
         3,
         1,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -4860,7 +4860,7 @@
         257
       ],
       "first_at": "2026-08-18T10:07:46+03:00",
-      "last_at": "2026-12-14T16:23:41+03:00"
+      "last_at": "2026-12-15T04:19:47+03:00"
     },
     {
       "id": "marvel-s-avengers-endgame-edition-ps4-ps5",
@@ -765562,6 +765562,12 @@
   ],
   "recent": [
     {
+      "title": "UFC 6 Ultimate Edition PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-15T04:19:47+03:00"
+    },
+    {
       "title": "Drug Dealer Simulator 2 PS5",
       "price": 257,
       "price_string": "257 ₽",
@@ -765794,12 +765800,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-13T19:52:54+03:00"
-    },
-    {
-      "title": "DreamWorks Trolls Remix Rescue PS4/PS5",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-13T19:30:33+03:00"
     }
   ]
 }
