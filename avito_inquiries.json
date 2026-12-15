@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T14:35:04+03:00",
-  "updated_at_msk": "15.12.2026 14:35",
+  "updated_at": "2026-12-15T15:35:13+03:00",
+  "updated_at_msk": "15.12.2026 15:35",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3867,
+  "total": 3868,
   "unique_games": 1238,
   "in_demand": 283,
   "one_off": 753,
@@ -4231,7 +4231,7 @@
       "title": "UFC 6 Ultimate Edition PS5",
       "item_id": "8277145222",
       "url": "https://avito.ru",
-      "count": 67,
+      "count": 68,
       "demand": "high",
       "avg_price": 257,
       "min_price": 257,
@@ -4457,7 +4457,7 @@
         62,
         65,
         66,
-        67
+        68
       ],
       "hourly": [
         0,
@@ -4657,7 +4657,7 @@
         3,
         3,
         1,
-        1
+        2
       ],
       "price_series": [
         null,
@@ -4860,7 +4860,7 @@
         257
       ],
       "first_at": "2026-08-18T10:07:46+03:00",
-      "last_at": "2026-12-15T04:19:47+03:00"
+      "last_at": "2026-12-15T15:23:32+03:00"
     },
     {
       "id": "marvel-s-avengers-endgame-edition-ps4-ps5",
@@ -766181,6 +766181,12 @@
   ],
   "recent": [
     {
+      "title": "UFC 6 Ultimate Edition PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-15T15:23:32+03:00"
+    },
+    {
       "title": "Scary Hot Dogs PS5",
       "price": 257,
       "price_string": "257 ₽",
@@ -766413,12 +766419,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-13T22:51:28+03:00"
-    },
-    {
-      "title": "Marvel's Avengers Endgame Edition PS4/PS5",
-      "price": 287,
-      "price_string": "287 ₽",
-      "at": "2026-12-13T22:39:31+03:00"
     }
   ]
 }
