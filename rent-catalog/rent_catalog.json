@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-16T22:51:54Z",
-  "generated_at": "2026-12-16T22:55:21Z",
-  "count": 11731,
+  "catalog_id": "2026-12-16T23:20:30Z",
+  "generated_at": "2026-12-16T23:23:26Z",
+  "count": 11733,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-16T22:54:11Z",
+      "catalog_added_at": "2026-12-16T23:22:26Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-16T22:54:11Z",
+      "catalog_added_at": "2026-12-16T23:22:26Z",
       "rent_days": [
         1,
         7,
@@ -438,6 +438,140 @@
       "seo_descr": "Аренда Injustice 3 PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-11T10:16:43Z"
+    },
+    {
+      "id": "mega-man-dual-override-ps4",
+      "slug": "mega-man-dual-override-ps4",
+      "sku": "rent-mega-man-dual-override-ps4",
+      "title": "Mega Man: Dual Override PS4 & PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "CE EUROPE LIMITED",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "22.04.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/d2d2d93fbdd2eb80d6bdef670721952beed51cea5dd8935e.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/8e714f1364f8995e8b2c5a145ad5950a85fdccd065a11a0f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/95434d0a51ec3c46f615d6ce8b8a456e56551ac12cba3746.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/d8950830803dd7b595c8de617b01b4208ae62d18c59980e8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/af691b4f1225082fe2e50dfc6e54eda1b8fd13afc694e5d3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/3f094e794e612ee5a8c03b6dafc6398e772c174d33a0d5dc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/772fc7eff2cb9163d50a8c78d3ee95c5e8166c81cf1b295e.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/UP0102-PPSA35102_00-MMDOSTANDARD0001",
+      "description": "Уже не просто Мегаман, а настоящая командная игра для двоих на PS4 и PS5. Впервые в серии каждый герой ведет себя по-своему: один отлично подходит для ближнего боя, другой - любит держаться подальше и наносить урон издалека.\n\nВ игре появилась новая система суперрежима, позволяющая временному отключению ограничений на силу, а также специальные чипы, которые можно комбинировать для усиления героев. Протомен может даже использовать щит в бою, но тогда ему придется следить за перегревом!\n\nСоздавайте свои уникальные стратегии и сражайтесь вместе с другом против боссов, которых не победите в одиночку.",
+      "seo_title": "Mega Man: Dual Override PS4 & PS5 аренда игры",
+      "seo_descr": "Аренда Mega Man: Dual Override PS4 & PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T23:20:13Z"
+    },
+    {
+      "id": "mega-man-dual-override-deluxe-edition-ps4",
+      "slug": "mega-man-dual-override-deluxe-edition-ps4",
+      "sku": "rent-mega-man-dual-override-deluxe-edition-ps4",
+      "title": "Mega Man: Dual Override Deluxe Edition PS4 & PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "CE EUROPE LIMITED",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "22.04.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1304/8221ff30e5cd9b719d97fad6db7b5e7823943afa0bab358c.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/8e714f1364f8995e8b2c5a145ad5950a85fdccd065a11a0f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/95434d0a51ec3c46f615d6ce8b8a456e56551ac12cba3746.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/d8950830803dd7b595c8de617b01b4208ae62d18c59980e8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/af691b4f1225082fe2e50dfc6e54eda1b8fd13afc694e5d3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/3f094e794e612ee5a8c03b6dafc6398e772c174d33a0d5dc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/772fc7eff2cb9163d50a8c78d3ee95c5e8166c81cf1b295e.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/UP0102-PPSA35102_00-MMDODELUXE000001",
+      "description": "Мегаман и Протомен снова собираются вместе, чтобы восстановить порядок! В этой обновлённой версии они объединяют свои стили боя в эпическом союзе против сильных врагов. Каждый из них уникален: у Мегамана есть культовое оружие «Супермодуль Нео» и способность к двойному прыжку, а Протомен - мощные лезвия диска и быстрая атака «Чёрный удар».\n\nИгра предлагает глубокую стратегию через систему чипов. Они меняют внешность героев (например, костюмы Ролл или докторов Лайта) и дают новые навыки вроде двойного удара, телепортации или лазера-мечей. Всё это можно комбинировать в бесконечном количестве вариантов для создания своего идеального персонажа и прохождения захватывающих уровней с роботами-боссами.\n\nДелюкс-версия включает основную игру вместе с набором эксклюзивных бонусов: чипы действий от легендарного арсенала серии, аранжировки классической фоновой музыки и особые фоны для восьми главных боссов. Это отличный способ получить максимум приключений в одном комплекте!",
+      "seo_title": "Mega Man: Dual Override Deluxe Edition PS4 & PS5 аренда игры",
+      "seo_descr": "Аренда Mega Man: Dual Override Deluxe Edition PS4 & PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T23:19:50Z"
     },
     {
       "id": "injustice-3-premium-edition",
