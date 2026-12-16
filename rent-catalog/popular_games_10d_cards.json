@@ -1,24 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-15",
-  "updated_at": "2026-12-15T03:00:42.942931+03:00",
+  "built_date_msk": "2026-12-16",
+  "updated_at": "2026-12-16T03:00:40.778224+03:00",
   "days": 10,
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "rank": 1,
-      "pct": 25,
-      "title": "Hela: of Mice & Magic PS5",
-      "title_src": "Hela: of Mice & Magic PS5",
-      "slug": "hela-of-mice-magic",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
-      "price_min": 497,
-      "price_day": 497
-    },
-    {
-      "rank": 2,
-      "pct": 23,
+      "pct": 26,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -27,28 +17,18 @@
       "price_day": 874
     },
     {
+      "rank": 2,
+      "pct": 18,
+      "title": "Hela: of Mice & Magic PS5",
+      "title_src": "Hela: of Mice & Magic PS5",
+      "slug": "hela-of-mice-magic",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
+      "price_min": 497,
+      "price_day": 497
+    },
+    {
       "rank": 4,
-      "pct": 8,
-      "title": "The Evil Within 2 PS4",
-      "title_src": "The Evil Within 2 PS4",
-      "slug": "the-evil-within-2",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0100/iLBYSuHyeGG5CVXTkSm4MKTo.png",
-      "price_min": 200,
-      "price_day": 200
-    },
-    {
-      "rank": 5,
-      "pct": 8,
-      "title": "Clive Barker's Hellraiser: Revival PS5",
-      "title_src": "Clive Barkers Hellraiser: Revival PS5",
-      "slug": "clive-barker-s-hellraiser-revival",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
-      "price_min": 390,
-      "price_day": 390
-    },
-    {
-      "rank": 6,
-      "pct": 8,
+      "pct": 9,
       "title": "007 First Light PS5",
       "title_src": "007 First Light PS5",
       "slug": "007-first-light",
@@ -57,8 +37,18 @@
       "price_day": 392
     },
     {
-      "rank": 7,
-      "pct": 8,
+      "rank": 5,
+      "pct": 9,
+      "title": "Onimusha: Way of the Sword PS5",
+      "title_src": "Onimusha: Way of the Sword PS5",
+      "slug": "onimusha-way-of-the-sword",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/79a186e6a055909cfeb66264230ad3d76915587b0269cd0d.png",
+      "price_min": 591,
+      "price_day": 591
+    },
+    {
+      "rank": 6,
+      "pct": 9,
       "title": "REANIMAL: The Prisoner PS5",
       "title_src": "REANIMAL: The Prisoner PS5",
       "slug": "reanimal-the-prisoner",
@@ -67,8 +57,8 @@
       "price_day": 279
     },
     {
-      "rank": 8,
-      "pct": 4,
+      "rank": 7,
+      "pct": 5,
       "title": "Rayman Legends Retold PS5",
       "title_src": "Rayman Legends Retold PS5",
       "slug": "rayman-legends-retold",
@@ -77,14 +67,34 @@
       "price_day": 591
     },
     {
-      "rank": 9,
-      "pct": 4,
+      "rank": 8,
+      "pct": 5,
       "title": "Twin Mirror PS4",
       "title_src": "Twin Mirror PS4/PS5",
       "slug": "twin-mirror",
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/1202/z5tGmstkqZ5YZ8U4DvKNcpbZ.png",
       "price_min": 280,
       "price_day": 280
+    },
+    {
+      "rank": 9,
+      "pct": 5,
+      "title": "The Evil Within 2 PS4",
+      "title_src": "The Evil Within 2 PS4",
+      "slug": "the-evil-within-2",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0100/iLBYSuHyeGG5CVXTkSm4MKTo.png",
+      "price_min": 200,
+      "price_day": 200
+    },
+    {
+      "rank": 10,
+      "pct": 5,
+      "title": "Far Cry New Dawn PS4",
+      "title_src": "Far Cry 5 + New Dawn PS4/PS5",
+      "slug": "far-cry-new-dawn",
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA13885_00/2/i_26f5de10bfd55ff9d0bbbb6f253ef91fa6cb93dad780eb8a2f002aa3f6e9e5a0/i/icon0.png",
+      "price_min": 697,
+      "price_day": 697
     }
   ]
 }
