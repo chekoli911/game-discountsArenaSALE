@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T02:06:03Z",
-  "server_time_utc": "2026-12-15T02:06:03Z",
+  "updated_at": "2026-12-16T02:04:38Z",
+  "server_time_utc": "2026-12-16T02:04:38Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-16T02:00:00Z",
-  "expires_at": "2026-12-16T02:00:00Z",
+  "next_rotation_at": "2026-12-17T02:00:00Z",
+  "expires_at": "2026-12-17T02:00:00Z",
   "prices_p2": {
     "7": 200,
     "14": 300,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-16T02:00:00Z"
+    "next_rotation_at": "2026-12-17T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "mirror-s-edge-catalyst-ps4-ps5",
+      "title": "Mirror's Edge Catalyst PS4/PS5",
+      "description": "Узнайте историю Фейт - бегущей по крышам, сражающейся за свою свободу в Городе Зеркал. Этот кажущийся элегантным и высокотехнологичным город скрывает ужасный секрет, который нужно разгадать.\n\nИсследуйте каждый уголок: от высоких и великолепно освещенных крыш до темных подземных туннелей. Город огромен, и в центре его событий находится Фейт. Осваивайте этот масштабный ландшафт, сочетая плавное движение и бой в виде от первого лица, чтобы раскройте заговор.\n\nMirror's Edge Catalyst на консолях нового поколения выводит жанр приключенческих игр на новый уровень. Это уникальный опыт для тех, кто ценит динамичную графику и свободу перемещения по открытому миру.",
+      "image_url": "https://static.tildacdn.com/stor6438-6532-4539-a162-313635326437/46544725.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/cdn/EP0006/CUSA01499_00/FREE_CONTENTE7IoZwfeg7XhVGYmui0f/PREVIEW_SCREENSHOT1_489757.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA01499_00/FREE_CONTENT6wCcKh3z8lPTe1vmSZW0/PREVIEW_SCREENSHOT2_489757.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA01499_00/FREE_CONTENTaiuOUYucryNrmrlZNVZV/PREVIEW_SCREENSHOT3_489757.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA01499_00/FREE_CONTENTVTr2AcaO1H3c7T69uynu/PREVIEW_SCREENSHOT4_489757.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA01499_00/FREE_CONTENTguqGpfG5ND9ff6kfotvc/PREVIEW_SCREENSHOT5_489757.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA01499_00/FREE_CONTENTb79uNNq1AVt73no06VXQ/PREVIEW_SCREENSHOT6_489757.jpg",
+        "https://image.api.playstation.com/cdn/EP0006/CUSA01499_00/FREE_CONTENTpySrcPz8AqCuTUxIEI18/PREVIEW_SCREENSHOT7_489757.jpg"
+      ],
+      "release_date": "9/6/2016",
+      "publisher": "EA Swiss Sarl",
+      "platforms": "PS4",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.23,
+      "store_url": "https://store.playstation.com/en-tr/concept/209177",
+      "tilda_uid": "122000429912",
+      "sku": "",
+      "external_id": "jVbVdOYBut1JUhlukf48",
+      "url": "http://arenapsgm.ru/tproduct/122000429912-mirror-s-edge-catalyst-ps4-ps5",
+      "expires_at": "2026-12-17T02:00:00Z",
+      "published_at": "2026-12-16T02:04:38Z",
+      "prices": {
+        "p2": {
+          "7": 200,
+          "14": 300,
+          "21": 400,
+          "28": 500
+        },
+        "p3": {
+          "7": 300,
+          "14": 400,
+          "21": 500,
+          "28": 600
+        }
+      },
+      "prices_p2": {
+        "7": 200,
+        "14": 300,
+        "21": 400,
+        "28": 500
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Фейт должна выбраться из Города Зеркал, где каждый шаг ведет к ужасной правде. Игра сочетает стильный бег от первого лица с напряженным сюжетом о сопротивлении заговору.\n\nMirror's Edge Catalyst на PS5 и Xbox Series X/S дает потрясающую картинку и плавную физiku. Это идеальный выбор для тех, кто любит динамичные приключения без лишних слов."
+    }
+  ],
+  "history": [
     {
       "slug": "nba-2k20-ps4-ps5",
       "title": "NBA 2K20 PS4/PS5",
@@ -48,34 +101,31 @@
       "sku": "",
       "external_id": "8NvkTlcj8T6uUt0cjEVg",
       "url": "http://arenapsgm.ru/tproduct/321360990392-nba-2k20-ps4-ps5",
-      "expires_at": "2026-12-16T02:00:00Z",
       "published_at": "2026-12-15T02:06:03Z",
       "prices": {
         "p2": {
-          "7": 200,
-          "14": 300,
-          "21": 400,
-          "28": 500
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 300,
-          "14": 400,
-          "21": 500,
-          "28": 600
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 200,
-        "14": 300,
-        "21": 400,
-        "28": 500
+        "7": 250,
+        "14": 400,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "NBA 2K20 вернулась с обновленным геймплеем, который полностью меняет правила баскетбольного симулятора. \n\nГрафика и управление теперь работают на новом уровне, делая каждый забитый мяч зрелищным событием."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "resident-evil-requiem-ps5",
       "title": "Resident Evil Requiem PS5",
@@ -2985,54 +3035,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Хватит болеть - возьмите под контроль WWE!  \n\nСуперзвезды, крутые финальные удары и реальные бои - всё это уже в вашей игре. Управляйте командами, создавайте фракции и докажите, что ваш бренд - лучший."
-    },
-    {
-      "slug": "goat-simulator-1-ps4-ps5",
-      "title": "Goat simulator 1 PS4/PS5",
-      "description": "Коза в вашем телефоне - уже не мечта.  \nВ «Goat Simulator 1» на PS4/PS5 вы действительно становитесь козлами, и это суперсерьёзно.  \n\nФизика игры дергается так, что шея козла по-настоящему вибрирует - а вы просто не остановите себя от того, чтобы бросить всё и прыгать по лужам.  \n\nРазрушайте, бегайте, хмуритесь - жизнь козла начинается прямо сейчас.  \nПопробуйте - у вас будет шанс стать настоящим сельским жителем. 🐑",
-      "image_url": "https://static.tildacdn.com/stor3137-6134-4131-a537-343965613962/68256859.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202408/1716/6bdddfbe41f9fbd8a7d4343168fe5ad8c7f709f7e3ad9cef.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202408/1716/c3a455a198013ab6751fe906a2c06f9cb4c377a6ba3c3673.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202408/1716/8cfe8a29d6407393c3abc58e9e094e9c2ce618f14c73b735.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202408/1716/45da25d4d835ed280506bc0ce96b548b2e52c03598e56e17.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202408/1716/cfe52f925992312de1335ddbbc8c9e31c712f8e2ffee1985.jpg"
-      ],
-      "release_date": "7/11/2024",
-      "publisher": "COFFEE STAIN PUBLISHING AB",
-      "platforms": "PS5",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.51,
-      "store_url": "https://store.playstation.com/en-tr/concept/10003965",
-      "tilda_uid": "390790707192",
-      "sku": "",
-      "external_id": "0GXurctgTnEAphYr2XZZ",
-      "url": "http://arenapsgm.ru/tproduct/390790707192-goat-simulator-1-ps4ps5",
-      "published_at": "2026-10-21T02:02:04Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Коза в вашем телефоне - теперь реальность.  \nВ «Goat Simulator 1» физика такая, что вы не сможете остановиться - просто броситесь в лужи и начнёте прыгать как настоящий сельский житель."
     }
   ]
 }
