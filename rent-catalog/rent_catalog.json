@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-16T09:27:32Z",
-  "generated_at": "2026-12-16T09:29:59Z",
-  "count": 11720,
+  "catalog_id": "2026-12-16T10:43:35Z",
+  "generated_at": "2026-12-16T10:46:08Z",
+  "count": 11721,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-16T09:29:14Z",
+      "catalog_added_at": "2026-12-16T10:45:26Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-16T09:29:14Z",
+      "catalog_added_at": "2026-12-16T10:45:26Z",
       "rent_days": [
         1,
         7,
@@ -3598,6 +3598,75 @@
       "seo_descr": "Аренда BOKURA PS4/PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-16T04:35:57Z"
+    },
+    {
+      "id": "you-re-nuts",
+      "slug": "you-re-nuts",
+      "sku": "rent-you-re-nuts",
+      "title": "You're Nuts! PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "EP Games",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 4.27,
+      "release_date": "15.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0514/b3260a1fa6baceb6026a0cf66699fd1eeca71908fae68abe.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1110/fa6f9fcbb95024c06231b506027fe1bc50436830e27fbf96.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1110/bf40cca76cae0c10a1aae1f09c86e60456c7633613430609.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1609/92d0236dd50ce9a6e22ab3545131bb3ad56f4ae2a9f42966.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1110/4828f187b5b9bef8131847e30056acb2770c5b88d14bf33a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1609/05ccffbcd832a37464d6b05f3786f47202380858653a6bdc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1110/a99226e36e85c2dd8a135f0c8a9c5e2c965534a2b89e8548.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/2711/ce2b7b55f23b17b8156ce72e403c0968658716dcd6c89eb4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/1110/b537be4b20db12941d5ca57045f12c5d0666b3675275cbaa.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10018500",
+      "description": "Представь, что ты везёшь друга на вечеринку по имени Нутс. Он хочет показать, как всё круто, но не может разобраться, кто из гостей главный - ведущий или даже сам Нутс.\n\nИгрок, который угадает, кто тут настоящий лидер, становится капитаном веселья! А вот тот, кто ошибётся в свой первый ход, рискует получить серьёзные «реактивные» последствия от команды.\n\nВраги, как правило, не злые, просто очень неуклюжие и суровые. Твоя задача - найти способ сделать так, чтобы они сами согласились стать твоими друзьями.",
+      "seo_title": "You're Nuts! PS4/PS5 аренда игры",
+      "seo_descr": "Аренда You're Nuts! PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T10:34:51Z"
     },
     {
       "id": "yooka-laylee-and-the-impossible-lair",
