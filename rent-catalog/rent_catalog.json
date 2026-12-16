@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-16T01:59:48Z",
-  "generated_at": "2026-12-16T02:20:17Z",
-  "count": 11716,
+  "catalog_id": "2026-12-16T02:42:29Z",
+  "generated_at": "2026-12-16T02:51:45Z",
+  "count": 11719,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-16T02:09:26Z",
+      "catalog_added_at": "2026-12-16T02:48:30Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-16T02:09:26Z",
+      "catalog_added_at": "2026-12-16T02:48:30Z",
       "rent_days": [
         1,
         7,
@@ -3538,6 +3538,211 @@
       "seo_descr": "Аренда Danganronpa 2x2 Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-09T22:30:08Z"
+    },
+    {
+      "id": "yooka-laylee-and-the-impossible-lair",
+      "slug": "yooka-laylee-and-the-impossible-lair",
+      "sku": "rent-yooka-laylee-and-the-impossible-lair",
+      "title": "Yooka-Laylee and the Impossible Lair PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Головоломка, Приключение, Экшен",
+      "categories": [],
+      "publisher": "PLAYTONIC LTD",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 3.88,
+      "release_date": "15.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA16139_00/1/i_49fc8fa4c430bb720b7387920805f499b84380dafbe79a24ba01eaa6639cbc77/i/icon0.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/dd6bae2a14cf561a2896de97f2247bc9dfa27edfba0f03a0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/23a994bfbe8bfecaa5fb69a7ad8d169ea96f948dd8eab471.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/9572c8fe597ae76fa033faf429f410719ab2578f157d3b04.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/6a9eb62c81a8e12e1fe5b7d8781322f63f4ee1387aa6f7a5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/b225f4ad049c28871474ac6be70dc0cd1b1eb365375c36b2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2614/762faff6aa64d59ad1edd3055e234725223d3b73a9c698f7.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/234377",
+      "description": "Игра Yooka-Laylee and the Impossible Lair возвращается, и она выглядит куда лучше оригинала! Графика теперь настоящая 3D-картинка с динамичными анимациями персонажей, а уровни стали интереснее - тут даже немного головоломок, о которых в первой части молчали.\n\nГлавное приключение ждут двух героев: Yooka и Laylee, которые снова собирают потерянные предметы и бегут от злобных монстров. Это не просто платформер с прыжками по воздуху, а полноценная история про дружбу и спасение мира от коварного Безумца.\n\nСекретный финал и новые способности сделают эту игру настоящим хитом для консолей PS4 и PS5 - стоит обязательно сыграть, чтобы увидеть, как изменилась легендарная серия!",
+      "seo_title": "Yooka-Laylee and the Impossible Lair PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Yooka-Laylee and the Impossible Lair PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T02:39:47Z"
+    },
+    {
+      "id": "sanitarium-enhanced",
+      "slug": "sanitarium-enhanced",
+      "sku": "rent-sanitarium-enhanced",
+      "title": "Sanitarium Enhanced PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Хоррор, Приключение, Хоррор",
+      "categories": [],
+      "publisher": "Ziggurat Interactive, Inc.",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "15.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/caa3e11cdd1041c1300f5de0abda3c14a688ae1230b35e04.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/63a562a0896759faed4c2f7250fe731f8a2a74088e4ce875.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/3a444a9b115433bfe73439d6101a2db0b59d7af794cdc41c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/0712eaf0bc301cdae827f9cd2b837adeacdad691eafa8a39.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/d83d63dd281aba04cd6c9e9d33045fa9b9f99078830c7330.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/df49c94ea9345ccd4bc033360156eb3eb086fcdb677bad56.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/3bd59fa1cbc9e4c4ceb2d27ca85c2548ad97fb0baa39f936.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/e42f596d67fe6c85bc0884b9444687cfa6272b4dcfe6b450.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/db39a2446ef49c5943dbd6b86e06ce329c013ffc6354722e.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020552",
+      "description": "Возьми Санитариум Enhanced на PlayStation 4 или 5, если хочешь погрузиться в одну из самых мрачных и атмосферных хоррор-историй. Это не просто скримеры, а глубокий психологический триллер с элементами хоррора про семью, которая распадается под давлением войны.\n\nВам предстоит стать напарником главного героя - врача, чья жизнь рухнула вместе с семьей после теракта в 2008 году. Вы будете исследовать запруженный болотистые леса и пытать себя на собственной крови, чтобы спасти их последнего выжившего сына.\n\nМрачная атмосфера, сложные моральные дилеммы и затягивающий сюжет сделают этот опыт незабываемым. Если любите мрачные истории с неожиданными поворотами - берите эту игру.",
+      "seo_title": "Sanitarium Enhanced PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Sanitarium Enhanced PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T02:41:34Z"
+    },
+    {
+      "id": "haul-yeah",
+      "slug": "haul-yeah",
+      "sku": "rent-haul-yeah",
+      "title": "Haul Yeah! PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Симулятор, Гонки",
+      "categories": [],
+      "publisher": "Moonjump Pty Ltd",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "15.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/016e3f6fc0ab6a4cd03a964a35a148d983d5743fbd0a9f08.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2009/554bb0098902159c3f83b74d141c5b0b1deba5ca14720d62.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2009/f0915a7f63ef423996c51786f204ded39a176606b437d9f5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2009/bfbffae76ffc5fb3b8d0226e75b1b973363ff3167c3fafe3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/1b40acd8b98e7c3cac296901580be9bf60d4ecc57dae7b15.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/d29243f60d224210eafbfd00cf3c61da4845a7bf1eda36de.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/e33a7d44dd6c75e9b3777b152043512796400b5f81a00fc5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/2e9743271ef3f644703b75e71650fc6ee5f20ebed265bb4d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/93e298ad53006c7c32538e850e2fa2290c5248eb86ba670b.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021034",
+      "description": "Если хочешь развлечься в одиночку или вместе с друзьями - играй в Haul Yeah! на PS5 прямо сейчас. Это динамичное приключение, где каждый ход может поворачивать дело к лучшему.\n\nГлавная фишка здесь - это возможность брать предметы из других групп игроков и использовать их для своих целей. Нужно будет быстро думать, аргументированно спорить с соперниками и находить нестандартные решения в напряженных ситуациях.\n\nОчень атмосферный мир с интересной механикой взаимодействия позволит провести время весело и интересно. Хватай свой геймпад и готовься к захватывающим событиям!",
+      "seo_title": "Haul Yeah! PS5 аренда игры",
+      "seo_descr": "Аренда Haul Yeah! PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T02:40:33Z"
     },
     {
       "id": "grid-loot",
