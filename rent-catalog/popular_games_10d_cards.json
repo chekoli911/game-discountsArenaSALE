@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-16",
-  "updated_at": "2026-12-16T21:46:17.008724+03:00",
+  "built_date_msk": "2026-12-17",
+  "updated_at": "2026-12-17T02:50:38.164312+03:00",
   "days": 10,
   "count": 9,
   "items": [
     {
       "rank": 1,
-      "pct": 26,
+      "pct": 31,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -17,18 +17,8 @@
       "price_day": 874
     },
     {
-      "rank": 2,
-      "pct": 18,
-      "title": "Hela: of Mice & Magic PS5",
-      "title_src": "Hela: of Mice & Magic PS5",
-      "slug": "hela-of-mice-magic",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
-      "price_min": 497,
-      "price_day": 497
-    },
-    {
-      "rank": 4,
-      "pct": 9,
+      "rank": 3,
+      "pct": 11,
       "title": "007 First Light PS5",
       "title_src": "007 First Light PS5",
       "slug": "007-first-light",
@@ -37,18 +27,8 @@
       "price_day": 392
     },
     {
-      "rank": 5,
-      "pct": 9,
-      "title": "Onimusha: Way of the Sword PS5",
-      "title_src": "Onimusha: Way of the Sword PS5",
-      "slug": "onimusha-way-of-the-sword",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1308/79a186e6a055909cfeb66264230ad3d76915587b0269cd0d.png",
-      "price_min": 591,
-      "price_day": 591
-    },
-    {
-      "rank": 6,
-      "pct": 9,
+      "rank": 4,
+      "pct": 11,
       "title": "REANIMAL: The Prisoner PS5",
       "title_src": "REANIMAL: The Prisoner PS5",
       "slug": "reanimal-the-prisoner",
@@ -57,8 +37,18 @@
       "price_day": 279
     },
     {
-      "rank": 7,
-      "pct": 5,
+      "rank": 5,
+      "pct": 6,
+      "title": "Hela: of Mice & Magic PS5",
+      "title_src": "Hela: of Mice & Magic PS5",
+      "slug": "hela-of-mice-magic",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
+      "price_min": 497,
+      "price_day": 497
+    },
+    {
+      "rank": 6,
+      "pct": 6,
       "title": "Rayman Legends Retold PS5",
       "title_src": "Rayman Legends Retold PS5",
       "slug": "rayman-legends-retold",
@@ -67,8 +57,8 @@
       "price_day": 591
     },
     {
-      "rank": 8,
-      "pct": 5,
+      "rank": 7,
+      "pct": 6,
       "title": "Twin Mirror PS4",
       "title_src": "Twin Mirror PS4/PS5",
       "slug": "twin-mirror",
@@ -77,8 +67,8 @@
       "price_day": 280
     },
     {
-      "rank": 9,
-      "pct": 5,
+      "rank": 8,
+      "pct": 6,
       "title": "The Evil Within 2 PS4",
       "title_src": "The Evil Within 2 PS4",
       "slug": "the-evil-within-2",
@@ -87,8 +77,18 @@
       "price_day": 200
     },
     {
+      "rank": 9,
+      "pct": 6,
+      "title": "LEGO Harry Potter Collection PS5",
+      "title_src": "LEGO Harry Potter Collection PS5",
+      "slug": "lego-harry-potter-collection",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2817/3ed20bb3b43ca71d45872ed6a5c2c3ca52ff9123814cafd1.png",
+      "price_min": 200,
+      "price_day": 200
+    },
+    {
       "rank": 10,
-      "pct": 5,
+      "pct": 6,
       "title": "Far Cry New Dawn PS4",
       "title_src": "Far Cry 5 + New Dawn PS4/PS5",
       "slug": "far-cry-new-dawn",
