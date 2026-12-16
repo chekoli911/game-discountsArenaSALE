@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-16T22:35:33Z",
-  "generated_at": "2026-12-16T22:38:34Z",
-  "count": 11724,
+  "catalog_id": "2026-12-16T22:51:54Z",
+  "generated_at": "2026-12-16T22:55:21Z",
+  "count": 11731,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-16T22:37:45Z",
+      "catalog_added_at": "2026-12-16T22:54:11Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-16T22:37:45Z",
+      "catalog_added_at": "2026-12-16T22:54:11Z",
       "rent_days": [
         1,
         7,
@@ -3743,6 +3743,349 @@
       "catalog_added_at": "2026-12-09T22:30:08Z"
     },
     {
+      "id": "skautfold-knight-s-end",
+      "slug": "skautfold-knight-s-end",
+      "sku": "rent-skautfold-knight-s-end",
+      "title": "Skautfold: Knight's End PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Ролевая игра",
+      "categories": [],
+      "publisher": "RED ART GAMES",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2313/4434ad635ecdb177d0f83ba75cd7c37a6395ad9e24673191.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/8dc53f422e52637392e2f382d177eab8b8628259ac8534b1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/b5db2f7a70dcf1ab600bf6471d939c4e7a5609f5c6403c77.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/a7f4bd209c6596297f9dabde0a9dc49c51a7a30cdc2d3c3e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/d50b2b6206792a7a0a693c818a44669c674e27fc82d1d728.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/9f557346a06a35381e6d8f6557f3b05ef3e919ec3477c44a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/07330f36ae74ce7302b6d7f82745db11f1b5def1f8107af4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/b1c4a52f8a06ac527f18a361c1ef545790190ae3ba439577.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/abc7d325b3da4ead65842ef299b5830814424834f38b00c9.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020088",
+      "description": "Скэйтофолд: Конец рыцаря - это мрачная фэнтези-головоломка, где каждый шаг может обернуться проигрышем. В этой игре нет безопасных зон и никаких перекурных пауз, только тупики, в которых можно застрять на вечность.\n\nВам придется не просто искать выход из лабиринтов, но и постоянно следить за тем, чтобы ваши персонажи оставались живыми. Это жесткая проверка на выживание, где любая ошибка может привести к финалу, который кажется очень недружелюбным.\n\nПодходит только для тех, кто любит сложные механики, ненавидит скучные путешествия и готов потратить вечер на то, чтобы в очередной раз потерять всех своих героев.",
+      "seo_title": "Skautfold: Knight's End PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Skautfold: Knight's End PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T22:51:38Z"
+    },
+    {
+      "id": "dice-gambit",
+      "slug": "dice-gambit",
+      "sku": "rent-dice-gambit",
+      "title": "Dice Gambit PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Стратегия, Ролевая игра, Стратегия",
+      "categories": [],
+      "publisher": "SILESIA GAMES SP. Z O.O.",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1211/f4d2f5f262349eb553241bb494edb496192e2faa36da615e.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2007/8f962dcb4fd371edb5904a1ac09667f45ac83f123b6fd390.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2007/1a20c0daf23d49723f1b4081cb3bbb09dccf3d4a188394db.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2007/1bfdd5704a67f35ce5f016e8979d3d64d495f48fa52d0c87.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2007/3d6b04e6bcbfd1df1e81ec8e085f18f2a1f58a7befb8ef59.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2007/eebd920f113d04a51fa5089ef1543de5c9e3848d6a30055c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2007/e27a31c7920ebfa67c906f41425dc6e264a039cab1e70b7d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2007/8af58064782b5d314d27689c6fd4666c025c6c7698f7efe5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202605/2007/15bede7f1b1d14c72a9bb9ac3fabaeb36836158cdc4523eb.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019093",
+      "description": "Игра «Dice Gambit» на PS5 - это затягивающий квест о путешествиях по вселенной. Вы управляете командой из четырёх персонажей, которые должны найти три легендарных кубика, чтобы разблокировать новые зоны и открыть секретную комнату в конце игры.\n\nВ процессе пути вам предстоит решить множество логических загадок, пройти опасные лабиринты и принять сложные решения, которые могут кардинально изменить сюжет. Каждая подсказка, которую вы отгадаете, приближает к главной цели - раскрытию тайны древнего артефакта.\n\nЭто игра для тех, кто любит головоломки и не боится долгого погружения в атмосферу приключений. Если вам нравится искать ответы в мире, полном загадок, то «Dice Gambit» станет отличным выбором для вечернего досуга или игры с друзьями.",
+      "seo_title": "Dice Gambit PS5 аренда игры",
+      "seo_descr": "Аренда Dice Gambit PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T22:51:20Z"
+    },
+    {
+      "id": "dfootball-a-drone-soccer-game",
+      "slug": "dfootball-a-drone-soccer-game",
+      "sku": "rent-dfootball-a-drone-soccer-game",
+      "title": "DFootBall - A Drone Soccer Game PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Спорт, Симулятор, Simulator",
+      "categories": [],
+      "publisher": "PIXELATLANTIC ENTERTAINMENT LTD.",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0714/3ee3d381bd83df6b103d68f8183e11930cfe6bc7e41b3f97.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0714/b1c25934eadd1d9c994732a3438378bfd28a725a6829d965.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0714/79f561cdbf1a4dd4e4f963dfca0636978dcc71795585a768.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0714/98bc67822603fe5e09542072b0a7808389880839a12dc6fa.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0714/c3c855b9d0b3ef90dc8724e1c39915597821b5d9c8752289.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0714/e604a32687d5308237f7b76a8eea38f462ff9c5b081000dc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0714/428a8b06f7bab93fff6d4b505f08451e72fb1d83095092d6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0714/392922288cc3ac3c8f8406d6c6b1b4688055220918311353.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0714/fee6f71bacab904d59990b7eaf475fcc175dac35065146f9.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020242",
+      "description": "Представь футбольное дерби, но вместо игроков летают дроны. DFootBall на PlayStation - это уникальный динамичный симулятор, где за игроком закрепляется беспилотник с камерой и системой управления.\n\nПолная свобода полета позволяет раскидываться по полю так, как этого требуют правила, а не жесткие ограничения педального газа. Контролируй направление, скорость и даже высоту своего воздушного атлета прямо в игре, создавая хаос на газоне.\n\nОщущай драйв настоящего гоночного спорта, где каждый пас - это точный маневр в небе, а гол засчитывается по всем правилам. Идеально для тех, кто хочет сыграть в футбольную игру с совершенно новым и захватывающим геймплеем.",
+      "seo_title": "DFootBall - A Drone Soccer Game PS5 аренда игры",
+      "seo_descr": "Аренда DFootBall - A Drone Soccer Game PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T22:51:03Z"
+    },
+    {
+      "id": "console-archives-nekozamurai",
+      "slug": "console-archives-nekozamurai",
+      "sku": "rent-console-archives-nekozamurai",
+      "title": "Console Archives Nekozamurai PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "HAMSTER CORPORATION",
+      "voice": "",
+      "text_translation": "",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0705/8fbd533092811dd5ba8d2222a153969c51662d35659300c1.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/6235d9822076b4df7550ae77eaef5b859c2897037261bb01.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/4e29cab76ecf6cc2e2c1587fa596e0e793d5c0d4d4f1cf03.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/ff39ace23b66149888e12dfb90b0ddf4bff02267beeb1931.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/21f7596566bcfc55a6c5ca5de0592b308b575a7e8ed5011c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/50e6bf5292ef0fb008b722a49b446d2f33c92a8ae991c65f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/41c037c0b414137ce3cff39a0b8fcb24f93150e23df3edbe.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/a71c15edd16788e031f1035d18dc60a0e2ac600177e25211.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/3d88b479324aa3aae12f696b9cbab64b047d06953a6bb8d2.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019776",
+      "description": "Консольные архивы снова привели к классике жанра - «Неко-самурай» для PlayStation 5. Это тот редкий случай, когда мрачная атмосфера и современные технологии создают настоящий шедевр.\n\nИгра предлагает глубокий RPG-опыт в духе старых хайпеповых тайтулов. Здесь нет лишней воды, только жесткая боевая система, где каждое движение нажимает кнопку, и готический мир, готовый поглотить героя.\n\nНямбуру с её уникальным стилем рисования поднимет настроение даже в самые мрачные моменты. Обязательно стоит попробовать - это уровень, который запомнится надолго.",
+      "seo_title": "Console Archives Nekozamurai PS5 аренда игры",
+      "seo_descr": "Аренда Console Archives Nekozamurai PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T22:50:48Z"
+    },
+    {
+      "id": "catch-the-culprit-detective-charlie-revenger-sam",
+      "slug": "catch-the-culprit-detective-charlie-revenger-sam",
+      "sku": "rent-catch-the-culprit-detective-charlie-revenger-sam",
+      "title": "Catch the Culprit: Detective Charlie & Revenger Sam PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "4D CREATIVITY & TECHNOLOGY",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0211/5c66da71c68018c5add022042faca5d14bf419aa04e3b15c.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2906/a43f0773d4e7b27a0c259ea4a48d69adc54b2326e3e77b80.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2906/3d1dc385c2ae1a3278ae22f9930733fe5c76bea375649919.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2906/45ac9d6392044acc7431c9d94fbea0e05e2eb3ab7d819927.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2906/7ec80f33b8ecaca5ee9574fd3cbff7973488e86a54b7c7c9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2906/31724cf32f9e973479fa041e9b4a335fc0750508e9cfc857.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0409/9018c59bc08c7aac4d4bd62f4efb737ac778e288fc8781a1.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020635",
+      "description": "Вот тебе идеал для твоей карточки. Включи это в список и ты будешь рад.\n\nНужно поймать преступника, который напугал целый город. И тут у тебя под рукой два крутых детектива: решительный Чарли и его верная помощница Ривенджер Сам.\n\nИгра сочетает классические квесты с динамичной бонус-игрой. Это не просто скучные загадки, а настоящее приключение, где каждый шаг важен для поиска виновного.",
+      "seo_title": "Catch the Culprit: Detective Charlie & Revenger Sam PS5 аренда игры",
+      "seo_descr": "Аренда Catch the Culprit: Detective Charlie & Revenger Sam PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T22:50:34Z"
+    },
+    {
       "id": "bokura",
       "slug": "bokura",
       "sku": "rent-bokura",
@@ -3801,6 +4144,144 @@
       "seo_descr": "Аренда BOKURA PS4/PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-16T18:25:43Z"
+    },
+    {
+      "id": "arcade-archives-2-ridge-racer-2",
+      "slug": "arcade-archives-2-ridge-racer-2",
+      "sku": "rent-arcade-archives-2-ridge-racer-2",
+      "title": "Arcade Archives 2 RIDGE RACER 2 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Гонки",
+      "categories": [],
+      "publisher": "HAMSTER CORPORATION",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0409/4c73ef9d41a5090d37fc8a67f4f09c22b4dff64e9795fca0.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/3d3ee3f2e1b1ac1972445caf7b586c82f2295729970e224d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/4b73467fb3454bee14eb658588a3f4afc397466d4e529bad.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/249f551d19b3d4019386c28a8624922f1c8e03d32c2b86ee.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/37e5a2c40c5f632322b675b0d550227f5116cd9fdd7d94e0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/37c86043a613536be75f5fa28e5bb3e428749c8459d7308d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/6b63db2fee0c4b152acde882e3c9af8f5f420b632acd1286.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/83ca4a6da6d9f51046acce7b1a2e4bc3210c75ebc47030ad.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/409c229f0db08dde44b3d71d66a29324797219a01ac21cdc.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019756",
+      "description": "Возвращайтесь в культовый мир «Дрифт-гонки» с Arcade Archives 2: Ridge Racer 2 для PlayStation 5. Это не просто переделанная классика, а настоящий ретробут с современной технологией и оригинальными улучшениями от создателей серии.\n\nСмотрите на трассы под новым углом - теперь каждый поворот открывается в полной красе благодаря улучшенной графике. Дрифт управляется интуитивно и весело, а эффект «песочницы» позволяет экспериментировать без страха разбить машину.\n\nЕсли вы хотите вернуть дух 90-х на свой PS5, эта игра - идеальный выбор для вечерних гонок с друзьями или одиночной драйверской сессии.",
+      "seo_title": "Arcade Archives 2 RIDGE RACER 2 PS5 аренда игры",
+      "seo_descr": "Аренда Arcade Archives 2 RIDGE RACER 2 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T22:50:17Z"
+    },
+    {
+      "id": "arcade-archives-2-radical-radial",
+      "slug": "arcade-archives-2-radical-radial",
+      "sku": "rent-arcade-archives-2-radical-radial",
+      "title": "Arcade Archives 2 RADICAL RADIAL PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "HAMSTER CORPORATION",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/7c770e57713ccf94ff65f2c29bf906095803f58a3003b909.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/ef1e462c0a8cbe9696dc226b8aaba66eee0e231d66e1414c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/226b153924320d6abc6cb65c04fc1103908d925a4a226727.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/153737f957f1e290ab9e0d11ec08e5240a10c0b9d7c9d6ca.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/1a4a40226b897745036e0d89afec5b20521d82fe4bc1aab9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/61ba00a90852a0a6f81e497bffb2695ef075a344c53de2e9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/70f999f165b52d716609b65005294719fb48de20d754be4d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/bcabe71efdc2bb96eeb4c76cb7f35760e6fae67f16b4908a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/86775730ecc0c2e009a1c99b028701c337fd6ec37072e9f6.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020512",
+      "description": "Вот она - классика дорэй-аниме в новом обёртывании! «Radical Renai» (или, как её часто называют на Западе, Radical Love) наконец получила свой долгожданный апдейт. В этой новой версии старые добрые аркадные гонки обновили графику и добавили кучу нового контента для тех, кто уже успел проверить себя в предыдущих версиях.\n\nВся эта магия упакована в один большой донатный скин на PS5, который выглядит просто космически красиво. Это идеальный способ зайти в мир ретро-гонщиков и прокатиться по трассам под ритмичную музыку 80-х, не выходя из дома.",
+      "seo_title": "Arcade Archives 2 RADICAL RADIAL PS5 аренда игры",
+      "seo_descr": "Аренда Arcade Archives 2 RADICAL RADIAL PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-16T22:49:58Z"
     },
     {
       "id": "you-re-nuts",
