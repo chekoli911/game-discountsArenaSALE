@@ -1,7 +1,7 @@
 {
   "key": "header",
   "title": "Шапка",
-  "updated_at": "2026-12-17T01:48:38Z",
+  "updated_at": "2026-12-17T15:00:00Z",
   "games": [
     {
       "slug": "007-first-light-ps5",
@@ -3946,6 +3946,74 @@
       "text_translation": "Русский, Английский",
       "store_url": "https://store.playstation.com/en-tr/concept/10002075",
       "edition_banner": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
+      "rent_days": [
+        1,
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "resident-evil-requiem-ps5",
+      "title": "Resident Evil Requiem PS5",
+      "mark": "NEW",
+      "price_from": 100,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/79661d7a2bdb9784749b4e57e1456ca89f7ac7bed8615aee.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/79661d7a2bdb9784749b4e57e1456ca89f7ac7bed8615aee.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/b2ee4bb116cbc638d085ccf6f8a70926e23a945810ef8696.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/0defaa05f3a37f4340975cb80cbd328462d6f9af93c115b0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/42738d3e42f78fab129efa703bd39b56c223d1e9aff488cd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/85f70c7da036a82417a2c4e9bf9dc6876320e22c25def9d9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/f8fc0bb33bb532fd955efc69f5206a487507361406213583.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/53835b4d3bd76248d5df4ea114f851da584ad3dee93170a5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/b63335ca9f101e01db8bc3a61e3941abfc4658e50f84f4d5.jpg"
+      ],
+      "description": "Resident Evil Requiem, — новейшая и самая захватывающая часть культовой серии Resident Evil, — знаменует новую эпоху жанра survival horror. Пройдите сквозь пробирающий до дрожи ужас и сумейте выжить вместе с аналитиком ФБР Грейс Эшкрофт и легендарным агентом Леоном С. Кеннеди. Их истории и стили игры переплетаются, создавая душераздирающие, эмоциональные впечатления.\nДля аренды игры#nbsp;писать сюда 📩 @ArenaPSGMadmin\nВступить в приватную группу Аренда игр Playstation - ССЫЛКА\nЧАТ канала Аренда игр Playstation - ССЫЛКА\nОтзывы о нашей работе ЧИТАТЬ",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5",
+        "Шутеры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS5",
+      "platform_ps4": false,
+      "platform_ps5": true,
+      "platforms_choice": false,
+      "prices": {
+        "p2": {
+          "1": 100,
+          "7": 200,
+          "14": 300,
+          "21": 400,
+          "28": 500
+        },
+        "p3": {
+          "1": 200,
+          "7": 300,
+          "14": 400,
+          "21": 500,
+          "28": 600
+        }
+      },
+      "tilda_uid": "645628323963",
+      "sku": "",
+      "external_id": "ui85OqnNsdgUFp1PjsCa",
+      "url": "http://arenapsgm.ru/gamescatalog/tproduct/645628323963-resident-evil-requiem-ps5",
+      "seo_title": "Resident Evil Requiem на PS5 аренда игры",
+      "seo_descr": "Аренда Resident Evil Requiem на PS5. Resident Evil Requiem, — новейшая и самая захватывающая часть культовой серии Resident Evil, — знаменует новую эпоху жанра survival horror. Быстрый доступ после оплаты.",
+      "rating": null,
+      "release_date": "",
+      "publisher": "",
+      "voice": "",
+      "text_translation": "",
+      "store_url": "",
+      "edition_banner": "",
       "rent_days": [
         1,
         7,
