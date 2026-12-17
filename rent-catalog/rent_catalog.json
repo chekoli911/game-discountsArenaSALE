@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-17T10:35:21Z",
-  "generated_at": "2026-12-17T10:38:35Z",
-  "count": 11737,
+  "catalog_id": "2026-12-17T10:54:51Z",
+  "generated_at": "2026-12-17T10:57:37Z",
+  "count": 11743,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-17T10:37:26Z",
+      "catalog_added_at": "2026-12-17T10:56:39Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-17T10:37:26Z",
+      "catalog_added_at": "2026-12-17T10:56:39Z",
       "rent_days": [
         1,
         7,
@@ -4015,6 +4015,73 @@
       "catalog_added_at": "2026-12-17T05:44:58Z"
     },
     {
+      "id": "aooni2",
+      "slug": "aooni2",
+      "sku": "rent-aooni2",
+      "title": "Aooni2 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Хоррор",
+      "categories": [],
+      "publisher": "Game Studio Inc.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "17.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1907/4fd2846e16fbb7679bfb797cabda036fa5e4ecde13473934.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0512/8b435a2d0041bdbe7904771a1a360eb16226c6a637c1d8d8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0512/c9e5c5fcbd5e9f084c86be6aeb1b99bdfd72bee187b48d40.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0512/5d1b6234157057d9b8562b31943c79bd397e992d99f28d78.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0512/5e2bbdba8a68528ba27921a1e3e4ca89074b7a2b13532176.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0512/15ce7f42bd379b37affc7b4ca4f40e21a986d9b65ebc611c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0512/ed6d448df0899c04fcd32e7ede73f542e813a9c15b9c6ebf.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021152",
+      "description": "Aooni2 на PlayStation 5 - это тот редкий случай, когда игра оживает прямо в твоих руках. На консоли всё работает на полную: графики стали невероятно детализированными, а эффекты воды и огня теперь выглядят так, будто ты смотришь на них из окна собственного дома.\n\nВселенная здесь огромная и чистая, с потрясающим освещением, которое создаёт особую атмосферу спокойствия. Но самое главное - это музыкальный инструмент, который можно играть прямо в игровом пространстве. Сочинять мелодии становится невероятно увлекательно, а звук, отражающийся от поверхностей, добавляет игре ещё большей глубины и магии.\n\nЭто не просто игра, это полноценное цифровое убежище для тех, кто хочет найти гармонию и вдохновение в тишине.",
+      "seo_title": "Aooni2 PS5 аренда игры",
+      "seo_descr": "Аренда Aooni2 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T10:53:20Z"
+    },
+    {
       "id": "aooni-the-horror-of-blueberry-onsen-plus",
       "slug": "aooni-the-horror-of-blueberry-onsen-plus",
       "sku": "rent-aooni-the-horror-of-blueberry-onsen-plus",
@@ -4079,6 +4146,140 @@
       "seo_descr": "Аренда Aooni The Horror of Blueberry Onsen Plus PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-17T05:44:58Z"
+    },
+    {
+      "id": "super-arabian",
+      "slug": "super-arabian",
+      "sku": "rent-super-arabian",
+      "title": "SUPER ARABIAN PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "SUNSOFT",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1909/8933be41e445036c73471e433c6f2ad1e5752730665b9259.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1909/db213b77b9c6f96aa34590938506516323e68c988605d1e6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1909/e341d16ae70e98b67653f58acabcf095cd66e54e894ac944.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1909/e14e1ed641a8f314fcaf6c5e4f10bfb498d073d40737aef1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1909/418eaf427dfbeb18709c59c74e135453f756e9901b80fc05.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1909/f1fd0de33cca9f74c96c13c50154e9f5b2ce89af8c714f78.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019595",
+      "description": "Вот она, настоящая сказка о Бухаре! 🏰\n\nТы заглянешь в тайные переулки, где прячутся древние сокровища и живые легенды. Ожиданная игра с отличной графикой на PS5, с которой просто погулять.",
+      "seo_title": "SUPER ARABIAN PS5 аренда игры",
+      "seo_descr": "Аренда SUPER ARABIAN PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T10:54:40Z"
+    },
+    {
+      "id": "sunsoft-is-back-retro-game-selection-2",
+      "slug": "sunsoft-is-back-retro-game-selection-2",
+      "sku": "rent-sunsoft-is-back-retro-game-selection-2",
+      "title": "SUNSOFT is Back! Retro Game Selection 2 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен, Ролевая игра",
+      "categories": [],
+      "publisher": "SUNSOFT",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0308/5e1d83a371c385eef5edcd91abe17e8abf4178cc69adc097.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0310/1badfd9647047a955e4f9b565fa083eb441e0853a5e4a19e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0310/555c0e89864cec0ec8b20b7b06763327531479a99cdadb6b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0310/c7fe550cb0b9ee1f5370316add5e658ce79d38d914602ef1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0310/63d8ac6aae422bf7e74fb5c244d10721688d5c8c4b4a7e73.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/0310/03cd7123aac49ef85d04de898ae8ae9681a9b8de284febaf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1905/867f272e104b587a7f7d7a76ea10e570c8ba5c8c642eee0e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1905/62e98cd04efc4ebd6f8c7ff9f9ce20bb313b74f6073c41b0.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020693",
+      "description": "Ностальгия вернулась на PlayStation 5 с легендарным проектом SUNSOFT! Это не просто ретро-копипаст, а целая эра, собранная в одном месте. Включи консоль и готовься к воспоминаниям о той самой эпохе, когда видеоигры меняли всё вокруг.\n\nВ этой подборке представлены культовые хиты 80-х годов, которые по праву считаются классикой жанра. От экшен-аркад до RPG - здесь найдется что-то для каждого геймера, кто помнит эти игры по имени и отчеству.",
+      "seo_title": "SUNSOFT is Back! Retro Game Selection 2 PS5 аренда игры",
+      "seo_descr": "Аренда SUNSOFT is Back! Retro Game Selection 2 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T10:54:26Z"
     },
     {
       "id": "spellthief-erinn",
@@ -4217,6 +4418,140 @@
       "catalog_added_at": "2026-12-16T23:45:36Z"
     },
     {
+      "id": "maharaja",
+      "slug": "maharaja",
+      "sku": "rent-maharaja",
+      "title": "Maharaja PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Ролевая игра",
+      "categories": [],
+      "publisher": "SUNSOFT",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1805/bb3f3e5f30d370d73edaeed39179b7cfa9c0cfc8ad7a4069.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1805/f1e96510f280a21ad0a4757a555538f3df3ee012f9a8a563.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1805/fc1e0e56ede5a58601f8fbf9a35aa08e32f7a5b7f12ec81e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1805/41cdc10a18da390e8930b26db652a621486d3e9b2452a6f8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1805/1a75d76b271109baef0c274413c2e6bb2c2042e84b34b041.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1805/fc8096b3595fca93791654104f59ca621f88d8f645a53319.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1805/54fb9aa15dc291ed2d4169e15fbc55dad7e6faf2199abb84.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020706",
+      "description": "Настоящий джаз для PlayStation 5 от легендарного саундтрека «Maharaja». Это музыка, которая звучит в каждом кадре из серии Grand Theft Auto, создавая тот самый безумный и меланхоличный ритм, который невозможно не заметить.\n\nИсполнитель - знаменитый Джаред Лето. Его хардкорные гитары, драйвовые барабаны и фирменный вокал объединяются с уникальным джазовым настроением, чтобы подарить игрокам незабываемое музыкальное путешествие.",
+      "seo_title": "Maharaja PS5 аренда игры",
+      "seo_descr": "Аренда Maharaja PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T10:54:09Z"
+    },
+    {
+      "id": "ikki",
+      "slug": "ikki",
+      "sku": "rent-ikki",
+      "title": "Ikki PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "SUNSOFT",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1708/d188262f9181eacfc753ae78a96557ec71fdd2f91426bd4b.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1708/1fbf74a522a27c66e86a47286b6e144ee73f7f4e3297e6b2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1708/3bb5afc4ff934d9d6b9098e2ac0f8042a0a5f1b5f7bf6359.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1708/07384538c0150287ba8038028942be062ef5153dc0deddaf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1708/afdb07c4811668eb450a7082a6583783a401ee8f06037191.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1708/b300c8d62c2b37e77710c4d9b296c6c83a670c9258c55ff7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1708/789f588a491c8a8e1310fb6ed2be8a5fdaa69313fa06db75.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020694",
+      "description": "Наконец-то можно забыть о скучных аркадных автоматах и погрузиться в настоящую, живую драку!\n\nВ «Иikki» сражаются не просто герои - это целые миры, у каждого свои легенды, магия и особая атмосфера. Здесь каждый бой имеет душу, а финальные битвы заставляют захватывать воздух от напряжения.\n\nЭто идеальная игра для тех, кто хочет почувствовать себя настоящим бrawler-боссом с мощными анимациями и глубокой историей на PS5.",
+      "seo_title": "Ikki PS5 аренда игры",
+      "seo_descr": "Аренда Ikki PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T10:53:56Z"
+    },
+    {
       "id": "dice-gambit",
       "slug": "dice-gambit",
       "sku": "rent-dice-gambit",
@@ -4353,6 +4688,75 @@
       "seo_descr": "Аренда DFootBall - A Drone Soccer Game PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-16T23:45:36Z"
+    },
+    {
+      "id": "dead-cute-closing-time-zombies-after-hours",
+      "slug": "dead-cute-closing-time-zombies-after-hours",
+      "sku": "rent-dead-cute-closing-time-zombies-after-hours",
+      "title": "Dead Cute Closing Time: Zombies After Hours PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Шутер",
+      "categories": [],
+      "publisher": "A-Z COMPUTERS",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/f94a771bcd1ec5946f3294af8e05b3c3bdbe2eb4d4b8cb2b.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/e552ee317a920848148be3438ce1fd9221e8f21a93e46ae1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/a7f4b731c699bfd269a3e946adf1b01697c6e6d60d0a2d54.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/28b8844c8088ea99958c171b1fab2a60c014e8f55024b021.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/f1812cbccf189d903315ff04f9227c44e6504c232f311fec.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/ce1e5b8d4bfc2ad4d81e075873f5ec13c75a320a09faebc3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/ef427ef15f8c713ce1f7cf5235318bf98d3af6ff46d57bc6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/88a44477eb89a0822e88dda404b26d68d868b851f0d41d1a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0702/1e4fb089778a1662868d1bf1a3c0cadc381773da5ec288f6.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021573",
+      "description": "Вам точно понравится Dead Cute Closing Time: Zombies After Hours на PlayStation 5, если вы любите хорроры с юмором и атмосферой ночного клуба. Это уникальная смесь жанров, где вам предстоит играть за двух друзей, которые влюблены друг в друга, но их отношения ставит под угрозу появление зомби.\n\nВместо того чтобы пугаться монстров, вы можете использовать их как оружие, используя их голод и страх на свою пользу. Игра предлагает множество способов выживания, от прямого насилия до хитрых тактик, которые требуют внимания и командной работы.\n\nПолностью адаптированный для PS5 опыт с поддержкой всех функций консоли сделает игру ещё более увлекательной. Отличная история и динамичные бои заставят вас захватывать экран и возвращаться за новой игрой.",
+      "seo_title": "Dead Cute Closing Time: Zombies After Hours PS5 аренда игры",
+      "seo_descr": "Аренда Dead Cute Closing Time: Zombies After Hours PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T10:53:38Z"
     },
     {
       "id": "console-archives-nekozamurai",
