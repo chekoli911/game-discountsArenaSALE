@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-17T03:58:55Z",
-  "generated_at": "2026-12-17T04:01:10Z",
-  "count": 11732,
+  "catalog_id": "2026-12-17T04:45:50Z",
+  "generated_at": "2026-12-17T04:48:39Z",
+  "count": 11735,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-17T04:00:35Z",
+      "catalog_added_at": "2026-12-17T04:47:35Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-17T04:00:35Z",
+      "catalog_added_at": "2026-12-17T04:47:35Z",
       "rent_days": [
         1,
         7,
@@ -3875,6 +3875,139 @@
       "seo_descr": "Аренда Danganronpa 2x2 Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-09T22:30:08Z"
+    },
+    {
+      "id": "aooni-the-horror-of-blueberry-onsen-plus",
+      "slug": "aooni-the-horror-of-blueberry-onsen-plus",
+      "sku": "rent-aooni-the-horror-of-blueberry-onsen-plus",
+      "title": "Aooni The Horror of Blueberry Onsen Plus PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Хоррор",
+      "categories": [],
+      "publisher": "Game Studio Inc.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "17.12.2026",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0403/172cae3ae190a9f55d04239e923b7669782e5a4df4d6536f.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0510/51af0055f6af0b33124a1d3d67cc2fb8fc0956d73bff6581.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0510/e19cb0c395cd7898c911d19da742adfa0d9b52b5b22b1a68.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0510/77700d61f7a0b40db0f5ba17caf455913bb5a8ccee03ef6f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0510/c02d22498859aa69111f5a55805e6f73602db8bc6a585a5c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0510/99a4981e532cd9b08a414cabd0ee486c498cf8540cb711a4.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020688",
+      "description": "Представь себе погружение в японскую тайну, где каждое дыхание может быть последним. В Aooni The Horror of Blueberry Onsen Plus ты заходишь на горячие источники в небольшом городке, но быстро понимаешь, что здесь не всё так просто и безобидно, как кажется издалека.\n\nИгра предлагает уникальный взгляд на хоррор-жанр через призму истории о мести и проклятии синего вишни. Атмосфера создаётся идеально: тишина, звон воды и тихие шаги по деревянным ступенькам постепенно сменяются нарастающим напряжением и непостижимыми явлениями, которые бросают вызог твоей логике.\n\nЭто не просто история про призраков или монстров. Это сложная головоломка, в которой нужно разобраться со своими страхами, принять прошлое и найти свой путь к истине.",
+      "seo_title": "Aooni The Horror of Blueberry Onsen Plus PS5 аренда игры",
+      "seo_descr": "Аренда Aooni The Horror of Blueberry Onsen Plus PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T04:45:04Z"
+    },
+    {
+      "id": "spellthief-erinn",
+      "slug": "spellthief-erinn",
+      "sku": "rent-spellthief-erinn",
+      "title": "Spellthief Erinn PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Головоломка, Аркада",
+      "categories": [],
+      "publisher": "Leonardo Prado Cosenza trading as Synnergy Circle Games",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0816/0d2875e43b3099be16c3e3d76133351c680a46f0f117ceaa.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0816/ab320bb3b31b86e9c1de217e617876a181f7d2956fb32217.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0816/872ca686d0278fdd671126cb817cd3f74c9729c64852589e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0816/caaa30f8282f3c8bef824b56ef7e494c3b62a4ea488fe1c6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0816/c08eed189bd72ff08692ffee9027264cc731297a56c31d39.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0816/a6cddf1d9bec8865c4ae56bbfc8962d02911fccda728d421.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0816/253020ad68d884272d86862124b1adc69d75fa5ec01b5d29.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021661",
+      "description": "Тайна древнего фэнтези-мира раскрывается в Spellthief Erinn на PlayStation 4 и 5. Это история о том, как проклятие может сделать обычного человека нечистой силой, превращая его жизнь в кошмарную гонку за выживанием.\n\nНужно ли говорить, что это игра с глубоким сюжетом, где каждая деталь работает на атмосферу? Здесь вы встретите колдовские чары, мистических существ и сможете управлять своей судьбой в мире, полном опасностей.",
+      "seo_title": "Spellthief Erinn PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Spellthief Erinn PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T04:45:37Z"
     },
     {
       "id": "skautfold-knight-s-end",
@@ -788206,6 +788339,75 @@
       "seo_descr": "Аренда Dark souls 3 - Deluxe Edition PS4/PS5 (отзывы) PS4/PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-09-18T21:25:21Z"
+    },
+    {
+      "id": "dancin-divas",
+      "slug": "dancin-divas",
+      "sku": "rent-dancin-divas",
+      "title": "Dancin' Divas PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Файтинг, Аркада, Экшен",
+      "categories": [],
+      "publisher": "eastasiasoft",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "",
+      "is_preorder": false,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1512/f6460d3a776f7401ea48e3992cfde3a15ca46eb4ec14156b.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0508/1f9941b27c22e6be40d4e774ca6a0da7a161e41e2897a645.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0508/9d0215b79ebe3cf535e0c0a74b91c5d5b1f41d491c1f8acc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0508/76a750222399e7cceee107145d83ebe36c6c7d9062bdc8c8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0508/bcaf95391e3905bf156ee9f0a896efd0122345def8167a72.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0508/8f9150e473254b23a77fca7cfacd06f2fb93a70f10b885e5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0508/aeb5ad0efd22dfcbadd78a849b4b30ecc1189a9eb9b0642c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0508/378ef49f04429c5a6163b2fdec49f0ea3903fb7eed0650ac.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0508/e4324f15fbd8764e39dbb75180d7a221c242fcbaa76a278e.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019763",
+      "description": "Дышите полной грудью, это точно не про танцы в зале! Dancin' Divas на PS5 - это настоящий боксерский поединок с невероятной динамикой. Игра позволяет каждому герою выбирать свой стиль боя и находить уникальные комбинации ударов, превращая ринг в арену для личных драм.\n\nВ центре сюжета - противостояние двух девушек: одна хочет стать легендой спорта, а другая - королевой моды. Они будут бороться за внимание публики, а вы сможете выбрать свою сторону и поучаствовать во всех эпичных битвах.",
+      "seo_title": "Dancin' Divas PS5 аренда игры",
+      "seo_descr": "Аренда Dancin' Divas PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T04:45:23Z"
     },
     {
       "id": "cyberblocker-complete-edition",
