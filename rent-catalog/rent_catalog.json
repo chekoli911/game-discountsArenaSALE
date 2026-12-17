@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-17T22:35:24Z",
-  "generated_at": "2026-12-17T22:39:25Z",
-  "count": 11745,
+  "catalog_id": "2026-12-17T22:57:20Z",
+  "generated_at": "2026-12-17T23:00:25Z",
+  "count": 11749,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-17T22:38:17Z",
+      "catalog_added_at": "2026-12-17T22:59:08Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-17T22:38:17Z",
+      "catalog_added_at": "2026-12-17T22:59:08Z",
       "rent_days": [
         1,
         7,
@@ -4013,6 +4013,277 @@
       "seo_descr": "Аренда 13Z: The Zodiac Trials Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-17T22:22:14Z"
+    },
+    {
+      "id": "redstream-dispatch",
+      "slug": "redstream-dispatch",
+      "sku": "rent-redstream-dispatch",
+      "title": "REDSTREAM DISPATCH PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Хоррор",
+      "categories": [],
+      "publisher": "GLACIER LTD",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "17.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0306/b102b4bdc25bb58ad8d26728f5973b60bddcabdebc790c03.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/0514/dca8b92ee460891bb15fd93665cd5c72798d34dc1a89b58f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/0514/af056eb8124945f376358907991ef01dd1f75b0dac419ea1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202604/0309/92eb058e0365800e5e805b4848a17efae7058bd02420592a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/0310/e5db808b03e8b020d9a4eb408a5bebb2bbd245b97fee8b72.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202603/0310/4bc715a33040807a58fe0ad24ff4678b1d7939c7dc3b1804.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10018849",
+      "description": "Вот и она, REDSTREAM DISPATCH на PS5! Выглядит как настоящий боевик с упором на тактику и командную работу.\n\nТут каждый шаг важен, ведь вы будете управлять целой группой солдат в реальном времени. Нужно будет быстро принимать решения, распределять ресурсы и защищать своих от врагов.\n\nОтличная игра для тех, кто любит сложные стратегии и динамичные перестрелки.",
+      "seo_title": "REDSTREAM DISPATCH PS5 аренда игры",
+      "seo_descr": "Аренда REDSTREAM DISPATCH PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T22:57:08Z"
+    },
+    {
+      "id": "myrummy-2",
+      "slug": "myrummy-2",
+      "sku": "rent-myrummy-2",
+      "title": "MyRummy 2 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Казуальная, Семейная, Казуальная",
+      "categories": [],
+      "publisher": "Markt+Technik Verlag GmbH",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "17.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1812/18877b7d73072d28438899296ae7f31f4ec305b0667efdbe.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0311/98146d8552db8e35e116be0f31b4df1c56bcfbfa11a9df61.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0311/f2d49763d828acb7027cc73bfc14afb4dce9b569ac8c2e6f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0311/cccf07bfd40abdf763a897408ca185b7cd64aba482f4d1ba.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0311/ed526085169f297a5c600e197bb1578d832712a6ce8cf58e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0311/4bc7570418da9ca1f65170ae2c351f46481f1105ed4b0bf1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0311/b9d74e197daab407ea55f488a0c2ed6ca29ed966234834c4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0311/3a631834180a72e451a321793a7b81338adb09b6d9a64bcc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0311/9ddfed1bafd99dd3423df37f9b2232da02924abe1f8fa60c.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10017175",
+      "description": "В MyRummy 2 от Sony на PlayStation 5 выйдете за рамки обычных карт и превратитесь в настоящего магата, управляющего энергией мира. В этой уникальной адаптации классической игры добавлены новые механики, которые позволяют собирать румми по-новому, а атмосфера перенесет вас в мир сказочных приключений.\n\nУправление здесь интуитивное и плавное: вы можете создавать свои собственные карты или находить готовую комбинацию за один клик, что делает игру доступной даже для новичков. Но главное - это возможность менять правила прямо во время игры, выбирая между классическим румми и режимом «Магата», где ваша цель - не просто собрать пары, а управлять стихиями.\n\nОднако эта магия имеет свою цену: за каждое собрание вы платите жизнь одной из существ в игре, которые помогают вам собирать комбинации. Поэтому стратегия здесь решается на самом высоком уровне: нужно балансировать между собиранием карт и сохранением жизней, чтобы не потерять своих помощников раньше времени.\n\nИграйте с друзьями или онлайн, выбирая разные режимы сложности и используя все уникальные способности магов, чтобы выиграть в этой захватывающей аркаде.",
+      "seo_title": "MyRummy 2 PS5 аренда игры",
+      "seo_descr": "Аренда MyRummy 2 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T22:56:45Z"
+    },
+    {
+      "id": "fireworks-mania",
+      "slug": "fireworks-mania",
+      "sku": "rent-fireworks-mania",
+      "title": "Fireworks Mania PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Симулятор",
+      "categories": [],
+      "publisher": "Laumania ApS",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 4.9,
+      "release_date": "17.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1222/f6e2e9d8b81ab8795941654206da44dc5e640735ae849f79.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/2843c47e7e4fb74f8c65a603a62108771e1eefd24b6af9bc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/71a270e43f5219c7d7645a9b45e811ffc041981c4fccbafa.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/0658a60fddb92994325ce085d7c8f76113ae547f71632728.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/2a3161879e31e47770c6f729ff869ec6620b6494127579d2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/4e4be508f95e7ccb48d20d08cd7084af4480ae23c9899de8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/458d43eb6dab1d55e9dd8389355b624232460d04f8cd930a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/5524c393ee660395e48977cfee5cbe71b39e8429b93e3664.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/56ff2f760aa4b9f4dae7fbe0fbe5f1b39fd56cf09f648c7d.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10018337",
+      "description": "Взрывы фейерверков в твоём доме? Пришло время расхаживать по огню! В Fireworks Mania ты играешь за персонажа, который управляет целым городом праздников.\n\nТвоя задача - выстраивать грандиозные салюты и управлять потоками искр. Чем больше фейерверков запустит одновременно, тем мощнее будет шоу.\n\nНо не забудь о безопасности: слишком много огня может привести к пожару! Баланс между красотой и опасностью здесь решает всё.",
+      "seo_title": "Fireworks Mania PS5 аренда игры",
+      "seo_descr": "Аренда Fireworks Mania PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T22:56:32Z"
+    },
+    {
+      "id": "christmas-pickle-2",
+      "slug": "christmas-pickle-2",
+      "sku": "rent-christmas-pickle-2",
+      "title": "Christmas Pickle 2 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Хоррор, Экшен, Головоломка",
+      "categories": [],
+      "publisher": "ONEVISION GAMES",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "17.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2713/d65170aa3d80be5bc1d0ee8dffd798b6b9d0ec37b1779552.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2713/51a35fbc0e042ba9990aac6397b2011e90e1e5881e6137a6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2713/c53f32fe2237be8b309d9e0101f75926ee709c091f08597e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2713/abea60674baf2a6f20114564bbc14d8f5ef9d112a8db1c79.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2713/c43e169158059315ecd50ccd287b2b089fe60b2d27c0c62e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2713/b1fe906de1009751679400077a669ad80248ace74e573ec3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2713/22b120a8c5428138c513f3562e27128b400daf11b74c6abb.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021217",
+      "description": "Наконец-то ждём вторую часть этой нелепой ролевой игры в духе «Колыбельная для скунса», где человечки пытаются угадать, кто прячется за ёлкой. Christmas Pickle 2 обещает быть ещё безумнее и мрачнее предшественницы.\n\nСюжет не меняется: вы играете за чудаковатую бабушку, которая пытается найти своего пропавшего внука-скунса в лесу. Но теперь атмосфера поглубже, а механики стали чуть сложнее, добавив больше инвентаря и головоломок, которые требуют настоящего нерва.\n\nЕсли вы любите пугаться в темноте, смеяться до боли в животе над абсурдными диалогами и играть в игру, где правила придуманы кем-то из психбольницы - этот сборник сюрреалистичных приключений точно вас не разочарует.",
+      "seo_title": "Christmas Pickle 2 PS5 аренда игры",
+      "seo_descr": "Аренда Christmas Pickle 2 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-17T22:56:10Z"
     },
     {
       "id": "christmas-cleanup",
