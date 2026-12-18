@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-18T01:55:35Z",
-  "generated_at": "2026-12-18T01:57:55Z",
-  "count": 11749,
+  "catalog_id": "2026-12-18T04:35:19Z",
+  "generated_at": "2026-12-18T04:46:06Z",
+  "count": 11750,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-18T01:57:22Z",
+      "catalog_added_at": "2026-12-18T04:37:15Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-18T01:57:22Z",
+      "catalog_added_at": "2026-12-18T04:37:15Z",
       "rent_days": [
         1,
         7,
@@ -4013,6 +4013,75 @@
       "seo_descr": "Аренда 13Z: The Zodiac Trials Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-17T22:22:14Z"
+    },
+    {
+      "id": "santa-claus-vs-aliens",
+      "slug": "santa-claus-vs-aliens",
+      "sku": "rent-santa-claus-vs-aliens",
+      "title": "Santa Claus vs Aliens PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Шутер",
+      "categories": [],
+      "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "17.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0715/14f4b8b30e3b09c219e27c58049b2b70098e5900e36989c3.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0715/d7dfccf8dbf19fb08ac3d94481ca32b77df5091bfa6dd7bf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0715/c90e4a49e538e5a4a4a9a61e53797f6e9182ad84b74dd362.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0715/05f44197cb13a1fc1bb8456e705d736e15bdd0ac8b72559f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0715/902c81651c2cae316d3768954f51e4693283816fa36d1c35.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0715/cf4fb0df7eee8ee8235d9c7157b072836d47df26eda39008.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0715/404c46468a3318a54791e404357ff6259a8188478f719473.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0715/d079a1896c65bb91315c8b4a75a36b22a1ab187f55ad43ce.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0715/60eb47f87e65f39182e314ab8028f200cc6ffd80bdfd604d.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021439",
+      "description": "Представьте себе хитрость на уровне высшей магии! В этой игре Санта Клаус, который привык добиваться желаний детей и везти подарки, сталкивается с агрессивными инопланетянами.\n\nВместо подарков здесь только бомбы, лазеры и хаос во вселенной. Санте придется использовать свой «Мистер Санта-Кит», чтобы разгадывать тайны и уничтожать пришельцев в самых непредсказуемых ситуациях.",
+      "seo_title": "Santa Claus vs Aliens PS5 аренда игры",
+      "seo_descr": "Аренда Santa Claus vs Aliens PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-18T04:45:55Z"
     },
     {
       "id": "redstream-dispatch",
