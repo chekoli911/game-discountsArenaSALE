@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-18T21:35:34Z",
-  "generated_at": "2026-12-18T21:39:19Z",
-  "count": 11756,
+  "catalog_id": "2026-12-18T22:47:01Z",
+  "generated_at": "2026-12-18T22:50:18Z",
+  "count": 11757,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-18T21:38:33Z",
+      "catalog_added_at": "2026-12-18T22:49:15Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-18T21:38:33Z",
+      "catalog_added_at": "2026-12-18T22:49:15Z",
       "rent_days": [
         1,
         7,
@@ -4082,6 +4082,75 @@
       "seo_descr": "Аренда Quartet PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-18T21:39:08Z"
+    },
+    {
+      "id": "outbreak-vengeance",
+      "slug": "outbreak-vengeance",
+      "sku": "rent-outbreak-vengeance",
+      "title": "Outbreak Vengeance PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Шутер",
+      "categories": [],
+      "publisher": "Dead Drop Studios LLC",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/f34c8a212105986eaac3a59b3195debad9420efeb666b2d0.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1009/3988fa0991dc8b0b344aa1db6a5e404a9b339a8768c1014a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1208/ba19c23c2b8d778f564a9af0e58a0b36f8708c4832cf0b15.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1208/fd1e105dcc7ba17abe2bd2d6638b72cba32ac4a12c4273df.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1208/ce332448d8fc79ffe3f7a2d77a61e476942bd3f4fd85d075.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2410/266c4d83867701d7a92434b0492d1784a5f8acd1bbe1dbff.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2410/07dc5dc5759c2dd219c210b45f496a52fd7489f85e4c59f0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2410/cfebb5e81319589c94fe21c0bfb1a98824e86d6815a9b1b0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3010/2bf8ae03d9319adad8ecf79486338b460838e875bc63f6ee.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021025",
+      "description": "Возвращаемся к самому страшному эпизоду вселенной «Выпуск». Это не просто продолжение - это новый уровень ужаса, где выжившие снова сталкиваются с теми же монстрами и еще более безумными противниками.\n\nИгрок теперь может выбирать между двумя разными концовками: стать частью нового общества или попытаться уничтожить угрозу один на один. Каждый выбор имеет значение и кардинально меняет развитие истории.\n\nУникальная сюжетная линия, насыщенная новыми локациями и мутантами, которые просто не дают передохнуть. Подготовьте психику - Outbreak Vengeance обещает сделать вас настоящим героем ужасов.",
+      "seo_title": "Outbreak Vengeance PS5 аренда игры",
+      "seo_descr": "Аренда Outbreak Vengeance PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-18T22:34:44Z"
     },
     {
       "id": "iron-void-silent-space",
