@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-18T00:41:17Z",
-  "generated_at": "2026-12-18T01:34:33Z",
-  "count": 11750,
+  "catalog_id": "2026-12-18T01:55:35Z",
+  "generated_at": "2026-12-18T01:57:55Z",
+  "count": 11749,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-18T00:42:52Z",
+      "catalog_added_at": "2026-12-18T01:57:22Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-18T00:42:52Z",
+      "catalog_added_at": "2026-12-18T01:57:22Z",
       "rent_days": [
         1,
         7,
@@ -36500,7 +36500,7 @@
       "release_date": "22.10.2026",
       "is_preorder": false,
       "is_new": true,
-      "image_url": "https://static.tildacdn.com/stor6165-6633-4335-b232-386263613839/d6965415c9fc80d08757f8613fc5e84a.jpg",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.png",
       "screenshots": [
         "https://static.tildacdn.com/stor6339-6330-4339-b561-316166313261/1db7a3ae62cc68e3ff9bced255e27357.jpg",
         "https://static.tildacdn.com/stor3364-3463-4638-b364-386130323233/95583cb113198571a87856a061bc3d44.jpg",
@@ -36567,7 +36567,7 @@
       "release_date": "22.10.2026",
       "is_preorder": false,
       "is_new": true,
-      "image_url": "https://static.tildacdn.com/stor3737-3636-4665-b032-656361373964/788f7ec68708663cb74b7059067c92bf.jpg",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2020/60be9c36b8646660dc80e99e50483eecb3f99df636adece1.png",
       "screenshots": [
         "https://static.tildacdn.com/stor6339-6330-4339-b561-316166313261/1db7a3ae62cc68e3ff9bced255e27357.jpg",
         "https://static.tildacdn.com/stor3364-3463-4638-b364-386130323233/95583cb113198571a87856a061bc3d44.jpg",
@@ -79597,7 +79597,7 @@
       "release_date": "09.07.2026",
       "is_preorder": false,
       "is_new": true,
-      "image_url": "https://static.tildacdn.com/stor3335-3064-4631-a139-333961646264/9617b41c42173f3e38b5d23dbbc0b235.jpg",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2618/ee7d4a20243804f08a3c4a4eb1b4346dbe29dbce0fb59751.png",
       "screenshots": [],
       "store_url": "https://store.playstation.com/en-tr/concept/10017657",
       "description": "Call of Duty: Black Ops - классика, которая до сих пор включает в себя настоящую атмосферу боев и неожиданные повороты.  \n\nНа PS4 и PS5 ты можешь проникнуть в тайны мира, управлять элитным отрядом и влиять на ход операций - как в кино, только с оружием и пульсом реальных боёв.  \n\nКинематографичные миссии, сетевой режим и полноценный «Зомби» - всё это уже у тебя под рукой.",
@@ -79658,7 +79658,7 @@
       "release_date": "09.07.2026",
       "is_preorder": false,
       "is_new": true,
-      "image_url": "https://static.tildacdn.com/stor3833-6364-4234-b233-346334633863/59077c484b88d59af4552d0f13a3ae89.jpg",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2619/c4ce7fe379aa05dd3f6ecc11e8fa38dfea03d4b4a8bad73a.png",
       "screenshots": [],
       "store_url": "https://store.playstation.com/en-tr/concept/10017658",
       "description": "Black Ops II - захватывающий переход в цифровой холодную войну. Ты вдруг оказываешься в мире, где технологии уже переписали правила боя.  \n\nИгра сначала вышла на ПК и теперь живёт и развивается на PS4 и PS5 - всё как в оригинале, только с мощью новых консолей.  \n\nМир, где тайны скрываются за экранами и каждый шаг - шаг к уничтожению или спасению. Ты уже здесь - просто включи и действуй. 💥",
@@ -790218,80 +790218,6 @@
       "from_vserent_cod": true
     },
     {
-      "id": "call-of-duty-ghost",
-      "slug": "call-of-duty-ghost",
-      "sku": "rent-call-of-duty-ghost",
-      "title": "Call of Duty Ghost PS4/PS5",
-      "platform": "PS4 и PS5",
-      "prices": {
-        "p2": {
-          "1": 200,
-          "7": 250,
-          "14": 400,
-          "21": 699,
-          "28": 799,
-          "56": 1438
-        },
-        "p3": {
-          "1": 280,
-          "7": 350,
-          "14": 500,
-          "21": 799,
-          "28": 899,
-          "56": 1618
-        }
-      },
-      "prices_p2": {
-        "1": 200,
-        "7": 250,
-        "14": 400,
-        "21": 699,
-        "28": 799,
-        "56": 1438
-      },
-      "prices_p3": {
-        "1": 280,
-        "7": 350,
-        "14": 500,
-        "21": 799,
-        "28": 899,
-        "56": 1618
-      },
-      "price_min": 200,
-      "lang_label": "На языке оригинала",
-      "genre": "Шутер",
-      "categories": [
-        "Call of Duty"
-      ],
-      "publisher": "Activision",
-      "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
-      "release_date": "",
-      "is_preorder": false,
-      "is_new": false,
-      "image_url": "https://static.tildacdn.com/stor3834-3265-4365-a662-646463373535/84707849.png",
-      "screenshots": [
-        "https://static.tildacdn.com/stor6434-6234-4631-b365-376639326136/72755470.jpg",
-        "https://static.tildacdn.com/stor3462-3666-4562-b561-306236373436/66033657.jpg",
-        "https://static.tildacdn.com/stor3539-6234-4064-a332-383466356233/47586790.jpg",
-        "https://static.tildacdn.com/stor6435-6564-4566-b139-616365306364/81226904.jpg",
-        "https://static.tildacdn.com/stor3436-6561-4437-b336-313239316166/45129969.jpg",
-        "https://static.tildacdn.com/stor3562-3466-4538-a230-373231336561/99823203.jpg",
-        "https://static.tildacdn.com/stor3633-6166-4131-a633-343631626461/98474954.jpg",
-        "https://static.tildacdn.com/stor3533-3963-4963-b130-316133366237/11037293.jpg",
-        "https://static.tildacdn.com/stor3366-3366-4133-a563-336465323161/30479435.jpg",
-        "https://static.tildacdn.com/stor6363-3037-4432-b461-623938326166/18502198.jpg"
-      ],
-      "store_url": "",
-      "description": "Call of Duty: Ghosts - возвращение легендарной серии в адреналин.  \n\nСражайся с друзьями от 2 до 18 игроков - плавная игра на 60 кадров в секунду, как в кино.  \n\nВходит в золотое издание: карты Onslaught, Nightfall и набор Волк.  \n\nЯзыки поддержки - английский, французский, немецкий, итальянский, испанский.  \nТребует загрузки до 12,8 ГБ - и готов к дуэли уже после первой загрузки. 🎮🔥",
-      "seo_title": "Call of Duty Ghost PS4/PS5 аренда игры",
-      "seo_descr": "Аренда Call of Duty Ghost PS4/PS5 на PlayStation.",
-      "external_id": "",
-      "catalog_added_at": "2020-01-01T00:00:00Z",
-      "from_vserent_cod": true
-    },
-    {
       "id": "call-of-duty-cold-war",
       "slug": "call-of-duty-cold-war",
       "sku": "rent-call-of-duty-cold-war",
@@ -790491,7 +790417,7 @@
         "https://static.tildacdn.com/stor3630-3439-4437-b563-363139616664/66565742.jpg"
       ],
       "store_url": "",
-      "description": "Приготовьтесь к самому масштабному военному шутеру в истории серии Call of Duty - Black Ops 3! Это не просто новая игра, это целая эпоха, где технологии будущего встречаются с классическим экшном. Вы отправитесь вместе со своим командой на необозримые космические пространства и погрузитесь в бесконечные подземелья Марса под лопатой.\n\nСистема мультиплеера здесь работает как часы, предлагая уникальные карты, которые сложно найти где-либо еще. Но главным героем игры стал «Искатель» - персонаж с невероятными способностями, который позволяет вам видеть сквозь стены и управлять врагами прямо из пепла.\n\nОсобенно стоит отметить новый режим «Битва за Марс», где можно захватывать целые базы. Это динамичная арена для командной игры, где каждый момент на счету, а победа зависит от тактики и скорости.",
+      "description": "Зомби в деле - и это не просто шутка.  \nCall of Duty: Black Ops III с дополнением Zombies Chronicles - полноценный ужас в каждом движении. У вас есть 8 переработанных карт для зомби-режима, 20 флаконов Liquid Divinium и два новых жевательных перка. Даже оружие можно подключить к камуфляжу «Улучшайзер» - специально для зомби.  \n\nКампания, сетевая игра и режим \"Зомби\" - всё на одном диске. Всё работает с PS4 и PS5, но онлайн-режим требует PlayStation Plus.  \n\nСистема включает DUALSHOCK 4 с вибрацией, поддержку HD-выходов и загрузку по правилам PlayStation Network - просто используйте, если согласны с условиями.",
       "seo_title": "Call of Duty Black Ops IIII PS4/PS5 аренда игры",
       "seo_descr": "Аренда Call of Duty Black Ops IIII PS4/PS5 на PlayStation.",
       "external_id": "",
