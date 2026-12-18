@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-18T09:20:49Z",
-  "generated_at": "2026-12-18T09:22:50Z",
-  "count": 11750,
+  "catalog_id": "2026-12-18T10:44:21Z",
+  "generated_at": "2026-12-18T10:47:02Z",
+  "count": 11754,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-18T09:22:17Z",
+      "catalog_added_at": "2026-12-18T10:45:52Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-18T09:22:17Z",
+      "catalog_added_at": "2026-12-18T10:45:52Z",
       "rent_days": [
         1,
         7,
@@ -4015,6 +4015,74 @@
       "catalog_added_at": "2026-12-17T22:22:14Z"
     },
     {
+      "id": "iron-void-silent-space",
+      "slug": "iron-void-silent-space",
+      "sku": "rent-iron-void-silent-space",
+      "title": "Iron Void: Silent Space PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Экшен, Экшен, Приключение",
+      "categories": [],
+      "publisher": "SONTEM EUROPE GmbH",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2614/bc8bdc091aef4c49ad81579db66a5ac8bf5ab721f399d1b1.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2614/6434f51c37937740a819d4736f5b7d4edf4f90c6537760d8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2614/cbcf4e2340d941b3892712dd289b7686be219ecbbf93b4a8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2614/9f9da0280a88133cee250b10354b63e715980f7e575ea51f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2614/03a07a5b9d0acee2fd48d2feec12078ebb8f13f315ffbf1a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2614/60f97e6b7261566eac12ce36c42a941fac1ec7b45c22b534.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2614/2a53f8440dfc65251dd8cc96de2c7bd6fc0c893160053d6c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202609/2614/9692158e59b26f615cd9ff04672bdc999b5fbc7944de7601.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020997",
+      "description": "Вселенная Игры в этом мире. Жесткая постапокалиптическая RPG с видом сверху, где каждый шаг требует решения и стратегии.\n\nВы играете за лидера отряда, пытающегося выжить в пустошах после разрушения цивилизации. Нужно совмещать тактические бои с исследованием опасной местности.\n\nСерьезный геймплей без лишнего флуда. Идеально для тех, кто любит решать головоломки и строить базу в одиночку или вместе с друзьями.",
+      "seo_title": "Iron Void: Silent Space PS5 аренда игры",
+      "seo_descr": "Аренда Iron Void: Silent Space PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-18T10:43:38Z"
+    },
+    {
       "id": "santa-claus-vs-aliens",
       "slug": "santa-claus-vs-aliens",
       "sku": "rent-santa-claus-vs-aliens",
@@ -4148,6 +4216,142 @@
       "seo_descr": "Аренда REDSTREAM DISPATCH PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-17T23:45:20Z"
+    },
+    {
+      "id": "rage-swarm",
+      "slug": "rage-swarm",
+      "sku": "rent-rage-swarm",
+      "title": "Rage Swarm PS4",
+      "platform": "PS4",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен, Казуальная, Приключение",
+      "categories": [],
+      "publisher": "QUBICGAMES SP. Z O.O.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 3.75,
+      "release_date": "17.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0209/fcbe1b7b4e97605e2c39d10b94e980d085d6e715b1aeaeb9.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0209/8aa9aeaaa350348cafe200f994da347aced12ea4ecbf4ae2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0209/f2f261acc45cf024383b212657897a1dd1c5f708bb8ec750.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0209/a2c1cfecdcb4455d7ac9ec92def9fb9ebf427bf5ed227ebd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0209/0ebcd3a6ae939dcc04c30ab225d0e71dfbfb5d63fe3365a8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0209/6d154f3f8ee275cb628d49c2b1f69be5f53a3ee626e6e9c1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0209/7e85727a08c10fcc839d1417f5b6bd33bd011715e4a407d4.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021382",
+      "description": "Rage Swarm на PlayStation 4 - это тот самый хаос, который ты ждешь с экранов своего телевизора. Запущенная в 2013 году студией Rage Studios, эта стратегическая игра сразу покорила игроков своим безумным динамиком.\n\nТы управляешь огромной армией разных существ: от голодных пауков до агрессивных паутинок и даже гигантского жука-костеря. Главная задача - не просто побеждать, а выживать в бесконечном цикле «создал - уничтожил - создал заново».\n\nКаждое следующее поколение врагов становится опаснее и умнее, но и ты получаешь новые способности для защиты своих колоний. Это уникальная смесь тактики, управления толпами и безумного визуального шума, которая отлично подходит для вечеринки с друзьями или одиночной игры за долгими часами.",
+      "seo_title": "Rage Swarm PS4 аренда игры",
+      "seo_descr": "Аренда Rage Swarm PS4 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-18T10:44:04Z"
+    },
+    {
+      "id": "pba-pro-bowling-2027",
+      "slug": "pba-pro-bowling-2027",
+      "sku": "rent-pba-pro-bowling-2027",
+      "title": "PBA Pro Bowling 2027 PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Спорт",
+      "categories": [],
+      "publisher": "Farsight Technologies",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 4.72,
+      "release_date": "17.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1322/25d51e3c5c6c4315879044f681223c02ac5651a553ee2498.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/1504/aa51654d42686f84890f210f01de7bfcbff168fca5ee53d3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/1504/d72d00673731975d697256cdf768b80ab1adcc67e16ba834.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/1504/14fc19c4a1c42d0af7b6a5b7b8a625f5f97f5f7b4e51c752.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/1504/126b96bb4db906bd36b1cb4538d350ac1eb285b6b67b5611.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/1504/e2d53560926b5af3ec5026b76115bafaf9bb401827fdd846.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/1504/787d0439336346867a81f87e414369b16289b10f41284910.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/1504/f98c62166f9e4582867fe60e434606778645db0af3896d2a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/1504/b1ff65bed9c53a128be620b46fd33b056bc61a07a92d9f8d.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019160",
+      "description": "Посмотри на эту игру от PBA Pro Bowling 2027 для PlayStation 5 - это настоящий спорт в цифровом виде, где каждый удар мяча имеет значение.\n\nОсобенность формата в том, что ты не просто бросишь шар - придется следовать жесткому регламенту профессионального бильярда и стараться набрать максимум очков за раунд.\n\nПолная реализация графики и физики позволяет чувствовать вес кеглей и траекторию мяча, создавая ощущение настоящего зала для серйорас.",
+      "seo_title": "PBA Pro Bowling 2027 PS5 аренда игры",
+      "seo_descr": "Аренда PBA Pro Bowling 2027 PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-18T10:43:51Z"
     },
     {
       "id": "myrummy-2",
@@ -4420,6 +4624,75 @@
       "seo_descr": "Аренда Christmas Cleanup PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-17T22:22:14Z"
+    },
+    {
+      "id": "brawlmancer",
+      "slug": "brawlmancer",
+      "sku": "rent-brawlmancer",
+      "title": "Brawlmancer PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Стратегия",
+      "categories": [],
+      "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 4.5,
+      "release_date": "17.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3012/71c953bb21592327d8ce6dac829f8136df8c602f962789d2.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/5978c5fa510f0a0ac5f0a0ef78440ceb0130049da6ebc92d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/116df265232c9783a022243898a7aa4a254dfd0e1029b228.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/484bdd77b6db468f63b6cd9d56aa61138893f8150634955b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/e29c8c33f73bf1ef26580c991bf26ccb60e01fa09bfe4909.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/7bff6f6d270ee5502bd48319f1e377eb5fa54d63ad0735cd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/7f006e1ee42b0948718a088be208b2864751a7c2be45d702.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/017d09898005c884eab42950e909eb4fe650c03063e9f4a1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/3013/5a698ba38b05ff8604b83c700b7d9661a53ea8465bcdf08d.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021856",
+      "description": "Тысяча бойцов, одна арена - и это далеко не конец истории. В «Бравл-мансере» каждый может стать легендой, выбирая из сотен классов с уникальными скиллами и открывая новые возможности в бесконечных боссах.\n\nМастерская прокачки персонажей развита до мелочей: строй свои собственные классы, подбирай редкие предметы и экспериментируй с талантами, чтобы превратить обычного игрока в непобедимого героя.\n\nБез унылых текстовых квестов - здесь только динамичные бои, эпические атаки и постоянное чувство азарта от каждого нового открытия.",
+      "seo_title": "Brawlmancer PS5 аренда игры",
+      "seo_descr": "Аренда Brawlmancer PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-18T10:43:21Z"
     },
     {
       "id": "aooni2",
