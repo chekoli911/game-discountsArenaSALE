@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-19T10:40:36Z",
-  "generated_at": "2026-12-19T10:43:20Z",
-  "count": 11758,
+  "catalog_id": "2026-12-19T10:58:08Z",
+  "generated_at": "2026-12-19T11:01:21Z",
+  "count": 11766,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-19T10:42:39Z",
+      "catalog_added_at": "2026-12-19T11:00:17Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-19T10:42:39Z",
+      "catalog_added_at": "2026-12-19T11:00:17Z",
       "rent_days": [
         1,
         7,
@@ -4015,6 +4015,279 @@
       "catalog_added_at": "2026-12-18T17:13:20Z"
     },
     {
+      "id": "not-our-kids",
+      "slug": "not-our-kids",
+      "sku": "rent-not-our-kids",
+      "title": "NOT OUR KIDS PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Хоррор",
+      "categories": [],
+      "publisher": "Pigeon Games S.L.",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "19.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1321/7c742b164c9a8f338ca70e1f17ffaed30438a03b4858b99e.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1409/8b7b42265c304977e6c2aa40f9bddf9285f0de97950c2ba0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1409/9c6f56c16f833fe4c9bbe9083c3ff143db2c4c85f6ef2b15.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1409/6fd8cf3a2b51dd381ec1f1bc0151e85c63ae89d159fc813e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1409/520402c473020200516bbecdb903ae5614a4e2d242abe656.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1409/bb4a01ad8ff0fa5595dc4898feab0dfa60435b009dfe3a41.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021100",
+      "description": "Вот не совсем то, что мы хотим видеть в нашем доме. Это история о том, как родители вынуждены вмешиваться, чтобы защитить своих детей от ужасающих сцен, которые они сами предпочли бы пропустить.\n\nСюжет пропитан жестокостью, насилом и моральной дичью, от которой хочется закрыть глаза и выключить свет. Реакция главных героев - это лишь начало кошмара, который затягивает на несколько часов без перерыва.\n\nЕсли вы хотите увлечься страшным кино или проверить предел терпения, этот диск для вас. А вот если ваша цель - спокойная семейная ночь, лучше потратьте время на что-нибудь другое.",
+      "seo_title": "NOT OUR KIDS PS4/PS5 аренда игры",
+      "seo_descr": "Аренда NOT OUR KIDS PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-19T10:57:39Z"
+    },
+    {
+      "id": "gas-n-cars",
+      "slug": "gas-n-cars",
+      "sku": "rent-gas-n-cars",
+      "title": "Gas N Cars PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Симулятор",
+      "categories": [],
+      "publisher": "KALANK",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "19.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0109/98a003671ee401b088d77e0fbcef136ac771b8f54d332a44.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0109/0922ae7bb2289b27d85b83069afe698dbf0673a19c47cc81.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0109/e2d703853cd45f6d1150f94c168cc9b105f309beb2c8e991.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0109/8fdbd418fdfe0971f8dea97fbc40cd7f8457b197a63b9bda.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0109/3d464edec8276fc7d44eb87b7d413ca2b18c80d5c504af07.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0109/335d0fc680a043a52e6e3301bb45aa347f7deb5a408fe8ac.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0109/f1f3b15e1fa431ffbd587ecc1de5c21265810567d87ed588.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0109/81583a32f14c6e025d636301cc9c56ae9dedae3e22f61b3e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0109/4d0cd7b8856ccb68d2829a7273c78156dfda7b37cc2c7e65.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021765",
+      "description": "На PlayStation 5 тебя ждет настоящий драйв от открытого мира Gas N'Cars. Здесь городок живой, полная жизнь и бесконечные возможности для безумных гонок.\n\nПросто собери свою машину мечты и отправляйся на самые экстремальные трассы. Готовься к ярким столкновениям и ощущению абсолютной свободы!",
+      "seo_title": "Gas N Cars PS5 аренда игры",
+      "seo_descr": "Аренда Gas N Cars PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-19T10:56:55Z"
+    },
+    {
+      "id": "village-merchant",
+      "slug": "village-merchant",
+      "sku": "rent-village-merchant",
+      "title": "Village Merchant PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Симулятор",
+      "categories": [],
+      "publisher": "PlayWay plc",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 2.83,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1306/2412bc228025d407cab3938f4c510aae55c8308cc7985e00.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0609/658feb3414c3ea5f7f33857089444ee3f8c0d49179cf98b7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0609/c2021e699519565e8f6d68da5a8152e4bbe34515cdff52e1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0609/b75ae3f77840a9d6e23d000898b2453efe95665a88344270.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0609/525c22e8a71e14642a1f60be3649a2d905fe6ddf5a1f7f53.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0609/be46e5a2ca3dc58647fb961558f93882b7844fd3fd576534.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0609/664a4a88037984dd15f6e9999575d1d467dc4a8ee9659f4f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0609/62cf2356e2b78c868a2512ca8441c7218167538c2271fa44.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0609/2b0a1e9be15d0d7246ed1d2dee00bf36ec621573d283dc92.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020737",
+      "description": "Вот она, Village Merchant на PlayStation 5! Это та самая история о торговле с дикарями в мире-песочнице, где можно строить свои империи прямо из палок и камней.\n\nВы играете за фермера, который пытается выжить среди диких племен. Нужно договариваться с разными народами, торговать ресурсами, строить дома и защищать свой поселок от нападений. Здесь нет жесткого сюжета - всё зависит только от ваших решений.\n\nВсё это реализуется на мощном PS5 с отличной графикой и динамичным управлением. Идеально подходит для тех, кто любит расслабленно строить свои миры и общаться с соседями по экрану.",
+      "seo_title": "Village Merchant PS5 аренда игры",
+      "seo_descr": "Аренда Village Merchant PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-19T10:56:39Z"
+    },
+    {
+      "id": "race-condition",
+      "slug": "race-condition",
+      "sku": "rent-race-condition",
+      "title": "Race Condition PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Симулятор, Гонки, Аркада",
+      "categories": [],
+      "publisher": "Q&A Sp. z o.o.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 3.0,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1020/380c1fe24548f8c07a43ad09568a4200fd1bb2126516f5e4.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0815/51f196637121c1b5d39b97d105a569cc3c217733f596747f.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0815/428c15bc5c2d62b6f8a0a5e1d11eb7f920c094fcda0e1fe2.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0815/8c417c7c30394b5fd8fd409cf310b80f5599fba279eccd6e.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0815/5be4dacf73d22a8bdc43493145b33b850f5b1ee62136a716.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0815/826d5479deb9f5353ff1a8de2c93da18c49138122fa214c3.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0815/58f6f65ad101bd2f459dd92434ffcd1473eca5ab82363a91.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0815/675b15dde890c40782b75c6e2e163ebceb2768c857553bb4.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0815/0732a7ead778046b4772d6a3bbd7baf791e321b88d4da013.jpeg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021149",
+      "description": "Здесь тот самый момент в гонке, когда всё зависит от миллисекунд. Ты не просто управляешь машинами на трассе, ты должен быть быстрее всех, кто только смог добраться до старта перед началом.\n\nСерьезные реалистичные симуляторы с физикой, которая заставляет задуматься, и атмосфера настоящего автоспорта, где каждая ошибка стоит очень дорого.\n\nПодключи гейпад к консоли и расставь машины на старте - время не ждет никого, кроме тех, кто действительно готов поехать.",
+      "seo_title": "Race Condition PS5 аренда игры",
+      "seo_descr": "Аренда Race Condition PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-19T10:57:55Z"
+    },
+    {
       "id": "quartet",
       "slug": "quartet",
       "sku": "rent-quartet",
@@ -4153,6 +4426,144 @@
       "catalog_added_at": "2026-12-18T22:54:00Z"
     },
     {
+      "id": "nitro-drift-racer",
+      "slug": "nitro-drift-racer",
+      "sku": "rent-nitro-drift-racer",
+      "title": "Nitro Drift Racer PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Гонки",
+      "categories": [],
+      "publisher": "Benoit Varasse trading as Pix Arts",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1002/c2cba58cca033740ebc9a4a03d28efa5a6d53a8d2df9d6bf.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1002/65b01e02a04b8522d78bf8bd7f3f2a75134fb7b0761e055d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1002/626db280c850f929dc255c197e95220a814718d99254143c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1002/ab9ad837b355b673dcb064acf3cabcc7f45c9475bd07f58c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1002/0c17c85aebee7b3e8c913f8a4b6449c7b0e3c73cb1d453a6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1002/a398310a4ce353aa2ad0fa1ef1eebb21ed2935431b8dcae3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1002/efdb004e1ae65b01b204d7dea44c99dfac0891084c6ecdaa.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1002/a856a97c907ee00d68a734b6e165388e98997dc5339cffc5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1002/ef49652f651aa780892fc38770d784f85dff95ebc932c357.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021936",
+      "description": "Nitro Drift Racer на PlayStation 5 - это настоящий адrenalin-тренинг, где каждая секунда полна драйва и опасности. За рулем агрессивного гоночного болида ты будешь не просто ехать быстро, а буквально «выкручиваться» из поворотов, чтобы удерживать трек.\n\nВ игре собраны тысячи уникальных автомобилей с отличной графикой, которая раскрывается во всей красе на консоли PS5. Подготовься к плотным перестрелкам: столкновения здесь не просто случаются, они становятся частью стратегии и приносят реальные очки.\n\nГлавное - это свобода действий и ощущение скорости, которое невозможно передать словами. Сядь за руль Nitro Drift Racer и почувствуй, как сердце бьется в такт с мотором твоего болида.",
+      "seo_title": "Nitro Drift Racer PS5 аренда игры",
+      "seo_descr": "Аренда Nitro Drift Racer PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-19T10:56:22Z"
+    },
+    {
+      "id": "minigolf-brake",
+      "slug": "minigolf-brake",
+      "sku": "rent-minigolf-brake",
+      "title": "Minigolf Brake! PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Спорт",
+      "categories": [],
+      "publisher": "Revulo Games sp. z o. o.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1014/9d768cde0c2325f4fa3e7bbfc23a42d0a7c9e9c3f6d76652.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1013/581b5f9215cc92b061bd3b2317c3775b9373c5d2dfe96397.JPEG",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1013/ade97dfaf632ca43637b8c6ed68b9a15066a7668fb649aa0.JPEG",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1013/c885f49bfd39ae25f304d291fd6b2d9e19a94c741ba7ee23.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1013/a8bf91dfd9e86cf42980d603052357eb283f12704829f748.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1013/9e882c674b9237556f91190028aa614b4037dc25d82f7c42.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1013/684283ea037891f6af6db9574f8173272b6330f78945b9d1.JPEG",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1013/2318b5fba8de77d88405f1cabc3babc2fe0adf27b26deb8a.JPEG",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1013/6a2d52dfc3df7552ae98a51f5aa07c66220b823bc1be347f.JPEG"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021538",
+      "description": "Взрывной мини-гольф, который просто взрывает мозг! Minigolf Brake! - это не про размер поля, а про бесконечные трюки и моменты, когда ты реально не можешь остановиться.\n\nТы едешь с такой скоростью, что кажется, будто машину развезло по всей карте. Но тут начинается самое интересное: нужно уворачиваться от препятствий и останавливаться в последнюю секунду перед луной.\n\nЭто смесь гонки и экстремального гоночного гола на одном поле. Ты будешь смеяться до слез, делать опасные маневры и радоваться каждой победе над машиной-агрессором.",
+      "seo_title": "Minigolf Brake! PS5 аренда игры",
+      "seo_descr": "Аренда Minigolf Brake! PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-19T10:57:23Z"
+    },
+    {
       "id": "iron-void-silent-space",
       "slug": "iron-void-silent-space",
       "sku": "rent-iron-void-silent-space",
@@ -4219,6 +4630,144 @@
       "seo_descr": "Аренда Iron Void: Silent Space PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-18T16:59:48Z"
+    },
+    {
+      "id": "iron-saga-vs",
+      "slug": "iron-saga-vs",
+      "sku": "rent-iron-saga-vs",
+      "title": "Iron Saga VS PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Файтинг",
+      "categories": [],
+      "publisher": "Hangzhou Yuzun Information Technology Co., Ltd.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 3.0,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1605/572a3cefb329cb06ecef97d7de8f90da2327fb9e7425319d.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1604/e32e5ba73264ad7874c26e700c888057b80102dca28173f9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1604/600a836da45c8c0072852de49cf24b1353ffba91d9defa34.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1604/ff0af6a23976014c63c405b12a145171c5661b46c1664a85.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1604/e7eddefcf0412172e2b308cb727e9291399725dddcda5860.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1814/c0ddc4b8e467e885598854a30f9a98a06f68a76411c9a10c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1814/94a304e8ad6fce54578c747a3c0a18bc5be93e6e7086a42d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1814/5eb14fedcc24e4dfe215fa70d744d52328acc0664bf6746e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1814/c612a10062a3153050521849daa31a01912cd432c35fcb27.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10015851",
+      "description": "Ты не предоставил основной текст поста, который нужно отредактировать или адаптировать под формат карточки аренды. В сообщении остался только заголовок «Iron Saga VS PS5».\n\nПожалуйста, напиши саму историю или информацию о игре Iron Saga, и я с радостью переделаю её в живой и короткое описание для твоего канала.",
+      "seo_title": "Iron Saga VS PS5 аренда игры",
+      "seo_descr": "Аренда Iron Saga VS PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-19T10:56:11Z"
+    },
+    {
+      "id": "haunted-but-sorted",
+      "slug": "haunted-but-sorted",
+      "sku": "rent-haunted-but-sorted",
+      "title": "Haunted! But Sorted. PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке!",
+      "genre": "Головоломка, Хоррор",
+      "categories": [],
+      "publisher": "Wellborn Creative Limited",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0501/6ebf6222de844968f84a8f3eb0bea72e1f19335de0f6f130.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2819/a9765f8a6e5eb6d7373ba781c4b07f8caa002fa2a28d265c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2819/a61d5fc1b44cdb6341d27779bc8d3d66f5b8fbd7eb04790c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2819/0a33e1f9d079cc555d30af10828f6f904be6ff5416b51d22.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2819/204257002ed4c04770bc26dac4387cabb0f20e564b99a170.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2819/24f460dcd999a7f5381d372d8d7d3cbc26c671dac61a10c2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0716/c360d942b8dfb12261be6549c4a20d664e9a3972954683c8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0716/3176e0303b91fa61e2312dfcdcc99bc864c1b32f74d19cea.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0716/1a23e6639d49d54ef61a8af3bac548fcfac531d852745e44.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021840",
+      "description": "Представьте, что вы просыпаетесь в гостинице с ужасным предчувствием: вам предстоит выжить до наступления рассвета вместе с неумолимым маньяком. Это и есть суть «Haunted! But Sorted» от Klei Entertainment - психологический хоррор с элементами абсурда, где логика и юмор спасают вас от кошмара.\n\nИгра предлагает уникальный геймплей: в каждой из 13 локаций вам нужно будет найти ключи, открыть двери и добраться до выхода. Но главный враг - это не призраки или монстры, а ваше собственное безумие и психическая стабильность.",
+      "seo_title": "Haunted! But Sorted. PS5 аренда игры",
+      "seo_descr": "Аренда Haunted! But Sorted. PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-19T10:57:06Z"
     },
     {
       "id": "dimensionals",
