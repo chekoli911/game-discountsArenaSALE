@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-18",
-  "updated_at": "2026-12-18T15:34:01.156204+03:00",
+  "built_date_msk": "2026-12-19",
+  "updated_at": "2026-12-19T03:00:22.339913+03:00",
   "days": 10,
   "count": 9,
   "items": [
     {
       "rank": 1,
-      "pct": 25,
+      "pct": 22,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -18,7 +18,7 @@
     },
     {
       "rank": 2,
-      "pct": 20,
+      "pct": 19,
       "title": "REANIMAL: The Prisoner PS5",
       "title_src": "REANIMAL: The Prisoner PS5",
       "slug": "reanimal-the-prisoner",
@@ -28,7 +28,7 @@
     },
     {
       "rank": 3,
-      "pct": 15,
+      "pct": 14,
       "title": "007 First Light PS5",
       "title_src": "007 First Light PS5",
       "slug": "007-first-light",
@@ -38,6 +38,16 @@
     },
     {
       "rank": 5,
+      "pct": 10,
+      "title": "Phantom Blade Zero PS5",
+      "title_src": "Phantom Blade Zero PS5",
+      "slug": "phantom-blade-zero",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/8ea15bce1b7336894aa364867c03a3ea32ecd2f1455a4333.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 6,
       "pct": 5,
       "title": "Rayman Legends Retold PS5",
       "title_src": "Rayman Legends Retold PS5",
@@ -47,7 +57,7 @@
       "price_day": 591
     },
     {
-      "rank": 6,
+      "rank": 7,
       "pct": 5,
       "title": "Twin Mirror PS4",
       "title_src": "Twin Mirror PS4/PS5",
@@ -57,7 +67,17 @@
       "price_day": 280
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "pct": 5,
+      "title": "CONTROL Resonant PS5",
+      "title_src": "CONTROL Resonant PS5",
+      "slug": "control-resonant",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 9,
       "pct": 5,
       "title": "The Evil Within 2 PS4",
       "title_src": "The Evil Within 2 PS4",
@@ -67,32 +87,12 @@
       "price_day": 200
     },
     {
-      "rank": 8,
+      "rank": 10,
       "pct": 5,
       "title": "LEGO Harry Potter Collection PS5",
       "title_src": "LEGO Harry Potter Collection PS5",
       "slug": "lego-harry-potter-collection",
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2817/3ed20bb3b43ca71d45872ed6a5c2c3ca52ff9123814cafd1.png",
-      "price_min": 200,
-      "price_day": 200
-    },
-    {
-      "rank": 9,
-      "pct": 5,
-      "title": "Far Cry New Dawn PS4",
-      "title_src": "Far Cry 5 + New Dawn PS4/PS5",
-      "slug": "far-cry-new-dawn",
-      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA13885_00/2/i_26f5de10bfd55ff9d0bbbb6f253ef91fa6cb93dad780eb8a2f002aa3f6e9e5a0/i/icon0.png",
-      "price_min": 697,
-      "price_day": 697
-    },
-    {
-      "rank": 10,
-      "pct": 5,
-      "title": "DIRT 5 PS4/PS5",
-      "title_src": "Dirt 5 PS4/PS5",
-      "slug": "dirt-5",
-      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202007/2111/AU9y67cQ8s4t6S0Tg2peRQ5s.png",
       "price_min": 200,
       "price_day": 200
     }
