@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T06:51:56+03:00",
-  "updated_at_msk": "19.12.2026 06:51",
+  "updated_at": "2026-12-19T07:52:07+03:00",
+  "updated_at_msk": "19.12.2026 07:52",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3942,
+  "total": 3943,
   "unique_games": 1261,
   "in_demand": 293,
   "one_off": 771,
@@ -3663,7 +3663,7 @@
       "title": "UFC 6 Ultimate Edition PS5",
       "item_id": "8277145222",
       "url": "https://avito.ru/1/igry_pristavki_i_programmy/ufc_6_ultimate_edition_ps5_8277145222",
-      "count": 72,
+      "count": 73,
       "demand": "high",
       "avg_price": 257,
       "min_price": 257,
@@ -3893,7 +3893,7 @@
         68,
         68,
         72,
-        72
+        73
       ],
       "hourly": [
         0,
@@ -4097,7 +4097,7 @@
         0,
         0,
         4,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -4304,7 +4304,7 @@
         257
       ],
       "first_at": "2026-08-18T10:07:46+03:00",
-      "last_at": "2026-12-18T21:21:37+03:00"
+      "last_at": "2026-12-19T06:59:53+03:00"
     },
     {
       "id": "nba-2k27-ultra-edition-ps5",
@@ -795554,6 +795554,12 @@
   ],
   "recent": [
     {
+      "title": "UFC 6 Ultimate Edition PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-19T06:59:53+03:00"
+    },
+    {
       "title": "The House of Da Vinci PS5",
       "price": 257,
       "price_string": "257 ₽",
@@ -795786,12 +795792,6 @@
       "price": 200,
       "price_string": "200 ₽",
       "at": "2026-12-17T05:56:01+03:00"
-    },
-    {
-      "title": "Forza Horizon 6 PS5",
-      "price": 591,
-      "price_string": "591 ₽",
-      "at": "2026-12-17T03:45:06+03:00"
     }
   ]
 }
