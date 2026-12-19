@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T20:55:14+03:00",
-  "updated_at_msk": "19.12.2026 20:55",
+  "updated_at": "2026-12-19T21:55:21+03:00",
+  "updated_at_msk": "19.12.2026 21:55",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 3962,
+  "total": 3963,
   "unique_games": 1265,
   "in_demand": 294,
   "one_off": 771,
@@ -7551,7 +7551,7 @@
       "title": "FIFA 22 Ultimate Edition PS4/PS5",
       "item_id": "3893664760",
       "url": "https://avito.ru/1/igry_pristavki_i_programmy/fifa_22_ultimate_edition_ps4ps5_3893664760",
-      "count": 42,
+      "count": 43,
       "demand": "high",
       "avg_price": 208,
       "min_price": 200,
@@ -7781,7 +7781,7 @@
         40,
         40,
         41,
-        42
+        43
       ],
       "hourly": [
         0,
@@ -7985,7 +7985,7 @@
         0,
         0,
         1,
-        1
+        2
       ],
       "price_series": [
         null,
@@ -8192,7 +8192,7 @@
         200
       ],
       "first_at": "2026-07-03T18:47:04+03:00",
-      "last_at": "2026-12-19T17:42:27+03:00"
+      "last_at": "2026-12-19T21:40:55+03:00"
     },
     {
       "id": "nba-2k27-ps5",
@@ -798082,6 +798082,12 @@
   ],
   "recent": [
     {
+      "title": "FIFA 22 Ultimate Edition PS4/PS5",
+      "price": 200,
+      "price_string": "200 ₽",
+      "at": "2026-12-19T21:40:55+03:00"
+    },
+    {
       "title": "Pathologic 2 PS4",
       "price": 257,
       "price_string": "257 ₽",
@@ -798314,12 +798320,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-18T12:11:38+03:00"
-    },
-    {
-      "title": "My Little Pony: A Zephyr Heights Mystery PS4/PS5",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-18T07:20:09+03:00"
     }
   ]
 }
