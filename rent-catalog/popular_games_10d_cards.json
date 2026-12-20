@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-19",
-  "updated_at": "2026-12-19T03:00:22.339913+03:00",
+  "built_date_msk": "2026-12-20",
+  "updated_at": "2026-12-20T03:00:45.395187+03:00",
   "days": 10,
   "count": 9,
   "items": [
     {
       "rank": 1,
-      "pct": 22,
+      "pct": 20,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -17,18 +17,8 @@
       "price_day": 874
     },
     {
-      "rank": 2,
-      "pct": 19,
-      "title": "REANIMAL: The Prisoner PS5",
-      "title_src": "REANIMAL: The Prisoner PS5",
-      "slug": "reanimal-the-prisoner",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1609/0185a2283b294c0d3252a8477023c6ee4c2389274cc25f6e.png",
-      "price_min": 279,
-      "price_day": 279
-    },
-    {
       "rank": 3,
-      "pct": 14,
+      "pct": 12,
       "title": "007 First Light PS5",
       "title_src": "007 First Light PS5",
       "slug": "007-first-light",
@@ -37,8 +27,18 @@
       "price_day": 392
     },
     {
+      "rank": 4,
+      "pct": 12,
+      "title": "REANIMAL: The Prisoner PS5",
+      "title_src": "REANIMAL: The Prisoner PS5",
+      "slug": "reanimal-the-prisoner",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1609/0185a2283b294c0d3252a8477023c6ee4c2389274cc25f6e.png",
+      "price_min": 279,
+      "price_day": 279
+    },
+    {
       "rank": 5,
-      "pct": 10,
+      "pct": 8,
       "title": "Phantom Blade Zero PS5",
       "title_src": "Phantom Blade Zero PS5",
       "slug": "phantom-blade-zero",
@@ -48,7 +48,37 @@
     },
     {
       "rank": 6,
-      "pct": 5,
+      "pct": 8,
+      "title": "REANIMAL PS5",
+      "title_src": "REANIMAL PS5",
+      "slug": "reanimal",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2010/3574955c64a46d1405b273ce98314c3e29b699be4ad12812.png",
+      "price_min": 279,
+      "price_day": 279
+    },
+    {
+      "rank": 7,
+      "pct": 8,
+      "title": "Winx Club: The Magic is Back PS5",
+      "title_src": "Winx Club: The Magic is Back PS5",
+      "slug": "winx-club-the-magic-is-back",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0316/068121f8de15649be4b2ad3f34c70a8eab5d9e567d5b19a6.png",
+      "price_min": 286,
+      "price_day": 286
+    },
+    {
+      "rank": 8,
+      "pct": 8,
+      "title": "BeamNG.drive PS5",
+      "title_src": "BeamNG.drive PS5",
+      "slug": "beamng-drive",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2516/4f7bccbd06cdd2bcb1abfe25179c31c12ea3b4cfae75b286.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 9,
+      "pct": 4,
       "title": "Rayman Legends Retold PS5",
       "title_src": "Rayman Legends Retold PS5",
       "slug": "rayman-legends-retold",
@@ -57,44 +87,14 @@
       "price_day": 591
     },
     {
-      "rank": 7,
-      "pct": 5,
+      "rank": 10,
+      "pct": 4,
       "title": "Twin Mirror PS4",
       "title_src": "Twin Mirror PS4/PS5",
       "slug": "twin-mirror",
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/1202/z5tGmstkqZ5YZ8U4DvKNcpbZ.png",
       "price_min": 280,
       "price_day": 280
-    },
-    {
-      "rank": 8,
-      "pct": 5,
-      "title": "CONTROL Resonant PS5",
-      "title_src": "CONTROL Resonant PS5",
-      "slug": "control-resonant",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
-      "rank": 9,
-      "pct": 5,
-      "title": "The Evil Within 2 PS4",
-      "title_src": "The Evil Within 2 PS4",
-      "slug": "the-evil-within-2",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0100/iLBYSuHyeGG5CVXTkSm4MKTo.png",
-      "price_min": 200,
-      "price_day": 200
-    },
-    {
-      "rank": 10,
-      "pct": 5,
-      "title": "LEGO Harry Potter Collection PS5",
-      "title_src": "LEGO Harry Potter Collection PS5",
-      "slug": "lego-harry-potter-collection",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2817/3ed20bb3b43ca71d45872ed6a5c2c3ca52ff9123814cafd1.png",
-      "price_min": 200,
-      "price_day": 200
     }
   ]
 }
