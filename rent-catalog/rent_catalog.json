@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-20T10:03:19Z",
-  "generated_at": "2026-12-20T10:05:40Z",
-  "count": 11766,
+  "catalog_id": "2026-12-20T10:44:10Z",
+  "generated_at": "2026-12-20T10:46:43Z",
+  "count": 11767,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-20T10:05:11Z",
+      "catalog_added_at": "2026-12-20T10:45:55Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-20T10:05:11Z",
+      "catalog_added_at": "2026-12-20T10:45:55Z",
       "rent_days": [
         1,
         7,
@@ -4013,6 +4013,75 @@
       "seo_descr": "Аренда 13Z: The Zodiac Trials Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-18T17:13:20Z"
+    },
+    {
+      "id": "galactic-glory-colosseum",
+      "slug": "galactic-glory-colosseum",
+      "sku": "rent-galactic-glory-colosseum",
+      "title": "GALACTIC GLORY: COLOSSEUM PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Стратегия",
+      "categories": [],
+      "publisher": "Pigeon Games S.L.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "20.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1217/7d01ad76d65ff07fbe1b19e04e58f89576bbb3b339753e73.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1217/8998da2e04a1595e6a1cd9c6672467ece08eb522a1026972.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1217/3b1b57f7922fbab73251058ec07b5da44b8426a9252bf415.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1217/2d66f3cdb5b4ab223b810cbc08b13eb858d51173eb2a3e39.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1217/55bfd0b3fb430594193ed155057c8c200b6f2a5148705419.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1217/46bcd61d7d855ba859603e70d30881b76362ee0af4a15e16.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1217/418723335cded98c4e59e9a882499335cfccbe48a681c8c4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1217/6b43a0be68a2d2aaffebb753d324f68a915f78a56d1ddd17.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1217/e6fea83870c9cee558e9a3a075ea700a0b1cd0d8524b8b3d.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021956",
+      "description": "Вселенная в огне! В «Galactic Glory: Colosseum» на PS5 - это не про космос, а про грязь и драки. Представьте себе древний арена, где полон бардака, крови и безумных схваток. Никакой романтики и звездных войн здесь нет, только чистая фанатичная борьба за славу.\n\nВаша задача проста: выбраться из этой лютых битв, выжить среди толпы врагов и стать легендой этого места. Игра захватывает с первых минут своим безумным сюжетом и уникальной механикой боя. Это яркий, шумный и невероятно веселый проект от создателей «Dying Light».\n\nПогрузитесь в этот хаос прямо сейчас!",
+      "seo_title": "GALACTIC GLORY: COLOSSEUM PS5 аренда игры",
+      "seo_descr": "Аренда GALACTIC GLORY: COLOSSEUM PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-20T10:34:38Z"
     },
     {
       "id": "pro-roulette",
