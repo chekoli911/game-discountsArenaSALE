@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-20T03:34:26Z",
-  "generated_at": "2026-12-20T03:36:45Z",
-  "count": 11766,
+  "catalog_id": "2026-12-20T04:44:08Z",
+  "generated_at": "2026-12-20T04:48:09Z",
+  "count": 11767,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-20T03:36:14Z",
+      "catalog_added_at": "2026-12-20T04:45:56Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-20T03:36:14Z",
+      "catalog_added_at": "2026-12-20T04:45:56Z",
       "rent_days": [
         1,
         7,
@@ -4015,6 +4015,71 @@
       "catalog_added_at": "2026-12-18T17:13:20Z"
     },
     {
+      "id": "pro-roulette",
+      "slug": "pro-roulette",
+      "sku": "rent-pro-roulette",
+      "title": "Pro Roulette PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Party",
+      "categories": [],
+      "publisher": "Benoit Varasse trading as Pix Arts",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "19.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1104/91c88f185370f082fb5746926c53948131a08f30e92248f1.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1104/8560bea4d84aca8ce83c3fbb9707c0b2cc64a1f5f05431fa.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1104/a104dfaef1909c7925bfdb4fccc6534f7daa6a2636dec463.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1104/d2368df4a569d05a8af87ab43ba787a1397850739beb5085.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1104/80ea293e66e40a289e946a586c21275e657f527bfe5f7ffa.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021996",
+      "description": "Вот вам Pro Roulette на PlayStation 5. Это не просто казино, а настоящий кибер-клуб с огромным количеством игроков, которые играют одновременно. Здесь нет привычных «шестерок» и строгих правил - всё движется по своим законам, но честность всегда в приоритете.\n\nУправление интуитивное: нажимайте пробел, чтобы играть, Ctrl - для паузы. Игра работает плавно даже при большом количестве участников.",
+      "seo_title": "Pro Roulette PS5 аренда игры",
+      "seo_descr": "Аренда Pro Roulette PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-20T04:47:57Z"
+    },
+    {
       "id": "not-our-kids",
       "slug": "not-our-kids",
       "sku": "rent-not-our-kids",
@@ -4055,13 +4120,13 @@
         "56": 3479
       },
       "price_min": 697,
-      "lang_label": "",
+      "lang_label": "На русском языке! (субтитры)",
       "genre": "Хоррор",
       "categories": [],
       "publisher": "Pigeon Games S.L.",
       "voice": "",
-      "text_translation": "",
-      "rating": 0.0,
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
       "release_date": "19.12.2026",
       "is_preorder": false,
       "is_new": true,
