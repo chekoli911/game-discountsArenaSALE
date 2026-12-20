@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-20T22:32:24Z",
-  "generated_at": "2026-12-20T22:33:42Z",
-  "count": 11767,
+  "catalog_id": "2026-12-20T22:48:35Z",
+  "generated_at": "2026-12-20T22:51:05Z",
+  "count": 11768,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-20T22:33:13Z",
+      "catalog_added_at": "2026-12-20T22:50:24Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-20T22:33:13Z",
+      "catalog_added_at": "2026-12-20T22:50:24Z",
       "rent_days": [
         1,
         7,
@@ -4082,6 +4082,72 @@
       "seo_descr": "Аренда GALACTIC GLORY: COLOSSEUM PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-20T10:46:26Z"
+    },
+    {
+      "id": "dungeonbox",
+      "slug": "dungeonbox",
+      "sku": "rent-dungeonbox",
+      "title": "DungeonBox PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке!",
+      "genre": "Ролевая игра, Party",
+      "categories": [],
+      "publisher": "Foxtail Games LLC",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "20.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0821/65e702b244cc72145dc79a2ddbbe038d524f3af0fa9aa11a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0821/4ee093a86f900726e7475b026755ea101be2ac8f930e808e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0821/aa01ef34823c1849730157f43f5a18cb7dac757e525a5a31.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0821/b7073278522558406e16e577455aaf1a73bfbe9eaf6cd5f3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0821/ba31ed9b2e13cec3623279b8ff66df9aa32f1ab50e8dadc5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0821/0f5d07787c5a1a3c98c93ca9d5ebf7bdae7ed6a0ce68a208.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020780",
+      "description": "Представь себе RPG-адреналин в чистом виде! DungeonBox на консоли PlayStation - это не просто игра, а целый мир приключений, где тебя ожидают бесконечные подземелья, сложные боссы и эпические сражения.\n\nЗдесь каждый герой уникален, а враги поджидают на каждом повороте. Геймплей динамичный и захватывающий: ты будешь выживать в опасных локациях, собирать трофеи и добивать самых сильных монстров, чтобы стать настоящим мастером подземелий.\n\nЭто идеальное место для тех, кто любит настоящую ролевую игру с глубоким сюжетом и безграничной свободой действий. Только лезь туда - там всегда что-то интересное ждет!",
+      "seo_title": "DungeonBox PS5 аренда игры",
+      "seo_descr": "Аренда DungeonBox PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-20T22:34:52Z"
     },
     {
       "id": "pro-roulette",
