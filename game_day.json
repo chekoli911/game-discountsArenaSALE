@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T02:06:28Z",
-  "server_time_utc": "2026-12-20T02:06:28Z",
+  "updated_at": "2026-12-21T02:03:08Z",
+  "server_time_utc": "2026-12-21T02:03:08Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-21T02:00:00Z",
-  "expires_at": "2026-12-21T02:00:00Z",
+  "next_rotation_at": "2026-12-22T02:00:00Z",
+  "expires_at": "2026-12-22T02:00:00Z",
   "prices_p2": {
     "7": 200,
     "14": 300,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-21T02:00:00Z"
+    "next_rotation_at": "2026-12-22T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "the-sinking-city-deluxe-ps5",
+      "title": "The Sinking City Deluxe PS5",
+      "description": "The Sinking City Deluxe PS5 - мрачный детективный триллер по мотивам вселенной Г. Ф. Лавкрафта. Полузатопленный Окмонт оказался во власти сверхъестественных сил, а вам предстоит выяснить, что свело его жителей с ума.\n\nИсследуйте открытый город пешком, на лодке и в водолазном костюме, собирайте улики и распутывайте дела, полагаясь на собственную интуицию. Ваши решения влияют на расследование, поэтому каждый случай можно пройти по-разному.\n\nВ борьбе с кошмарными созданиями пригодится арсенал оружия 1920-х годов. Но главная опасность скрывается не только вокруг, но и внутри сознания самого детектива.",
+      "image_url": "https://static.tildacdn.com/stor3333-6466-4635-b266-303564376532/63654241.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202501/1610/cfe29ff96367cd09713cf6ab53ef493822cea66f22b43684.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202501/1610/1ebad626ee38a1406630682ac9c31177bf8a436191ec5a2c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202501/1610/03ebb6326e394118a9bb9db0d678b8a1a2b4e07717e988a2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202501/1610/61927b51db99e5d428aa8704d2a21dce18700f24fb5d4508.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202501/1610/dd056087627e6b2224b949442b054218dee88335d881c0c4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202501/1610/3e01bf732693ef4a01cec9c3e04cd59b77bd1c51f2bd766e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202501/1610/6f7d3793e6152204ce1199a932b76c52b6f742c7fc3348e8.jpg"
+      ],
+      "release_date": "19/2/2021",
+      "publisher": "FROGWARES IRELAND LTD",
+      "platforms": "PS5",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.08,
+      "store_url": "https://store.playstation.com/en-tr/concept/10001340",
+      "tilda_uid": "862295760362",
+      "sku": "",
+      "external_id": "rtDEbXktztPEVzMY7lxM",
+      "url": "http://arenapsgm.ru/tproduct/862295760362-the-sinking-city-deluxe-ps5",
+      "expires_at": "2026-12-22T02:00:00Z",
+      "published_at": "2026-12-21T02:03:08Z",
+      "prices": {
+        "p2": {
+          "7": 200,
+          "14": 300,
+          "21": 400,
+          "28": 500
+        },
+        "p3": {
+          "7": 300,
+          "14": 400,
+          "21": 500,
+          "28": 600
+        }
+      },
+      "prices_p2": {
+        "7": 200,
+        "14": 300,
+        "21": 400,
+        "28": 500
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "The Sinking City Deluxe для PS5 - мрачный детективный триллер во вселенной Г. Ф. Лавкрафта. Исследуйте полузатопленный Окмонт, собирайте улики и выясняйте, что довело его жителей до безумия.\n\nГород можно изучать пешком, на лодке и в водолазном костюме, а решения влияют на ход расследований. Сражаться с кошмарными существами поможет оружие 1920-х годов…"
+    }
+  ],
+  "history": [
     {
       "slug": "fortnite-1-000-v-bucks",
       "title": "Fortnite - 1,000 V-Bucks",
@@ -50,34 +103,31 @@
       "sku": "",
       "external_id": "oMktUzaZCPccbMFFBOIt",
       "url": "http://arenapsgm.ru/cardplaystationnetwork/tproduct/956084581252-fortnite-1-000-v-bucks",
-      "expires_at": "2026-12-21T02:00:00Z",
       "published_at": "2026-12-20T02:06:28Z",
       "prices": {
         "p2": {
-          "7": 200,
-          "14": 300,
-          "21": 400,
-          "28": 500
+          "7": 0,
+          "14": 0,
+          "21": 0,
+          "28": 0
         },
         "p3": {
-          "7": 300,
-          "14": 400,
-          "21": 500,
-          "28": 600
+          "7": 0,
+          "14": 0,
+          "21": 0,
+          "28": 0
         }
       },
       "prices_p2": {
-        "7": 200,
-        "14": 300,
-        "21": 400,
-        "28": 500
+        "7": 0,
+        "14": 0,
+        "21": 0,
+        "28": 0
       },
-      "p3_extra": 100,
-      "is_game_day": true,
+      "p3_extra": 0,
+      "is_game_day": false,
       "short_description": "Fortnite - это королевская битва, творческая площадка и целая вселенная режимов.\n\nСражайтесь, стройте, гоняйте в Rocket Racing, создавайте музыку в Fortnite Festival и исследуйте мир LEGO Fortnite. Собирайте образы и открывайте награды сезонного Battle Pass."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "sluchaynaya-igra-2687r-ps4-ps5",
       "title": "Случайная игра 2687р PS4/PS5",
@@ -2969,56 +3019,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "WWE 2K23 - как будто ты на сцене: каждый удар, каждое слово - настоящие чувства.  \n\nРоман Рейнс, Коди Роудс, Брок Леснар и другие легенды - в полной силе, как в жизни."
-    },
-    {
-      "slug": "lego-marvel-avengers-ps4-ps5",
-      "title": "LEGO Marvel Avengers PS4/PS5",
-      "description": "Мстители в LEGO - снова на поле боя! 🚀  \nВ новой динамичной игре вы станете частью команды супергероев, которые спасают мир - по-настоящему весело и без лишней стресса.  \n\nСобирайте фрагменты, стройте армии и ведите битвы с персонажами из фильмов - всё как в кино, только с кубиками и улыбками.  \n\nГотовы к приключениям? Просто включайте - и вперёд по таймлайнам! 💥",
-      "image_url": "https://static.tildacdn.com/stor3739-6532-4433-b766-643539393361/86335670.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/cdn/EP1018/CUSA02122_00/FREE_CONTENTtfVlUjICM4qkain4h7Ev/PREVIEW_SCREENSHOT1_479117.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA02122_00/FREE_CONTENTfsLhbb01DkB92VxOFaun/PREVIEW_SCREENSHOT2_479117.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA02122_00/FREE_CONTENTVTxHgjpWGIwfBdtKsNzO/PREVIEW_SCREENSHOT3_479117.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA02122_00/FREE_CONTENT5zPVdhlg1WJtJ5keYbmJ/PREVIEW_SCREENSHOT4_479117.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA02122_00/FREE_CONTENTU9GI1guff4mGHe7WN6hF/PREVIEW_SCREENSHOT5_479117.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA02122_00/FREE_CONTENTocBWqoIK8h2vgyF3J1kl/PREVIEW_SCREENSHOT6_479117.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA02122_00/FREE_CONTENTZoFG1Y6Tsged5eiFmEnK/PREVIEW_SCREENSHOT7_479117.jpg"
-      ],
-      "release_date": "29/1/2016",
-      "publisher": "WARNER BROS. INTERACTIVE",
-      "platforms": "PS4",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.26,
-      "store_url": "https://store.playstation.com/en-tr/concept/202494",
-      "tilda_uid": "676934247022",
-      "sku": "",
-      "external_id": "aecvCJha6oZt5hLY1DZO",
-      "url": "http://arenapsgm.ru/tproduct/676934247022-lego-marvel-avengers-ps4ps5",
-      "published_at": "2026-10-29T02:02:21Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Мстители в LEGO - снова на битве, но с кубиками и улыбками.  \nСобирайте фрагменты, стройте армию и ведите битвы как в кино - без стресса и с максимумом веселья."
     }
   ]
 }
