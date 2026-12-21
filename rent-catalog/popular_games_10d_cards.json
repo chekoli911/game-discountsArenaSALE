@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-20",
-  "updated_at": "2026-12-20T15:18:17.500483+03:00",
+  "built_date_msk": "2026-12-21",
+  "updated_at": "2026-12-21T03:00:31.340198+03:00",
   "days": 10,
   "count": 9,
   "items": [
     {
-      "rank": 1,
-      "pct": 20,
+      "rank": 2,
+      "pct": 15,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -18,7 +18,7 @@
     },
     {
       "rank": 3,
-      "pct": 12,
+      "pct": 11,
       "title": "007 First Light PS5",
       "title_src": "007 First Light PS5",
       "slug": "007-first-light",
@@ -28,7 +28,7 @@
     },
     {
       "rank": 4,
-      "pct": 12,
+      "pct": 11,
       "title": "REANIMAL: The Prisoner PS5",
       "title_src": "REANIMAL: The Prisoner PS5",
       "slug": "reanimal-the-prisoner",
@@ -38,17 +38,7 @@
     },
     {
       "rank": 5,
-      "pct": 8,
-      "title": "Phantom Blade Zero PS5",
-      "title_src": "Phantom Blade Zero PS5",
-      "slug": "phantom-blade-zero",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/8ea15bce1b7336894aa364867c03a3ea32ecd2f1455a4333.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
-      "rank": 6,
-      "pct": 8,
+      "pct": 11,
       "title": "REANIMAL PS5",
       "title_src": "REANIMAL PS5",
       "slug": "reanimal",
@@ -57,44 +47,54 @@
       "price_day": 279
     },
     {
+      "rank": 6,
+      "pct": 7,
+      "title": "Far Cry New Dawn PS4",
+      "title_src": "Far Cry 5 + New Dawn PS4/PS5",
+      "slug": "far-cry-new-dawn",
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA13885_00/2/i_26f5de10bfd55ff9d0bbbb6f253ef91fa6cb93dad780eb8a2f002aa3f6e9e5a0/i/icon0.png",
+      "price_min": 697,
+      "price_day": 697
+    },
+    {
       "rank": 7,
-      "pct": 8,
+      "pct": 7,
+      "title": "Phantom Blade Zero PS5",
+      "title_src": "Phantom Blade Zero PS5",
+      "slug": "phantom-blade-zero",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/8ea15bce1b7336894aa364867c03a3ea32ecd2f1455a4333.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 8,
+      "pct": 7,
+      "title": "Hela: of Mice & Magic PS5",
+      "title_src": "Hela: of Mice & Magic PS5",
+      "slug": "hela-of-mice-magic",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
+      "price_min": 497,
+      "price_day": 497
+    },
+    {
+      "rank": 9,
+      "pct": 7,
+      "title": "UFC 6 PS5",
+      "title_src": "UFC 6 PS5",
+      "slug": "ufc-6",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/83baec5746075ec3e379c096dfe68111095c91cb7139a633.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 10,
+      "pct": 7,
       "title": "Winx Club: The Magic is Back PS5",
       "title_src": "Winx Club: The Magic is Back PS5",
       "slug": "winx-club-the-magic-is-back",
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0316/068121f8de15649be4b2ad3f34c70a8eab5d9e567d5b19a6.png",
       "price_min": 286,
       "price_day": 286
-    },
-    {
-      "rank": 8,
-      "pct": 8,
-      "title": "BeamNG.drive PS5",
-      "title_src": "BeamNG.drive PS5",
-      "slug": "beamng-drive",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2516/4f7bccbd06cdd2bcb1abfe25179c31c12ea3b4cfae75b286.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
-      "rank": 9,
-      "pct": 4,
-      "title": "Rayman Legends Retold PS5",
-      "title_src": "Rayman Legends Retold PS5",
-      "slug": "rayman-legends-retold",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
-      "price_min": 591,
-      "price_day": 591
-    },
-    {
-      "rank": 10,
-      "pct": 4,
-      "title": "Twin Mirror PS4",
-      "title_src": "Twin Mirror PS4/PS5",
-      "slug": "twin-mirror",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/1202/z5tGmstkqZ5YZ8U4DvKNcpbZ.png",
-      "price_min": 280,
-      "price_day": 280
     }
   ]
 }
