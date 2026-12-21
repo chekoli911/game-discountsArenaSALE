@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-21T03:33:28Z",
-  "generated_at": "2026-12-21T03:37:20Z",
-  "count": 11766,
+  "catalog_id": "2026-12-21T04:45:17Z",
+  "generated_at": "2026-12-21T04:47:20Z",
+  "count": 11767,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-21T03:34:35Z",
+      "catalog_added_at": "2026-12-21T04:46:42Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-21T03:34:35Z",
+      "catalog_added_at": "2026-12-21T04:46:42Z",
       "rent_days": [
         1,
         7,
@@ -4013,6 +4013,75 @@
       "seo_descr": "Аренда 13Z: The Zodiac Trials Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-18T17:13:20Z"
+    },
+    {
+      "id": "cast-n-chill",
+      "slug": "cast-n-chill",
+      "sku": "rent-cast-n-chill",
+      "title": "Cast n Chill PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Спорт, Симулятор, Семейная",
+      "categories": [],
+      "publisher": "Wombat Brawler Pty Ltd",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "21.12.2026",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/3a20610b427b209d89f2a9ee13bda9074f48053695f57b72.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/41a7fa69bfcd38863e46caeb5f2fbba72c064e1ff7de9ffc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2323/f3f5260e19dc73193b7fc552700f1c5ffbeb2fe3b4242083.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/d31056868f7c62f5d847796b871986fe5bee0166c8073a03.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/534ca40862652273eb99c41c03142a018e802e31545444fe.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/46bbd324c3389e68f15a52c2ee368227b9710a658591851f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/7ac55ce1d8779a5a639e8e8862183309617b2860639c8984.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/f64cc04c08a557d8913e02cd3582c3fc7016ab9ad3cdbcfd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/3d59508c05b68d82b6ec6434ca6bf4b6dd2b092a43a43721.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10018507",
+      "description": "Нужно совсем немного времени и комфортная обстановка, чтобы погрузиться в атмосферу «Cast n Chill». Это идеальная игра для тех, кто хочет расслабиться и переключить внимание с работы или учебы на что-то приятное.\n\nВ процессе вы собираете коллекцию из сотен уникальных треков разных жанров: от спокойной акустики и эмбиента до рок-хитов и поп-мейки. Игра сама подбирает мелодии в зависимости от вашего настроения, предлагая варианты с разной энергетикой.\n\nПросто выберите трек или жанр, нажмите на кнопку «Играть» и наслаждайтесь музыкой без лишних слов и навязчивого интерфейса.",
+      "seo_title": "Cast n Chill PS5 аренда игры",
+      "seo_descr": "Аренда Cast n Chill PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-21T04:34:51Z"
     },
     {
       "id": "galactic-glory-colosseum",
