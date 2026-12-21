@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-21T10:47:52Z",
-  "generated_at": "2026-12-21T10:51:07Z",
-  "count": 11767,
+  "catalog_id": "2026-12-21T11:34:35Z",
+  "generated_at": "2026-12-21T11:36:32Z",
+  "count": 11769,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-21T10:50:35Z",
+      "catalog_added_at": "2026-12-21T11:35:59Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-21T10:50:35Z",
+      "catalog_added_at": "2026-12-21T11:35:59Z",
       "rent_days": [
         1,
         7,
@@ -4015,6 +4015,72 @@
       "catalog_added_at": "2026-12-18T17:13:20Z"
     },
     {
+      "id": "mistkeeper",
+      "slug": "mistkeeper",
+      "sku": "rent-mistkeeper",
+      "title": "Mistkeeper PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "SOUZA E COSTA DESENVOLVIMENTO DE SISTEMAS LTDA",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 4.75,
+      "release_date": "21.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3022/5cd9810f3ea1268cad338c05916d3914be939882b9f6acc3.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2521/0cde84c37baebe467d15e1c135b85b7fc6edbf9ea4807cf0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2521/a8391a06ec37f6dabf4714629a5af30553f5c0f9b64aafdf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2521/6941053c811d73cbe41efbbe6e1feb01ffcfffdfe205b8e7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2521/b2f945891658cf04000378f6eca59653b469d988056c4347.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2521/233c3a7babfc9f9b72ccd86a811c4a5e1ac9ff1e41028815.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021801",
+      "description": "Тысячи лет назад мир был затоплен туманом, и люди превратились в демонов. Но среди них остался один человек - Геральт из Ривии, который должен вернуть порядок на Земле. Только не тот Геральт, что вы знаете: это его старший брат, с которым у него были проблемы.\n\nГеральту предстоит бросить вызов тёмному богу и превратить своих демонов-сестёр обратно в смертных. Это история про семью, предательство и то, как иногда приходится выбирать между любовью к родным и долгом перед миром.\n\nИгра полна атмосферного фэнтези, мрачной магии и неожиданных поворотов сюжета. Геральт не просто герой - он тоже злодей, который может что угодно ради своих целей, если считает это нужным.",
+      "seo_title": "Mistkeeper PS5 аренда игры",
+      "seo_descr": "Аренда Mistkeeper PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-21T10:52:47Z"
+    },
+    {
       "id": "cast-n-chill",
       "slug": "cast-n-chill",
       "sku": "rent-cast-n-chill",
@@ -4217,6 +4283,73 @@
       "seo_descr": "Аренда DungeonBox PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-20T22:51:04Z"
+    },
+    {
+      "id": "croc-s-world-construction-kit-3",
+      "slug": "croc-s-world-construction-kit-3",
+      "sku": "rent-croc-s-world-construction-kit-3",
+      "title": "Croc's World Construction Kit 3 PS4",
+      "platform": "PS4",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Семейная, Аркада, Экшен",
+      "categories": [],
+      "publisher": "Sprakelsoft GmbH",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "20.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/8fa6be9ae55bdc360028c43c4dc9e194633304624096c6db.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/d7c21283bdfd92271af6e463473a6923d3ae3630342e9838.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/141763f7b18751623c9cd91ee251297bd507bc912b7557c6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/16660d8fb96776789a42ba415592da50a6b83197a800f1a9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/0cd8dc783b9a5e9c256f62aad391f83067246371fd11014a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/dbeed7fc97cb73fbf0a3238c4f7e429db769cb502d604ac2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2610/1f01ed145baea8747a296249c7033b50bceece43ac3c471c.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021286",
+      "description": "Кто-нибудь помнит Крока из «Суперкрока»? Да, этот мультяшный крокодил, который всё ломал и всё строил в своей игре. А вот теперь он вернулся на PlayStation 4 с полным доростом - Croc's World Construction Kit 3.\n\nЭто не просто отработка навыков. В этой версии вы снова будете создавать свои собственные уровни, но уже с гораздо большим набором инструментов, физикой и механиками. Это классическая песочница для тех, кто любит поиграть в создателя и посмотреть, что получится из его рук.\n\nИдеально подходит для разговора о старых добрых играх или просто чтобы найти время для творческого хаоса с любимым персонажем.",
+      "seo_title": "Croc's World Construction Kit 3 PS4 аренда игры",
+      "seo_descr": "Аренда Croc's World Construction Kit 3 PS4 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-21T10:52:24Z"
     },
     {
       "id": "pro-roulette",
