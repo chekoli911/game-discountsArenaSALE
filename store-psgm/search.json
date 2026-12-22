@@ -1,12 +1,51 @@
 {
-  "updated_at": "2026-12-21T01:41:32Z",
+  "updated_at": "2026-12-22T01:39:39Z",
   "games": [
+    {
+      "slug": "007-first-light-ps5",
+      "title": "007 First Light PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0215/f98041a10ccc22d45fc2f6eded09eec50abd106d01547a5d.png",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Только PS5",
+        "Шутеры",
+        "Приключения",
+        "Боевики",
+        "Новинки"
+      ],
+      "platforms": "PS5"
+    },
     {
       "slug": "1000-tl-popolnenie-bumazhnika",
       "title": "1000 TL Пополнение бумажника",
       "mark": "",
       "price_from": 3890,
       "image_url": "https://static.tildacdn.com/stor6337-6564-4566-a535-376163313635/99558278.png",
+      "categories": [
+        "Карты оплаты"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "1500-tl-popolnenie-bumazhnika",
+      "title": "1500 TL Пополнение бумажника",
+      "mark": "",
+      "price_from": 5835,
+      "image_url": "https://static.tildacdn.com/stor3733-6261-4130-a234-663662353464/54537068.png",
+      "categories": [
+        "Карты оплаты"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "2000-tl-popolnenie-bumazhnika",
+      "title": "2000 TL Пополнение бумажника",
+      "mark": "",
+      "price_from": 7780,
+      "image_url": "https://static.tildacdn.com/stor3762-3932-4263-a236-356636646235/55857160.png",
       "categories": [
         "Карты оплаты"
       ],
@@ -57,6 +96,21 @@
       "platforms": "PS5"
     },
     {
+      "slug": "7-days-to-die-ps5",
+      "title": "7 Days to Die PS5",
+      "mark": "",
+      "price_from": 359,
+      "image_url": "https://static.tildacdn.com/stor3936-6634-4364-b863-306233303034/90114568.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Приключения",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "750-tl-popolnenie-bumazhnika",
       "title": "750 TL Пополнение бумажника",
       "mark": "",
@@ -64,6 +118,33 @@
       "image_url": "https://static.tildacdn.com/stor3338-3365-4635-b361-386636393966/94845492.png",
       "categories": [
         "Карты оплаты"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "a-plague-tale-innocence-ps5-ps4",
+      "title": "A Plague Tale: Innocence PS5/PS4",
+      "mark": "",
+      "price_from": 280,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA10812_00/3/i_a4d09cfb51b390c3d5f3ea77531bc847294e59386ed520f6edeb6ef377a3b4d7/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "a-plague-tale-requiem-ps5",
+      "title": "A Plague Tale: Requiem PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1717/xIQOO3Mo5YMnIm81qkH3y5kJ.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Приключения"
       ],
       "platforms": "PS5"
     },
@@ -116,6 +197,51 @@
       "platforms": "PS5"
     },
     {
+      "slug": "a-o-t-2-ps4",
+      "title": "A.O.T. 2 PS4",
+      "mark": "NEW",
+      "price_from": 390,
+      "image_url": "https://static.tildacdn.com/stor6133-3931-4235-b565-636265356130/6ec7a7b1be09bbd5b93cde779e77cfef.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "a-o-t-3-ps5",
+      "title": "A.O.T. 3 PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor3131-6563-4637-b635-613735376264/bbbccc45a22aebb6f7fc1b522cb0af7f.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5",
+        "Приключения",
+        "РПГ"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "ace-combat-7-skies-unknown-ps4-ps5",
+      "title": "ACE COMBAT 7: SKIES UNKNOWN PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA07202_00/4/i_27e8211b463ec94c70e8e8c04cc652fe8d58389ad41f4aea0d0d0e86f9d4cd7e/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "VR",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS4"
+    },
+    {
       "slug": "ace-combat-8-wings-of-theve-ps5",
       "title": "ACE COMBAT 8: WINGS OF THEVE PS5",
       "mark": "NEW",
@@ -158,6 +284,22 @@
         "Новинки",
         "Только PS5",
         "Приключения",
+        "РПГ",
+        "Платформеры",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "age-of-empires-iv-anniversary-edition-ps5",
+      "title": "Age of Empires IV: Anniversary Edition PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3131-3235-4063-a232-393832343030/6fc5403ae4e927dce9ef35de1c437aa7.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Только PS5",
         "РПГ",
         "Платформеры",
         "Стратегии и симуляторы"
@@ -609,6 +751,23 @@
       "platforms": "PS5"
     },
     {
+      "slug": "atomic-heart-blood-on-crystal-ps4-ps5",
+      "title": "Atomic Heart - Blood On Crystal PS4/PS5",
+      "mark": "NEW",
+      "price_from": 539,
+      "image_url": "https://static.tildacdn.com/stor3366-6330-4634-b461-343935313264/e19a7561a97a06d7488ffed20d68d174.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Лента на главной",
+        "Приключения",
+        "Шутеры",
+        "Боевики",
+        "Новинки"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "atomic-heart-ps4-ps5",
       "title": "Atomic Heart PS4/PS5",
       "mark": "",
@@ -618,6 +777,22 @@
         "Все игры",
         "Лента на главной",
         "Шутеры"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "atomic-heart-chary-morskih-glubin-ps4-ps5",
+      "title": "Atomic Heart: «Чары морских глубин» PS4/PS5",
+      "mark": "NEW",
+      "price_from": 539,
+      "image_url": "https://static.tildacdn.com/stor3939-3037-4737-b466-663562373130/83180985.jpg",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Приключения",
+        "Шутеры",
+        "Боевики",
+        "Новинки"
       ],
       "platforms": "PS4, PS5"
     },
@@ -652,6 +827,22 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "avatar-frontiers-of-pandora-ps5",
+      "title": "Avatar: Frontiers of Pandora PS5",
+      "mark": "",
+      "price_from": 639,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0113/38ad0cc5b92af440d46ccebf5d1f271213d656684fce3385.png",
+      "categories": [
+        "Все игры",
+        "Spider man 2 рекомендации",
+        "Лента на главной",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "RAFT Рекомендации",
+        "Только PS5"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "back-4-blood-deluxe-edition-ps4-ps5",
       "title": "Back 4 Blood: Deluxe Edition PS4/PS5",
       "mark": "",
@@ -665,6 +856,48 @@
         "Шутеры"
       ],
       "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "backrooms-level-x-ps5",
+      "title": "Backrooms Level X PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3239-3632-4533-a637-393631633863/ab32da1f7fb1f7e9b26a039ff766db53.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "baldurs-gate-3-ps5",
+      "title": "Baldurs Gate 3 PS5",
+      "mark": "",
+      "price_from": 649,
+      "image_url": "https://static.tildacdn.com/stor6163-6431-4238-a634-646462646666/98242625.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Игры на двоих",
+        "Приключения",
+        "РПГ",
+        "Стратегии и симуляторы",
+        "Alane Wake 2 рекомендации",
+        "RAFT Рекомендации",
+        "Warhammer 40 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "COD 6 рекомендации",
+        "Dragon Age: 2024 рекомендации",
+        "Wukong рекомендации",
+        "Game Awards 2024"
+      ],
+      "platforms": "PS5"
     },
     {
       "slug": "banishers-ghosts-of-new-eden-ps5",
@@ -751,6 +984,51 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "battlefield-4-ps4-ps5",
+      "title": "Battlefield 4 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00049_00/3/i_3836dd7afcf43e5ec1e276f0db327ada1fc7d63fbda8e701aebc73fa29446b54/i/icon0_01.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "battlefield-5-ps4-ps5",
+      "title": "Battlefield 5 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2217/7fb7a918a4b9dd1c98de342ec3adfe1421d06627f60397b9.png",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "battlefield-6-standard-edition-ps5",
+      "title": "Battlefield 6 Standard Edition PS5",
+      "mark": "Хит",
+      "price_from": 939,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2217/7fb7a918a4b9dd1c98de342ec3adfe1421d06627f60397b9.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Шутеры",
+        "Боевики",
+        "Новинки"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "battlefield-hardline-ps4-ps5",
       "title": "Battlefield Hardline PS4/PS5",
       "mark": "",
@@ -763,6 +1041,34 @@
         "Боевики"
       ],
       "platforms": "PS4"
+    },
+    {
+      "slug": "battlefront-1-ps4-ps5",
+      "title": "Battlefront 1 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3439-3136-4062-b634-613536356534/56234194.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "battlefront-2-ps4-ps5",
+      "title": "Battlefront 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6330-3463-4236-b234-333133396430/31876121.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
     },
     {
       "slug": "beamng-drive-ps5",
@@ -778,6 +1084,167 @@
         "Гонки",
         "Приключения",
         "Стратегии и симуляторы"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "beast-of-reincarnation-ps5",
+      "title": "Beast of Reincarnation PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2622/90ec8c84dd460708d922d6693ef8c61b3b0443db0b636b23.png",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Только PS5",
+        "Боевики",
+        "Новинки"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "beholgar-ps5",
+      "title": "Beholgar PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202209/3013/ghShkdmA7grBQMIKeTLp0tAm.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "beyond-good-amp-evil-20th-anniversary-edition-ps4-ps5",
+      "title": "Beyond Good &amp; Evil 20th Anniversary Edition PS4/PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2319/6861665ab5e3e206984293796b276b97de3ecaf175a62d97.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "biomutant-ps4-ps5",
+      "title": "Biomutant PS4/PS5",
+      "mark": "",
+      "price_from": 300,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/0418/cfbTDvs2m1P9mArX74ClI9HR.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "black-myth-wukong-ps5",
+      "title": "Black Myth: Wukong PS5",
+      "mark": "SALE",
+      "price_from": 499,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/bd406f42e9352fdb398efcf21a4ffe575b2306ac40089d21.png",
+      "categories": [
+        "Вуконг",
+        "Alane Wake 2 рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "Новинки",
+        "Warhammer 40 рекомендации",
+        "COD 6 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Star wars рекомендации",
+        "Until Dawn remake рекомендации",
+        "Dead Rising рекомендации",
+        "Test Drive Рекомендации",
+        "FC 25 рекомендации",
+        "Все игры",
+        "GOD2 рекомендации",
+        "Life is Strange: Double Exposure рекомендации",
+        "A Quiet Place рекомендации",
+        "Dragon Age: 2024 рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Spider man 2 рекомендации",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "RAFT Рекомендации",
+        "Только PS5",
+        "Game Awards 2024"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "blair-witch-ps4-ps5",
+      "title": "Blair Witch PS4/PS5",
+      "mark": "",
+      "price_from": 299,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1916/154e3f08f7cf714e9b06c37e08fafe10a738bf2c3242b4b0.png",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Боевики",
+        "Приключения",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "blasphemous-2-ps4-ps5",
+      "title": "Blasphemous 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/3115/691423c0153320ea4e576899c45e07fbeb65c91f9e23038c.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "bloodborne-goty-edition-ps4-ps5",
+      "title": "Bloodborne Goty Edition PS4/PS5",
+      "mark": "",
+      "price_from": 300,
+      "image_url": "https://static.tildacdn.com/stor3665-6464-4563-a630-643934346665/76507839.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Хоррор",
+        "РПГ"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "bloodborne-ps4-ps5",
+      "title": "Bloodborne PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0713/WSZqsrnejjt85wYmUqeBQvMQ.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "РПГ",
+        "Приключения",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "blue-prince-ps5",
+      "title": "Blue Prince PS5",
+      "mark": "",
+      "price_from": 490,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1222/155cec2bad7676df9a1aa7e96cdd9f363e117c1650a43c34.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения"
       ],
       "platforms": "PS5"
     },
@@ -800,6 +1267,37 @@
       "platforms": "PS5"
     },
     {
+      "slug": "bodycam-zombie-waves-ps5",
+      "title": "BodyCam Zombie Waves PS5",
+      "mark": "NEW",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2609/f9d24884fec3a0ed8e1e3d21e6e4dca4fc2e6e20e572be80.png",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Только PS5",
+        "Боевики",
+        "Новинки",
+        "Шутеры",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "borderlands-3-ps5-ps4",
+      "title": "Borderlands 3 PS5/PS4",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA08025_00/2/i_282052c0284d44dfc8a1c011fde114ea1a280f9f387f1be3bd204a65b5be322e/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "borderlands-4-ps5",
       "title": "Borderlands 4 PS5",
       "mark": "",
@@ -813,6 +1311,73 @@
         "Только PS5",
         "Лента на главной",
         "Новинки"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "bramble-the-mountain-king-ps4-ps5",
+      "title": "Bramble: The Mountain King PS4/PS5",
+      "mark": "",
+      "price_from": 299,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2814/0UJhKmBamV5MzeIfAZQSYK4H.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "broforce-ps5-ps4",
+      "title": "Broforce PS5/PS4",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/1206/ZBrZdWMpe8J5dHsXfJxWsGHr.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "brothers-a-tale-of-two-sons-remake-ps5",
+      "title": "Brothers: A Tale of Two Sons Remake PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2219/ec6ee0fb9c9419a77e360f50d5597ea1759e15254f289199.png",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Приключения"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "bum-simulator-ps4-ps5",
+      "title": "Bum Simulator PS4/PS5",
+      "mark": "",
+      "price_from": 289,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/1310/f9dad731c9e170693651b9445befa4fc7f4d373e8823a93d.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "burning-shores-dlya-horizon-forbidden-west-ps5",
+      "title": "Burning Shores для Horizon Forbidden West PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6431-3863-4966-a264-346633346535/85788400.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Боевики"
       ],
       "platforms": "PS5"
     },
@@ -834,6 +1399,36 @@
         "Новинка главная шапка"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "call-of-duty-black-ops-7-ps4-ps5",
+      "title": "Call of Duty Black Ops 7 PS4/PS5",
+      "mark": "Хит",
+      "price_from": 939,
+      "image_url": "https://static.tildacdn.com/stor3163-6432-4231-b062-663035313662/14161903.jpg",
+      "categories": [
+        "Лента на главной",
+        "Шутеры",
+        "Новинка главная шапка",
+        "Все игры",
+        "Боевики",
+        "Новинки"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "call-of-duty-black-ops-iiii-ps4-ps5",
+      "title": "Call of Duty Black Ops IIII PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3033-3930-4430-b639-343466626133/64360905.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4"
     },
     {
       "slug": "call-of-duty-cold-black-ops-iii-ps4-ps5",
@@ -1007,6 +1602,64 @@
       "platforms": "PS4"
     },
     {
+      "slug": "call-of-duty-black-ops-6-ps4-ps5",
+      "title": "Call of Duty: Black Ops 6 PS4/PS5",
+      "mark": "-45%",
+      "price_from": 499,
+      "image_url": "https://static.tildacdn.com/stor6565-6238-4935-a366-653739343863/34144736.png",
+      "categories": [
+        "Все игры",
+        "Новинки",
+        "COD 6",
+        "Шутеры",
+        "Лента на главной",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "call-of-duty-black-ops-ii-ps4-ps5",
+      "title": "Call of Duty: Black Ops II PS4/PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3833-6364-4234-b233-346334633863/59077c484b88d59af4552d0f13a3ae89.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Шутер",
+        "Новинки"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "call-of-duty-black-ops-ps4-ps5",
+      "title": "Call of Duty: Black Ops PS4/PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3335-3064-4631-a139-333961646264/9617b41c42173f3e38b5d23dbbc0b235.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Шутер",
+        "Новинки"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "call-of-duty-modern-warfare-2-campaign-remastered-ps4-ps5",
+      "title": "Call of Duty: Modern Warfare 2 Campaign Remastered PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6635-3239-4239-b532-343962663232/81167813.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
       "slug": "call-of-duty-modern-warfare-2019-ps4-ps5",
       "title": "Call of Duty: Modern Warfare 2019 PS4/PS5",
       "mark": "",
@@ -1036,6 +1689,20 @@
         "RAFT Рекомендации"
       ],
       "platforms": "PS4"
+    },
+    {
+      "slug": "call-of-duty-modern-warfare-4-vault-edition-ps5",
+      "title": "Call of Duty: Modern Warfare 4 - Vault Edition PS5",
+      "mark": "NEW",
+      "price_from": 1697,
+      "image_url": "https://static.tildacdn.com/stor3737-3636-4665-b032-656361373964/788f7ec68708663cb74b7059067c92bf.jpg",
+      "categories": [
+        "Предзаказы",
+        "Все игры",
+        "Только PS5",
+        "Шутеры"
+      ],
+      "platforms": "PS5"
     },
     {
       "slug": "call-of-duty-modern-warfare-4-ps5",
@@ -1117,6 +1784,20 @@
       "platforms": "PS5"
     },
     {
+      "slug": "call-of-duty-vanguard-ps4-ps5",
+      "title": "Call of Duty: Vanguard PS4/PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://static.tildacdn.com/stor6136-3263-4435-b431-353539346134/15439769.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "call-of-duty-wwii-gold-edition-ps4-ps5",
       "title": "Call of Duty: WWII Gold Edition PS4/PS5",
       "mark": "",
@@ -1149,6 +1830,19 @@
       "platforms": "PS4"
     },
     {
+      "slug": "callisto-protocol-final-transmission-ps4-ps5",
+      "title": "Callisto Protocol: Final Transmission PS4/PS5",
+      "mark": "",
+      "price_from": 299,
+      "image_url": "https://static.tildacdn.com/stor6639-6262-4166-b862-626231646639/73290100.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Хоррор"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "carmageddon-rogue-shift-ps5",
       "title": "Carmageddon: Rogue Shift PS5",
       "mark": "-59%",
@@ -1164,6 +1858,48 @@
       "platforms": "PS5"
     },
     {
+      "slug": "cars-3-ps4-ps5",
+      "title": "Cars 3 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6366-3731-4564-b530-663834326564/72418157.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Гонки"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "castlevania-belmont-s-curse-ps5",
+      "title": "Castlevania: Belmont's Curse PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor6330-6365-4436-a632-363539336236/9de3f923e99c2dac615c75d0b0c4d138.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Приключения",
+        "Платформеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "cat-quest-3-ps4-ps5",
+      "title": "Cat Quest 3 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1605/k3Muky7sjOFOSLIpwfQKeqrF.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "РПГ"
+      ],
+      "platforms": "PS4"
+    },
+    {
       "slug": "chernobylite-complete-edition-ps5",
       "title": "Chernobylite Complete Edition PS5",
       "mark": "NEW",
@@ -1176,6 +1912,20 @@
         "Приключения",
         "РПГ",
         "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "chernobylite-ps5",
+      "title": "Chernobylite PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202407/2119/150d779c1b72ec85eeb0bc7ab32a58044f9b44d36e603260.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Хоррор"
       ],
       "platforms": "PS5"
     },
@@ -1247,6 +1997,37 @@
       "platforms": "PS5"
     },
     {
+      "slug": "clive-barker-s-hellraiser-revival-ps5",
+      "title": "Clive Barker's Hellraiser: Revival PS5",
+      "mark": "NEW",
+      "price_from": 390,
+      "image_url": "https://static.tildacdn.com/stor3765-6261-4466-b664-396332663166/cddae9e8c9cec6e60c0edfa95c1b068d.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Боевики",
+        "Хоррор",
+        "Приключения",
+        "Платформеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "cocoon-ps4-ps5",
+      "title": "COCOON PS4/PS5",
+      "mark": "",
+      "price_from": 299,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0320/edce2d3e20cb874ad82bbf54f00c9e2a3adf7f5bf77665ca.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "code-violet-ps5",
       "title": "Code Violet PS5",
       "mark": "NEW",
@@ -1262,6 +2043,125 @@
         "Все игры"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "contra-anniversary-collection-ps4-ps5",
+      "title": "Contra Anniversary Collection PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA15488_00/1/i_479a004fbcc67147b766af5aab471a373bdfee0602cc5ffedffd10627d8d6cc0/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "contra-operation-galuga-ps4-ps5",
+      "title": "Contra: Operation Galuga PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1601/44cb8a12bb12a74028d2961970b76687d7b4e63071acf0ca.png",
+      "categories": [
+        "Игры на двоих",
+        "Шутеры",
+        "Все игры",
+        "Боевики",
+        "Лента на главной",
+        "Платформеры"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "control-ps5-ps4",
+      "title": "Control PS5/PS4",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202102/0111/feFiOE59b8t3dKE25z85OJLV.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "control-resonant-ps5",
+      "title": "CONTROL Resonant PS5",
+      "mark": "NEW",
+      "price_from": 390,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2211/b420f52607d5b83f1f44311eced28796d44c56f659e362c4.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Приключения",
+        "Боевики",
+        "Шутеры",
+        "Хоррор",
+        "Предзаказы"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "crash-bandicoot-nabor-quadrilogy-ps4-ps5",
+      "title": "Crash Bandicoot - набор Quadrilogy PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6432-6464-4666-b766-333964323130/92eb7208951e125418e98fbf3f40a1b8.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "crash-bandicoot-4-it-s-about-time-ps4-ps5",
+      "title": "Crash Bandicoot 4: It’s About Time PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/1602/TYk0GalUXvrSG0J6aAyfd1h6.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "crash-bandicoot-n-sane-trilogy-ps4-ps5",
+      "title": "Crash Bandicoot N. Sane Trilogy PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA07399_00/1/i_ad1b44b4dafe727193cf9003f7557081aa563f3f4198901dbb12592956003ec8/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "crash-team-racing-nitro-fueled-spyro-game-bundle-ps4-ps5",
+      "title": "Crash Team Racing: Nitro-Fueled + Spyro Game Bundle PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3663-3163-4761-b061-646235643363/32200082.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики",
+        "Гонки"
+      ],
+      "platforms": "PS4, PS5"
     },
     {
       "slug": "creed-rise-to-glory-ps4-ps5",
@@ -1290,6 +2190,23 @@
         "Новинки",
         "Приключения",
         "Все игры",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "cronos-the-new-dawn-deluxe-edition-ps5",
+      "title": "Cronos: The New Dawn Deluxe Edition PS5",
+      "mark": "",
+      "price_from": 450,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1511/3775082b58945a3e9659f576feb92e0102332ac42f87ec24.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Новинки",
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Боевики",
         "Хоррор"
       ],
       "platforms": "PS5"
@@ -1407,6 +2324,23 @@
         "Хоррор"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "cyberpunk-2077-ps4-ps5",
+      "title": "Cyberpunk 2077 PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/1517/UyPJCxbE3EoeLtUxjoFBnsD4.png",
+      "categories": [
+        "Шутеры",
+        "Все игры",
+        "Боевики",
+        "Лента на главной",
+        "Dying light 2 Stay Human рекомендации",
+        "Приключения",
+        "РПГ"
+      ],
+      "platforms": "PS4, PS5"
     },
     {
       "slug": "cyberpunk-2077-phantom-liberty-ps5",
@@ -1774,6 +2708,20 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "devil-may-cry-4-ps4-ps5",
+      "title": "Devil May Cry 4 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3539-3863-4634-a136-306536666261/39137278.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "devil-may-cry-5-special-edition-ps4-ps5",
       "title": "Devil May Cry 5 Special Edition PS4/PS5",
       "mark": "",
@@ -1846,16 +2794,18 @@
       "slug": "directive-8020-ps5",
       "title": "Directive 8020 PS5",
       "mark": "NEW",
-      "price_from": 417,
+      "price_from": 472,
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/0522/cd5597316c7f1369ae9ebefba8ba4ebcbd969cce48539dfd.png",
       "categories": [
-        "Все игры",
         "Новинка главная шапка",
-        "Новинки",
+        "Все игры",
+        "Интерактивное кино",
         "Только PS5",
+        "Игры на двоих",
         "Приключения",
-        "Боевики",
-        "Хоррор"
+        "Хоррор",
+        "Новинки",
+        "Боевики"
       ],
       "platforms": "PS5"
     },
@@ -1865,6 +2815,20 @@
       "mark": "",
       "price_from": 250,
       "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202007/2111/AU9y67cQ8s4t6S0Tg2peRQ5s.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Спорт",
+        "Гонки"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "dirt-rally-ps4-ps5",
+      "title": "Dirt Rally PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3362-6638-4139-b462-626531306161/88470211.jpg",
       "categories": [
         "Лента на главной",
         "Все игры",
@@ -1884,6 +2848,62 @@
         "Боевики",
         "Стратегии и симуляторы",
         "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "dishonored-2-ps4-ps5",
+      "title": "Dishonored 2 PS4/PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2918/1UfdyQmXpeSdoFE104sNkLd4.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Приключения"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "dishonored-definitive-edition-ps4-ps5",
+      "title": "Dishonored Definitive Edition PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2915/QuZ0uTTjDv0mnib4OUffTNxI.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Приключения"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "dishonored-death-of-the-outsider-ps4-ps5",
+      "title": "Dishonored: Death of the Outsider PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2920/mUjmWOusNIcAENORucmAnj1k.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "disney-collection-ps4-ps5",
+      "title": "Disney collection PS4/PS5",
+      "mark": "",
+      "price_from": 280,
+      "image_url": "https://static.tildacdn.com/stor3239-3030-4561-b162-666666663036/79122493.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
       ],
       "platforms": "PS4, PS5"
     },
@@ -1953,6 +2973,36 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "doom-eternal-deluxe-edition-ps4-ps5",
+      "title": "Doom Eternal Deluxe Edition PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0114/ERNPc4gFqeRDG1tYQIfOKQtM.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры",
+        "Doom для статьи"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "doom-ps4-ps5",
+      "title": "Doom PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2814/GGyEnCkIXoyiVlN9sRHkzUPo.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Doom для статьи"
+      ],
+      "platforms": "PS4"
+    },
+    {
       "slug": "doom-the-dark-ages-ps5",
       "title": "DOOM: The Dark Ages PS5",
       "mark": "NEW",
@@ -2007,6 +3057,53 @@
       "platforms": "PS5"
     },
     {
+      "slug": "dragon-age-na-strazhe-zavesy-ps5",
+      "title": "Dragon Age: На страже Завесы PS5",
+      "mark": "-50%",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/2620/9c38e4effa67e909cbd3190f680268fc56aa071601b9d292.png",
+      "categories": [
+        "Новинки",
+        "Wukong рекомендации",
+        "Test Drive Рекомендации",
+        "Alane Wake 2 рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "Warhammer 40 рекомендации",
+        "COD 6 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Star wars рекомендации",
+        "Until Dawn remake рекомендации",
+        "Dead Rising рекомендации",
+        "FC 25 рекомендации",
+        "Все игры",
+        "GOD2 рекомендации",
+        "Life is Strange: Double Exposure рекомендации",
+        "A Quiet Place рекомендации",
+        "Dragon Age: 2024",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Spider man 2 рекомендации",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "RAFT Рекомендации",
+        "Только PS5"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "dragon-s-dogma-2-ps5",
+      "title": "Dragon's Dogma 2 PS5",
+      "mark": "",
+      "price_from": 649,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/3007/2fff756fa904befe46b838dd6f27fa49f6b53d9f3dbbb776.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "РПГ",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "dreamcore-ps5",
       "title": "Dreamcore PS5",
       "mark": "NEW",
@@ -2016,6 +3113,127 @@
         "Все игры",
         "Только PS5",
         "Стратегии и симуляторы"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "dreams-ps5-ps4",
+      "title": "Dreams PS5/PS4",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/2913/NE6EsohLBmlXJmgxaIGHVjh9.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "drift-ce-ps4-ps5",
+      "title": "DRIFT CE PS4/PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2011/159a73262b5ae84eb770e4e6d8e5fa89f9b548b598e4824e.png",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Гонки",
+        "Спорт"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "dune-awakening-ps5",
+      "title": "Dune: Awakening PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1512/7df691ae8f391856c7df6a8ce1554c7f800239d3986064ce.png",
+      "categories": [
+        "Предзаказы"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "dying-light-2-stay-human-ps4-ps5",
+      "title": "Dying light 2 Stay Human PS4/PS5",
+      "mark": "",
+      "price_from": 299,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202501/3115/3c17bf3bb4c9b5b572f69217554f0afdebade3a37959bac3.png",
+      "categories": [
+        "Лента на главной",
+        "Dying light 2 Stay Human",
+        "Все игры",
+        "Wukong рекомендации",
+        "Test Drive Рекомендации",
+        "Alane Wake 2 рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "COD 6 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Star wars рекомендации",
+        "Dragon Age: 2024 рекомендации",
+        "Dead Rising рекомендации",
+        "Until Dawn remake рекомендации",
+        "Spider man 2 рекомендации",
+        "A Quiet Place рекомендации",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "RAFT Рекомендации"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "dying-light-ps4-ps5",
+      "title": "Dying light PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202105/2116/W0rYnUTW5iaxaZTt3aRi8YoY.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "dying-light-the-beast-ps5",
+      "title": "Dying Light: The Beast PS5",
+      "mark": "",
+      "price_from": 349,
+      "image_url": "https://static.tildacdn.com/stor3564-3837-4130-b031-666437373535/97273517.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Игры на двоих",
+        "Приключения",
+        "Хоррор",
+        "Новинки"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "ea-play-1-mesyats-turtsiya",
+      "title": "EA Play 1 месяц Турция",
+      "mark": "",
+      "price_from": 2290,
+      "image_url": "https://static.tildacdn.com/stor3766-6135-4766-b034-613564663336/78381525.jpg",
+      "categories": [
+        "ЕА Play"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "ea-play-12-mesyatsev-turtsiya",
+      "title": "EA Play 12 месяцев Турция",
+      "mark": "",
+      "price_from": 6749,
+      "image_url": "https://static.tildacdn.com/stor3661-6663-4435-b331-633761323731/77529515.jpg",
+      "categories": [
+        "ЕА Play"
       ],
       "platforms": "PS5"
     },
@@ -2032,6 +3250,34 @@
         "Игры на двоих",
         "Спорт",
         "Только PS5"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "ea-sports-fc-27-ps5",
+      "title": "EA SPORTS FC 27 PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2322/78e0ba12f88a79c454b6b17d1638f2ae0b2943f1dbc98a17.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Игры на двоих",
+        "Спорт",
+        "Предзаказы"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "ea-sports-fc-27-ultimate-edition-ps4-amp-ps5-lichnyy-akkaunt",
+      "title": "EA SPORTS FC 27 Ultimate Edition PS4 &amp; PS5 Личный аккаунт",
+      "mark": "NEW",
+      "price_from": 8799,
+      "image_url": "https://static.tildacdn.com/stor3262-3166-4463-a563-666638353238/ce92eeb344cc4d578ec1901c791110e4.jpg",
+      "categories": [
+        "Fortnite"
       ],
       "platforms": "PS4, PS5"
     },
@@ -2083,6 +3329,36 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "elden-ring-ps4-ps5",
+      "title": "Elden Ring PS4/PS5",
+      "mark": "",
+      "price_from": 550,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202107/0902/fS3Hhaq06TqLrbjMVplA8MaY.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "РПГ",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "elden-ring-shadow-of-the-erdtree-ps4-ps5",
+      "title": "Elden Ring: Shadow of the Erdtree PS4/PS5",
+      "mark": "",
+      "price_from": 990,
+      "image_url": "https://static.tildacdn.com/stor3466-3234-4737-b133-316439623065/18129154.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "РПГ",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "empire-of-the-ants-ps5",
       "title": "Empire Of The Ants PS5",
       "mark": "",
@@ -2098,6 +3374,78 @@
         "RAFT Рекомендации"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "enotria-the-last-song-deluxe-edition-ps5",
+      "title": "Enotria: The Last Song Deluxe Edition PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0214/b6aab4f9a6cf0940f15ecc4cdbe0de678e7d69eff632006d.png",
+      "categories": [
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Лента на главной",
+        "РПГ",
+        "Приключения",
+        "Dying light 2 Stay Human рекомендации"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "erica-ps4-ps5",
+      "title": "Erica PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA11882_00/5/i_435a3bb225d3460637415b33f4a4a2a5f5b648982557e20c8e69d7e650d2bf57/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Интерактивное кино"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "evil-inside-ps4-ps5",
+      "title": "Evil Inside PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202103/0312/tAxdl1kaQISylMXLwsS6yfRJ.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "evil-west-ps4-ps5",
+      "title": "Evil West PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202112/1000/V9R0ldWdLSgS6A4d8qplbAgi.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "expeditions-a-mudrunner-game-ps4-ps5",
+      "title": "Expeditions: A MudRunner Game PS4/PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://static.tildacdn.com/stor6131-6161-4131-a265-393734303231/81973917.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Спорт"
+      ],
+      "platforms": "PS4, PS5"
     },
     {
       "slug": "far-cry-3-classic-edition-ps4-ps5",
@@ -2251,6 +3599,23 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "fear-the-timeloop-ps5",
+      "title": "Fear The Timeloop PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3839-3739-4662-b030-396638373831/dfb91cf0e0068223b069f1ac7c927429.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Шутеры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "fears-to-fathom-ironbark-lookout-ps5",
       "title": "Fears to Fathom - Ironbark Lookout PS5",
       "mark": "",
@@ -2382,6 +3747,36 @@
       "platforms": "PS5"
     },
     {
+      "slug": "flatout-4-total-insanity-ps4",
+      "title": "FlatOut 4: Total Insanity PS4",
+      "mark": "NEW",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA07458_00/4/i_ced1d2e5ac5d7d073356b373671306807f097e1a6716af589de4b46bbfe8b02d/i/icon0.png",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Гонки",
+        "Новинки"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "floor-9-ps5",
+      "title": "Floor 9 PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3136-3364-4566-b335-376239343164/acd1fdbbd497e11e6cbc453f5f4c178c.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Приключения",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "forspoken-ps5",
       "title": "Forspoken PS5",
       "mark": "",
@@ -2420,6 +3815,39 @@
       "platforms": "PS5"
     },
     {
+      "slug": "fortnite-13-500-v-bucks",
+      "title": "Fortnite - 13,500 V-Bucks",
+      "mark": "",
+      "price_from": 8565,
+      "image_url": "https://static.tildacdn.com/stor6564-6137-4833-b030-313861623039/10013004.jpg",
+      "categories": [
+        "Fortnite"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "fortnite-2-800-v-bucks",
+      "title": "Fortnite - 2,800 V-Bucks",
+      "mark": "",
+      "price_from": 2366,
+      "image_url": "https://static.tildacdn.com/stor3365-3763-4562-b863-383664373534/17192173.jpg",
+      "categories": [
+        "Fortnite"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "fortnite-5-000-v-bucks",
+      "title": "Fortnite - 5,000 V-Bucks",
+      "mark": "",
+      "price_from": 3806,
+      "image_url": "https://static.tildacdn.com/stor3965-3232-4033-b838-633231616463/78627946.jpg",
+      "categories": [
+        "Fortnite"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "fortniteps4-ps5",
       "title": "FortnitePS4/PS5",
       "mark": "",
@@ -2450,6 +3878,17 @@
       "platforms": "PS5"
     },
     {
+      "slug": "forza-horizon-6-ps5",
+      "title": "Forza Horizon 6 PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor6161-3030-4763-b630-613037316562/83cc6e27599a67a29053e8292f22d414.jpg",
+      "categories": [
+        "Предзаказы"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "froggy-hates-snow-ps5",
       "title": "Froggy Hates Snow PS5",
       "mark": "NEW",
@@ -2462,6 +3901,22 @@
         "Только PS5",
         "Приключения",
         "Платформеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "from-the-ashes-expansion-dlc-avatar-frontiers-of-pandora-ps5",
+      "title": "From The Ashes Expansion DLC Avatar: Frontiers of Pandora PS5",
+      "mark": "",
+      "price_from": 390,
+      "image_url": "https://static.tildacdn.com/stor3736-3234-4163-b331-323862316664/a7f1181322dc1818c7b0999b69f8fcc1.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Лента на главной",
+        "Только PS5",
+        "Приключения",
+        "Новинки"
       ],
       "platforms": "PS5"
     },
@@ -2498,6 +3953,94 @@
         "Боевики"
       ],
       "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "game-pass-ultimate-1-mesyats",
+      "title": "Game Pass Ultimate 1 месяц",
+      "mark": "",
+      "price_from": 1823,
+      "image_url": "https://static.tildacdn.com/stor6637-3961-4438-b638-643366316166/27384633.jpg",
+      "categories": [
+        "Xbox Game Pass"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "game-pass-ultimate-10-mesyatsev",
+      "title": "Game Pass Ultimate 10 месяцев",
+      "mark": "",
+      "price_from": 10325,
+      "image_url": "https://static.tildacdn.com/stor6636-3438-4731-b831-646537653932/71157349.jpg",
+      "categories": [
+        "Xbox Game Pass"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "game-pass-ultimate-12-mesyatsev",
+      "title": "Game Pass Ultimate 12 месяцев",
+      "mark": "",
+      "price_from": 12520,
+      "image_url": "https://static.tildacdn.com/stor6236-6662-4632-a663-653266313561/13446108.png",
+      "categories": [
+        "Xbox Game Pass"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "game-pass-ultimate-13-mesyatsev",
+      "title": "Game Pass Ultimate 13 месяцев",
+      "mark": "",
+      "price_from": 12820,
+      "image_url": "https://static.tildacdn.com/stor6538-6634-4664-b132-656261363830/18644169.jpg",
+      "categories": [
+        "Xbox Game Pass"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "game-pass-ultimate-2-mesyatsa",
+      "title": "Game Pass Ultimate 2 месяца",
+      "mark": "",
+      "price_from": 2790,
+      "image_url": "https://static.tildacdn.com/stor6131-6435-4432-b734-363161316261/69076060.jpg",
+      "categories": [
+        "Xbox Game Pass"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "game-pass-ultimate-3-mesyatsa",
+      "title": "Game Pass Ultimate 3 месяца",
+      "mark": "",
+      "price_from": 3790,
+      "image_url": "https://static.tildacdn.com/stor3866-3538-4563-b437-323731336363/73612706.jpg",
+      "categories": [
+        "Xbox Game Pass"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "game-pass-ultimate-4-mesyatsa",
+      "title": "Game Pass Ultimate 4 месяца",
+      "mark": "",
+      "price_from": 5435,
+      "image_url": "https://static.tildacdn.com/stor3231-3837-4337-a439-353134393663/94718582.jpg",
+      "categories": [
+        "Xbox Game Pass"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "game-pass-ultimate-7-mesyatsev",
+      "title": "Game Pass Ultimate 7 месяцев",
+      "mark": "",
+      "price_from": 8131,
+      "image_url": "https://static.tildacdn.com/stor3038-3236-4234-a436-373739623265/33334825.jpg",
+      "categories": [
+        "Xbox Game Pass"
+      ],
+      "platforms": "PS5"
     },
     {
       "slug": "gears-of-war-reloaded-ps5",
@@ -2616,6 +4159,17 @@
         "Приключения"
       ],
       "platforms": "PS4"
+    },
+    {
+      "slug": "god-of-war-laufey-ps5",
+      "title": "God of War Laufey PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor3838-3563-4332-b565-623965643634/c1316acd4c5c38cdd0bc2d286915b9c3.jpg",
+      "categories": [
+        "Предзаказы"
+      ],
+      "platforms": "PS5"
     },
     {
       "slug": "god-of-war-ps4-ps5",
@@ -2912,6 +4466,40 @@
       "platforms": "PS5"
     },
     {
+      "slug": "halloween-the-game-ps5",
+      "title": "Halloween: The Game PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3762-3233-4137-b135-313834306130/e317289cc2a56b3201b9a42a14f2aac5.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Игры на двоих",
+        "Приключения",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "halo-campaign-evolved-ps5",
+      "title": "Halo: Campaign Evolved PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1321/a0d52445fcb5d96d66a361b6759d1b8b959c4644cea70714.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Только PS5",
+        "Боевики",
+        "Новинки",
+        "Шутеры",
+        "Приключения"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "harold-halibut-ps5",
       "title": "Harold Halibut PS5",
       "mark": "NEW",
@@ -2987,6 +4575,23 @@
       "platforms": "PS4"
     },
     {
+      "slug": "hela-of-mice-amp-magic-ps5",
+      "title": "Hela: of Mice &amp; Magic PS5",
+      "mark": "NEW",
+      "price_from": 497,
+      "image_url": "https://static.tildacdn.com/stor3932-3166-4136-a130-636562663065/f68015645e8a143e393a787d9c71d2f6.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5",
+        "Игры на двоих",
+        "Приключения",
+        "Платформеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "hell-is-us-ps5",
       "title": "Hell is Us PS5",
       "mark": "",
@@ -3015,6 +4620,17 @@
         "Шутеры",
         "Боевики",
         "Только PS5"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "hell-let-loose-vietnam-ps5",
+      "title": "Hell Let Loose: Vietnam PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1416/63c3f77661e7773a444e5409fa29b8fd5ecf3297c02a58e7.png",
+      "categories": [
+        "Предзаказы"
       ],
       "platforms": "PS5"
     },
@@ -3077,6 +4693,23 @@
       "platforms": "PS5"
     },
     {
+      "slug": "high-on-life-2-ps5",
+      "title": "High on Life 2 PS5",
+      "mark": "NEW",
+      "price_from": 499,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2223/5d9328392c4b258f76f9496bed0884c3bfa24fed24588ad4.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Лента на главной",
+        "Только PS5",
+        "Новинки",
+        "Шутеры",
+        "Приключения",
+        "Все игры"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "hitman-2-gold-edition-ps4-ps5",
       "title": "HITMAN 2 - Gold Edition PS4/PS5",
       "mark": "",
@@ -3101,6 +4734,37 @@
         "Боевики"
       ],
       "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "hogwarts-legacy-deluxe-ps4-ps5",
+      "title": "Hogwarts Legacy Deluxe PS4/PS5",
+      "mark": "",
+      "price_from": 449,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2716/ce2e7f5896365b4e35a192b1f7592b590fee98827644ddb4.png",
+      "categories": [
+        "Test Drive Рекомендации",
+        "Hogwarts Legacy Deluxe",
+        "Wukong рекомендации",
+        "Alane Wake 2 рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "Warhammer 40 рекомендации",
+        "COD 6 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Star wars рекомендации",
+        "Until Dawn remake рекомендации",
+        "Dead Rising рекомендации",
+        "FC 25 рекомендации",
+        "Все игры",
+        "GOD2 рекомендации",
+        "Life is Strange: Double Exposure рекомендации",
+        "A Quiet Place рекомендации",
+        "Dragon Age: 2024 рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Spider man 2 рекомендации",
+        "Лента на главной",
+        "RAFT Рекомендации"
+      ],
+      "platforms": "PS5"
     },
     {
       "slug": "hollow-knight-silksong-ps4-ps5",
@@ -3233,6 +4897,51 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "hunt-call-of-the-wild-ps4-ps5",
+      "title": "Hunt Call of the wild PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA08368_00/4/i_05034add1b438ea13fe506bcae383f189eca060827c418141e8505dbcf18ad13/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "hunt-showdown-ps5",
+      "title": "Hunt: Showdown PS5",
+      "mark": "",
+      "price_from": 299,
+      "image_url": "https://static.tildacdn.com/stor6336-6266-4166-a664-343462636130/94998662.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Приключения",
+        "Только PS5"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "i-am-monkey-ps5",
+      "title": "I Am Monkey PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor6431-3865-4732-a433-313138353964/a421e12c52f833652971911621e9eec1.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5",
+        "Приключения",
+        "Платформеры",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "i-am-security-ps5",
       "title": "I Am Security PS5",
       "mark": "NEW",
@@ -3248,17 +4957,52 @@
       "platforms": "PS5"
     },
     {
+      "slug": "immortal-fenix-ps4-ps5",
+      "title": "Immortal Fenix PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6164-3065-4537-b530-376564633964/83912549.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "indiana-jones-and-the-great-circle-ps5",
       "title": "Indiana Jones and the Great Circle PS5",
-      "mark": "NEW",
-      "price_from": 697,
+      "mark": "",
+      "price_from": 257,
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1520/76248a273eb9e5f940cb4793256b30c165536acafe602483.png",
       "categories": [
         "Все игры",
-        "Новинки",
-        "Только PS5",
         "Приключения",
-        "Боевики"
+        "РПГ",
+        "Боевики",
+        "Лента на главной",
+        "Новинки",
+        "статья под индиана джонс",
+        "Только PS5"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "indiana-jones-and-the-great-circle-the-order-of-giants-dlc-ps5",
+      "title": "Indiana Jones and the Great Circle: The Order of Giants DLC PS5",
+      "mark": "",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3032-3534-4939-b038-313034666535/506984b681cffa35708248cfe9cf737f.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Приключения",
+        "РПГ",
+        "Боевики",
+        "Лента на главной",
+        "Новинки",
+        "статья под индиана джонс"
       ],
       "platforms": "PS5"
     },
@@ -3295,6 +5039,33 @@
       "platforms": "PS5"
     },
     {
+      "slug": "infamous-second-son-ps4-ps5",
+      "title": "inFamous Second Son PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202011/0700/enLAr4eVGBxWjrHh5nLTUSnn.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "injustice-2-legendary-edition-ps4-ps5",
+      "title": "Injustice 2 - legendary edition PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3962-3135-4132-b563-663166356165/69342446.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "inside-ps4-ps5",
       "title": "Inside PS4/PS5",
       "mark": "",
@@ -3323,6 +5094,35 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "jay-and-silent-bob-chronic-blunt-punch-ps5",
+      "title": "Jay and Silent Bob: Chronic Blunt Punch PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3730-3665-4464-b531-643438383865/67b4a3ae0c8e179eff7b6a0bdb291f0a.jpg",
+      "categories": [
+        "Новинки",
+        "Все игры",
+        "Новинка главная шапка",
+        "Только PS5",
+        "Игры на двоих",
+        "Платформеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "job-simulator-ps4-amp-ps5",
+      "title": "Job Simulator PS4 &amp; PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3136-3363-4736-b035-663331646664/35519275.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "VR"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "jurassic-world-evolution-jurassic-park-edition-ps4-ps5",
       "title": "Jurassic World Evolution: Jurassic Park Edition PS4/PS5",
       "mark": "",
@@ -3334,6 +5134,32 @@
         "Приключения",
         "Платформеры",
         "Стратегии и симуляторы"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "kao-the-kangaroo-ps4-ps5",
+      "title": "Kao the Kangaroo PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2810/1GPzmQKEw6vTAqGpEEwQTFI4.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "kena-bridge-of-spirits-ps4-ps5",
+      "title": "Kena: Bridge of Spirits PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/2307/kQzDCY5RCrSXCeeFjPGUzkGI.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения"
       ],
       "platforms": "PS4, PS5"
     },
@@ -3352,6 +5178,93 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "kingdom-come-deliverance-ii-ps5",
+      "title": "Kingdom Come: Deliverance II PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1208/05a84ce968125d79fa36484c5a756a1c8d9b05622aae21c1.png",
+      "categories": [
+        "Все игры",
+        "Приключения",
+        "РПГ",
+        "Боевики",
+        "Лента на главной",
+        "Новинки"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "kingdom-come-deliverance-ps4-ps5",
+      "title": "Kingdom Come: Deliverance PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2908/OR0IcUYHcvqz3IhLR6vZFLcZ.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "kingdom-hearts-collection-i-iii-ps5",
+      "title": "KINGDOM HEARTS Collection [I～III] PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3836-3666-4430-b261-636234613037/21f952acf7f78e223244f0363c77c933.jpg",
+      "categories": [
+        "Новинки",
+        "Все игры",
+        "Новинка главная шапка",
+        "Только PS5",
+        "Приключения",
+        "Платформеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "knack-knack-2-ps4-ps5",
+      "title": "Knack + Knack 2 PS4/PS5",
+      "mark": "",
+      "price_from": 299,
+      "image_url": "https://static.tildacdn.com/stor3133-3633-4538-b836-633339353764/46543239.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики",
+        "Игры на двоих"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "knights-and-bikes-ps4",
+      "title": "Knights and Bikes PS4",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3138-3766-4664-a439-366465383838/3e7b459f92bc76964c6d352a6ac8c27e.jpg",
+      "categories": [
+        "Все игры",
+        "Спорт",
+        "Приключения"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "l-a-noire-ps4-ps5",
+      "title": "L.A. Noire PS4/PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA09172_00/3/i_4e484f183c1e8aaad6bc80b05e40b634ae09651dfcb1c378f170bd8a2d7e6770/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
       "slug": "lake-ps5",
       "title": "Lake PS5",
       "mark": "NEW",
@@ -3362,6 +5275,63 @@
         "Новинки",
         "Только PS5",
         "Приключения"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "last-of-us-part-i-ps5",
+      "title": "Last of Us Part I PS5",
+      "mark": "",
+      "price_from": 390,
+      "image_url": "https://static.tildacdn.com/stor3831-6233-4865-b332-316135643937/86231254.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "last-of-us-ps4",
+      "title": "Last of us PS4",
+      "mark": "Хит",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6264-3737-4032-a237-393638633436/56368399.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "late-shift-ps4-ps5",
+      "title": "Late Shift PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0111/2e7def48cfbbddea87e772e158e276990d8edaded94abb1c.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Интерактивное кино",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "layers-of-fear-ps5",
+      "title": "Layers of Fear PS5",
+      "mark": "",
+      "price_from": 300,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1213/397a59cdac9756831b58e2e2b4b43039ce4ff8f92bfdb265.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Хоррор"
       ],
       "platforms": "PS5"
     },
@@ -3381,6 +5351,52 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "lego-batman-3-pokidaya-gotem-ps4-ps5",
+      "title": "LEGO Batman 3: Покидая Готэм PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6564-3063-4033-b766-663532396362/1a2274e3f5fe17687e920c628a2dfd22.webp",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "lego-batman-nasledie-temnogo-rytsarya-ps5",
+      "title": "LEGO BATMAN: Наследие Темного рыцаря PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor6232-6630-4163-b061-303434633632/c609a2fc000cf8fe48127e14e78e5282.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Шутеры",
+        "Лента на главной",
+        "Только PS5",
+        "Боевики",
+        "Игры на двоих",
+        "Приключения",
+        "Платформеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "lego-builder-s-journey-ps4-ps5",
+      "title": "Lego Builder’s Journey PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/0310/7HHNZEzG5P8nyJ5LRshV2oXx.png",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "lego-harry-potter-collection-ps4",
       "title": "LEGO Harry Potter Collection PS4",
       "mark": "",
@@ -3394,6 +5410,137 @@
         "Платформеры"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "lego-horizon-adventures-ps5",
+      "title": "Lego Horizon Adventures PS5",
+      "mark": "",
+      "price_from": 499,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0615/49738f6fcecfdb8d9aeef78ac743a0caa69317a3671f0a97.png",
+      "categories": [
+        "Новинки",
+        "Wukong рекомендации",
+        "Test Drive Рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "Alane Wake 2 рекомендации",
+        "Warhammer 40 рекомендации",
+        "COD 6 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Star wars рекомендации",
+        "Until Dawn remake рекомендации",
+        "Dead Rising рекомендации",
+        "FC 25 рекомендации",
+        "Все игры",
+        "GOD2 рекомендации",
+        "Life is Strange: Double Exposure рекомендации",
+        "A Quiet Place рекомендации",
+        "Dragon Age: 2024 рекомендации",
+        "Lego Horizon Adventures PS5",
+        "Spider man 2 рекомендации",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "RAFT Рекомендации",
+        "Только PS5",
+        "Игры на двоих"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "lego-marvel-avengers-ps4-ps5",
+      "title": "LEGO Marvel Avengers PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02122_00/4/i_d405122ed664648de3e89bba9158c250736b929115c7f368e223091bc0d71925/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "lego-marvel-collection-ps4-ps5",
+      "title": "LEGO Marvel Collection PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3461-3638-4464-a262-363239323233/45710722.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "lego-marvel-super-heroes-2-ps4-ps5",
+      "title": "LEGO Marvel Super Heroes 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA08476_00/2/i_0f6e47669d519e19483775e0c43a4550cbb60f1e63697877ae153f8280bb1f8b/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "lego-marvel-super-heroes-ps4-ps5",
+      "title": "LEGO Marvel Super Heroes PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00044_00/9/i_f912240e371b4d4f34454b1e5ca368f94e82b3001093b78b0240923baebcee7c/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "lego-ninjago-ps4-ps5",
+      "title": "LEGO NINJAGO PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3131-6334-4362-b637-306566336132/32861509.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "lego-star-wars-the-skywalker-saga-ps4-ps5",
+      "title": "LEGO Star Wars: The Skywalker Saga PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2121/qrpfY71rsvMn6beyjgStw3cH.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "lies-of-p-ps4-ps5",
+      "title": "Lies of P PS4/PS5",
+      "mark": "",
+      "price_from": 359,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2308/06b354c8015b3c71e54f43aa883aab4641285d4a91734681.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "РПГ",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
     },
     {
       "slug": "lies-of-p-overture-bundle-ps4-ps5",
@@ -3428,6 +5575,19 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "life-is-strange-2-complete-season-ps4-ps5",
+      "title": "Life is Strange 2 Complete Season PS4/PS5",
+      "mark": "",
+      "price_from": 280,
+      "image_url": "https://static.tildacdn.com/stor3063-3236-4134-a562-396533393234/23336860.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "life-is-strange-remastered-collection-ps4-ps5",
       "title": "Life is Strange Remastered Collection PS4/PS5",
       "mark": "",
@@ -3439,6 +5599,37 @@
         "Приключения"
       ],
       "platforms": "PS4"
+    },
+    {
+      "slug": "life-is-strange-double-exposure-ultimate-edition-ps5",
+      "title": "Life is Strange: Double Exposure Ultimate Edition PS5",
+      "mark": "NEW",
+      "price_from": 359,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/3015/ba7365d7ffa1559f80333addf7fa56e8d2068a3249ae1fc0.png",
+      "categories": [
+        "Новинки",
+        "Wukong рекомендации",
+        "Test Drive Рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "Warhammer 40 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Star wars рекомендации",
+        "Until Dawn remake рекомендации",
+        "Dead Rising рекомендации",
+        "FC 25 рекомендации",
+        "GOD2 рекомендации",
+        "Все игры",
+        "Life is Strange: Double Exposure PS5",
+        "A Quiet Place рекомендации",
+        "Dragon Age: 2024 рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Spider man 2 рекомендации",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "RAFT Рекомендации",
+        "Только PS5",
+        "Интерактивное кино"
+      ],
+      "platforms": "PS5"
     },
     {
       "slug": "life-is-strange-reunion-ps5",
@@ -3571,6 +5762,34 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "lonely-mountains-downhill-ps4",
+      "title": "Lonely Mountains: Downhill PS4",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3964-3938-4130-b161-386666323936/a26bf31d7b7d3e4572a7ca96561407a3.jpg",
+      "categories": [
+        "Все игры",
+        "Спорт",
+        "Гонки"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "lords-of-the-fallen-ii-ps5",
+      "title": "Lords of the Fallen II PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor3962-6362-4361-b532-613562613632/7b85e8002de045628f41af342bc62fef.jpg",
+      "categories": [
+        "Предзаказы",
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "lords-of-the-fallen-ps5",
       "title": "Lords of the Fallen PS5",
       "mark": "",
@@ -3582,6 +5801,19 @@
         "Только PS5",
         "Приключения",
         "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "lost-records-bloom-and-rage-ps5",
+      "title": "Lost Records: Bloom and Rage PS5",
+      "mark": "",
+      "price_from": 490,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2715/07bf96a36a06916df02327fe518597c83b5264cf4add8f64.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения"
       ],
       "platforms": "PS5"
     },
@@ -3662,6 +5894,20 @@
         "Новинки",
         "Только PS5",
         "Шутеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "mafia-the-old-country-ps5",
+      "title": "Mafia: The Old Country PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor6166-6235-4439-a337-663063656538/36d3245a50e2943a1f6aaf8d4bcd4495.jpg",
+      "categories": [
+        "Все игры",
+        "Только PS5",
+        "Шутеры",
+        "Приключения"
       ],
       "platforms": "PS5"
     },
@@ -3826,6 +6072,39 @@
         "Новинки",
         "Только PS5",
         "Приключения"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "marvel-s-wolverine-digital-deluxe-edition-ps5",
+      "title": "Marvel’s Wolverine Digital Deluxe Edition PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor6663-6631-4137-a330-353631333838/3db268a7bb8eace8e658edc6c350747c.jpg",
+      "categories": [
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Приключения",
+        "Боевики",
+        "Новинка главная шапка"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "marvel-s-wolverine-ps5",
+      "title": "Marvel’s Wolverine PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2215/a69481c5fa50fe19f42896d84fb7cbf37ab8646801a93322.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Приключения",
+        "Боевики",
+        "Предзаказы"
       ],
       "platforms": "PS5"
     },
@@ -3998,6 +6277,20 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "metro-redux-bundle-ps4-ps5",
+      "title": "Metro Redux Bundle PS4/PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://static.tildacdn.com/stor3130-3231-4138-b866-633563306263/91564829.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "microsoft-flight-simulator-2024-standard-edition-ps5",
       "title": "Microsoft Flight Simulator 2024 - Standard Edition PS5",
       "mark": "NEW",
@@ -4010,6 +6303,31 @@
         "Стратегии и симуляторы",
         "Новинки",
         "Все игры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "middle-earth-shadow-of-war-ps4-ps5",
+      "title": "Middle-earth: Shadow of War PS4/PS5",
+      "mark": "NEW",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA04402_00/4/i_104ac8e1b4e4e700ac38bff7103b9a3625959a28797b01db7d9935cbebc51160/i/icon0.png",
+      "categories": [
+        "Все игры",
+        "Новинки",
+        "Приключения",
+        "РПГ"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "minecraft-dungeons-ii-ps5",
+      "title": "Minecraft Dungeons II PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1915/219f09639385755f13a1ed8475e789e255e9b0cda4d3d236.png",
+      "categories": [
+        "Предзаказы"
       ],
       "platforms": "PS5"
     },
@@ -4110,6 +6428,23 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "monster-hunter-wilds-ps5",
+      "title": "Monster Hunter Wilds PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0506/aa5c40ba185302dfcc88edc276a876fdc6c516c4db07ec9d.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Приключения",
+        "РПГ",
+        "Wukong рекомендации",
+        "Новинки"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "monster-hunter-world-iceborne-ps4-ps5",
       "title": "Monster Hunter World: Iceborne PS4/PS5",
       "mark": "",
@@ -4167,6 +6502,22 @@
       "platforms": "PS5"
     },
     {
+      "slug": "mortal-shell-ii-ps5",
+      "title": "Mortal Shell II PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1509/1d0b85f713fa47d73f2a649a9e12a940361ec51d0b2cefb5.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5",
+        "Приключения",
+        "Хоррор",
+        "Предзаказы"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "mortal-shell-ii-devout-edition-ps5",
       "title": "Mortal Shell II: Devout Edition PS5",
       "mark": "NEW",
@@ -4212,6 +6563,22 @@
         "Все игры"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "moving-out-ps4-ps5",
+      "title": "Moving Out PS4/PS5",
+      "mark": "-59%",
+      "price_from": 299,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA17675_00/1/i_f393a5dbe728e9ff0408b9dfbc6206433f75b83411b24c786888f367c49efa5f/i/icon0.png",
+      "categories": [
+        "Все игры",
+        "Платформеры",
+        "Боевики",
+        "Приключения",
+        "Шутеры",
+        "Новинки"
+      ],
+      "platforms": "PS4"
     },
     {
       "slug": "mudrunner-ps4-ps5",
@@ -4316,6 +6683,23 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "nascar-26-ps5",
+      "title": "NASCAR 26 PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor3565-3235-4231-b530-306234323937/bd82b907c5e7ce8b67c37f3a4f89601c.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Спорт",
+        "Гонки",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "nba-2k20-ps4-ps5",
       "title": "NBA 2K20 PS4/PS5",
       "mark": "",
@@ -4324,6 +6708,38 @@
       "categories": [
         "Лента на главной",
         "Все игры",
+        "Спорт"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "nba-2k26-ps5",
+      "title": "NBA 2K26 PS5",
+      "mark": "",
+      "price_from": 899,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2509/ec1eec85d9130210701491db769cb9874cc09f6512ebca20.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Только PS5",
+        "Лента на главной",
+        "Новинки",
+        "Игры на двоих",
+        "Спорт"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "nba-2k27-ps5",
+      "title": "NBA 2K27 PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor3530-3661-4861-a263-356637343135/9e95fa1e9267e074a9ca9ce510616001.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5",
+        "Игры на двоих",
         "Спорт"
       ],
       "platforms": "PS5"
@@ -4355,6 +6771,21 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "nba25-ps4-ps5",
+      "title": "NBA25 PS4/PS5",
+      "mark": "NEW",
+      "price_from": 490,
+      "image_url": "https://static.tildacdn.com/stor3034-3363-4134-b661-316236353836/60503214.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Игры на двоих",
+        "Спорт",
+        "Новинки"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "need-for-speed-2015-ps4-ps5",
       "title": "Need For Speed (2015) PS4/PS5",
       "mark": "Хит",
@@ -4367,6 +6798,20 @@
         "Гонки"
       ],
       "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "need-for-speed-heat-ps4-ps5",
+      "title": "Need for Speed Heat PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202210/3121/Xz6kd2CORZxe8JnfNJwvA35A.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Гонки",
+        "Спорт"
+      ],
+      "platforms": "PS4"
     },
     {
       "slug": "need-for-speed-payback-ps4-ps5",
@@ -4498,6 +6943,21 @@
       "platforms": "PS5"
     },
     {
+      "slug": "nioh-1-ps4-ps5",
+      "title": "Nioh 1 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3934-3932-4466-b564-663464366462/60595573.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "РПГ",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "nioh-3-ps5",
       "title": "Nioh 3 PS5",
       "mark": "",
@@ -4516,6 +6976,36 @@
       "platforms": "PS5"
     },
     {
+      "slug": "nioh-collection-ps4-ps5-remastered",
+      "title": "Nioh Collection PS4/PS5 Remastered",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3863-3134-4363-b136-393366383035/36025351.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "РПГ",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "no-man-s-sky-ps4-ps5",
+      "title": "No Man’s Sky PS4/PS5",
+      "mark": "",
+      "price_from": 300,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2714/107cd4a41110b3622a5e07959df3807ee61b1dd55d873674.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики",
+        "VR"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "no-more-room-in-hell-2-ps5",
       "title": "No More Room in Hell 2 PS5",
       "mark": "NEW",
@@ -4530,6 +7020,21 @@
         "Шутеры",
         "Приключения",
         "РПГ"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "nobody-wants-to-die-ps5",
+      "title": "Nobody wants to DIE PS5",
+      "mark": "",
+      "price_from": 359,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0116/562ccb696b26fb077b2898db2a16133565aea041870447f4.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Боевики",
+        "Приключения"
       ],
       "platforms": "PS5"
     },
@@ -4560,6 +7065,24 @@
       "platforms": "PS4"
     },
     {
+      "slug": "onimusha-way-of-the-sword-ps5",
+      "title": "Onimusha: Way of the Sword PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1506/c77b4ae6d2884cb4f7b87b2141d7611de3a4527c7d9f46a1.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Приключения",
+        "РПГ",
+        "Боевики",
+        "Предзаказы"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "outer-wilds-ps4-ps5",
       "title": "Outer Wilds PS4/PS5",
       "mark": "Хит",
@@ -4571,6 +7094,59 @@
         "Приключения",
         "Боевики",
         "Новинка главная шапка"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "outlast-2-ps4-ps5",
+      "title": "Outlast 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6437-3162-4162-a635-336565323633/54422141.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Хоррор"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "outlast-ps4-ps5",
+      "title": "Outlast PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3566-6332-4939-b335-383838363737/12789178.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Хоррор"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "outlast-whistleblower-ps4-ps5",
+      "title": "Outlast: Whistleblower PS4/PS5",
+      "mark": "",
+      "price_from": 300,
+      "image_url": "https://static.tildacdn.com/stor3463-6666-4266-b234-366138326364/18020236.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Хоррор"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "outward-definitive-edition-ps4",
+      "title": "Outward Definitive Edition PS4",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3536-3632-4231-b130-613066323134/15915423.jpg",
+      "categories": [
+        "Спорт",
+        "Все игры",
+        "Приключения",
+        "РПГ"
       ],
       "platforms": "PS4, PS5"
     },
@@ -4591,6 +7167,34 @@
       "platforms": "PS4"
     },
     {
+      "slug": "oxide-room-104-ps4-ps5",
+      "title": "Oxide Room 104 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202205/1311/WbvlkLYLkdnRu2gW0aFLwn4K.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "pacific-drive-ps5",
+      "title": "Pacific Drive PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202311/0710/516003921755aa5cb8873cb08c22b172141e997a0d5cd075.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Боевики",
+        "Гонки"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "painkiller-ps5",
       "title": "Painkiller PS5",
       "mark": "-59%",
@@ -4604,6 +7208,33 @@
         "Шутеры",
         "Боевики",
         "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "paint-the-town-red-ps4-ps5",
+      "title": "Paint the Town Red PS4/PS5",
+      "mark": "",
+      "price_from": 280,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202104/2104/770ghK3wrohv8I5wMkmghFoj.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "palworld-ps5",
+      "title": "Palworld PS5",
+      "mark": "",
+      "price_from": 359,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2108/a9c0fb99b704bfd04e85512a280acaf9a19901c8548b6792.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Только PS5"
       ],
       "platforms": "PS5"
     },
@@ -4628,6 +7259,50 @@
         "Dragon Age: 2024 рекомендации"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "path-of-titans-ps4",
+      "title": "Path Of Titans PS4",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3731-3562-4361-b235-633264653434/8ab2265656563518750dfbf2c496c57e.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Приключения",
+        "Боевики",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "payday-3-ps5",
+      "title": "Payday 3 PS5",
+      "mark": "",
+      "price_from": 325,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2610/b42e2e690d82e90febf011ad90a90175233ba28064d6c0df.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "persona-3-reload-ps4-ps5",
+      "title": "Persona 3 Reload PS4/PS5",
+      "mark": "NEW",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2601/85487475426de191c3c100b47ddc61f77c515b513948272e.png",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "РПГ",
+        "Новинки"
+      ],
+      "platforms": "PS4, PS5"
     },
     {
       "slug": "phantom-blade-zero-ps5",
@@ -4665,6 +7340,73 @@
       "platforms": "PS5"
     },
     {
+      "slug": "plants-vs-zombies-ps4-ps5",
+      "title": "Plants vs Zombies PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3236-3239-4638-b963-343266613133/29471824.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "plateup-ps4",
+      "title": "PlateUp! PS4",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3033-3934-4539-a136-636663333132/72912274.jpg",
+      "categories": [
+        "Все игры",
+        "Игры на двоих",
+        "Платформеры"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "police-simulator-patrol-officers-ps4-ps5",
+      "title": "Police Simulator: Patrol Officers PS4/PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0408/fe8jiL5pHOLyF8DbRrJXOlYE.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Хоррор",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "poppy-playtime-chapter-2-ps5",
+      "title": "Poppy Playtime: Chapter 2 PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2820/7981c9f8f122ac08d5febb8b883578b895300f8248f8cb1a.png",
+      "categories": [
+        "Хоррор",
+        "Все игры",
+        "Лента на главной"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "poppy-playtime-chapter-3-ps5",
+      "title": "Poppy Playtime: Chapter 3 PS5",
+      "mark": "",
+      "price_from": 359,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2820/3ac645931328e4ca5a7775db1164c09fef421589e6a50b88.png",
+      "categories": [
+        "Хоррор",
+        "Все игры",
+        "Лента на главной"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "poppy-playtime-chapter-4-ps5",
       "title": "Poppy Playtime: Chapter 4 PS5",
       "mark": "NEW",
@@ -4695,6 +7437,33 @@
       "platforms": "PS5"
     },
     {
+      "slug": "poppy-ps4-ps5",
+      "title": "Poppy PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6461-3137-4562-b838-633463303430/33211320.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Хоррор"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "postal-4-no-regerts-ps4-ps5",
+      "title": "POSTAL 4: No Regerts PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202212/2118/TtO8TUFgcl0pQMfotcbFX5Ho.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "powerwash-simulator-2-ps5",
       "title": "PowerWash Simulator 2 PS5",
       "mark": "",
@@ -4712,6 +7481,37 @@
       "platforms": "PS5"
     },
     {
+      "slug": "powerwash-simulator-ps4-ps5",
+      "title": "PowerWash Simulator PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202301/1117/mOtdY7LHEsMrtMp0VvTyXeiE.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "pragmata-ps5",
+      "title": "PRAGMATA PS5",
+      "mark": "NEW",
+      "price_from": 289,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
+      "categories": [
+        "Новинка главная шапка",
+        "Лента на главной",
+        "Только PS5",
+        "Новинки",
+        "Приключения",
+        "Все игры",
+        "Хоррор",
+        "Шутеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "prey-ps4-ps5",
       "title": "Prey PS4/PS5",
       "mark": "HIT",
@@ -4721,6 +7521,127 @@
         "Все игры",
         "Шутеры",
         "Приключения"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "prince-of-persia-the-lost-crown-ps4-ps5",
+      "title": "Prince of Persia: The Lost Crown PS4/PS5",
+      "mark": "",
+      "price_from": 292,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2309/02a7644b160e11678ca5332d6e0eb5fdd87902aa3087d446.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Платформеры",
+        "Боевики",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "ps-plus-deluxe-turtsiya",
+      "title": "PS Plus Deluxe Турция",
+      "mark": "",
+      "price_from": 19458,
+      "image_url": "https://static.tildacdn.com/stor6161-3432-4364-a130-343762396635/0bcd8922babe4387467b09de2a682ff4.png",
+      "categories": [
+        "Подписка Plus"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "ps-plus-essential-turtsiya",
+      "title": "PS Plus Essential Турция",
+      "mark": "",
+      "price_from": 10290,
+      "image_url": "https://static.tildacdn.com/stor6266-3263-4536-b839-306636383738/3e1925bf3dbe3fe7ca8116158ea37700.png",
+      "categories": [
+        "Подписка Plus"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "ps-plus-extra-turtsiya",
+      "title": "PS Plus Extra Турция",
+      "mark": "",
+      "price_from": 17496,
+      "image_url": "https://static.tildacdn.com/stor3330-3032-4737-b563-653436616639/9c8a57401abd09d2a8ae792b95325e23.png",
+      "categories": [
+        "Подписка Plus"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "psychonauts-2-ps4-ps5",
+      "title": "Psychonauts 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202105/1417/ue23ohksCQgyKenxycEw1V41.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "quake-2-ps4-ps5",
+      "title": "QUAKE 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3135-3231-4134-a664-613431653335/87815301.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "raft-ps5",
+      "title": "Raft PS5",
+      "mark": "NEW",
+      "price_from": 280,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202401/2516/606714c3dea91947fb3bd8f300b80bee3e205cd89497e962.png",
+      "categories": [
+        "Новинки",
+        "Лента на главной",
+        "Test Drive Рекомендации",
+        "Alane Wake 2 рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "Warhammer 40 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "COD 6 рекомендации",
+        "Star wars рекомендации",
+        "Until Dawn remake рекомендации",
+        "FC 25 рекомендации",
+        "Dead Rising рекомендации",
+        "GOD2 рекомендации",
+        "Все игры",
+        "A Quiet Place рекомендации",
+        "Dragon Age: 2024 рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Spider man 2 рекомендации",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "Dying light 2 Stay Human рекомендации",
+        "RAFT",
+        "Только PS5"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "rage-2-ps4-ps5",
+      "title": "RAGE 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2821/2cFU41hKxJoToqGlcnJof7G9.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры"
       ],
       "platforms": "PS4"
     },
@@ -4736,6 +7657,32 @@
         "Приключения"
       ],
       "platforms": "PS4"
+    },
+    {
+      "slug": "ratchet-amp-clank-skvoz-miry-ps5",
+      "title": "Ratchet &amp; Clank: Сквозь Миры PS5",
+      "mark": "",
+      "price_from": 300,
+      "image_url": "https://static.tildacdn.com/stor6162-6265-4239-a564-326664356432/35948768.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "rayman-legends-retold-ps5",
+      "title": "Rayman Legends Retold PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
+      "categories": [
+        "Предзаказы"
+      ],
+      "platforms": "PS5"
     },
     {
       "slug": "ready-or-not-ps5",
@@ -4796,6 +7743,156 @@
       "platforms": "PS5"
     },
     {
+      "slug": "red-dead-redemption-1-ps4-ps5",
+      "title": "Red Dead Redemption 1 PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA08519_00/12/i_3da1cf7c41dc7652f9b639e1680d96436773658668c7dc3930c441291095713b/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Приключения",
+        "Hogwarts Legacy Deluxe рекомендации"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "red-dead-redemption-2-ps4-ps5",
+      "title": "Red Dead Redemption 2 PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA08519_00/12/i_3da1cf7c41dc7652f9b639e1680d96436773658668c7dc3930c441291095713b/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "remnant-1-ps4-ps5",
+      "title": "Remnant 1 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1420/449bd276cdf2e237c35d7e76bedc1da2a532adcb65cedf69.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "remnant-2-ps5",
+      "title": "Remnant 2 PS5",
+      "mark": "",
+      "price_from": 390,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1420/449bd276cdf2e237c35d7e76bedc1da2a532adcb65cedf69.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "resident-0-ps4-ps5",
+      "title": "Resident 0 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3633-3361-4239-b062-333966623330/19452500.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "resident-evil-2-ps4-ps5",
+      "title": "Resident Evil 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/uDFoGvnMTTCLVmTwjj0njGWC.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "resident-evil-3-ps4-ps5",
+      "title": "Resident Evil 3 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0206/WmriZBRlSeXWEEDLJOWW7MdW.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры",
+        "Хоррор"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "resident-evil-4-ps4-ps5",
+      "title": "Resident Evil 4 PS4/PS5",
+      "mark": "Хит",
+      "price_from": 490,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2509/85p2Dwh5iDhUzRKe40QeNYh3.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Приключения",
+        "Хоррор",
+        "VR"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "resident-evil-5-ps4-ps5",
+      "title": "Resident Evil 5 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA04284_00/2/i_ab12b7545ef4b63624e8b38807121ccc9b66e083b619f1e191c7381e487af585/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "resident-evil-7-biohazard-ps4-ps5",
+      "title": "Resident Evil 7: Biohazard PS4/PS5",
+      "mark": "",
+      "price_from": 300,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/V6IViuKogBMRtajqjnYrcj0e.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "resident-evil-requiem-deluxe-edition-ps5",
       "title": "Resident Evil Requiem Deluxe Edition PS5",
       "mark": "NEW",
@@ -4812,6 +7909,99 @@
         "Хоррор"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "resident-evil-requiem-ps5",
+      "title": "Resident Evil Requiem PS5",
+      "mark": "NEW",
+      "price_from": 100,
+      "image_url": "https://static.tildacdn.com/stor6531-6264-4239-b238-623030373365/2d7d0443e9c0908af5e8da2e5e1e1de4.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5",
+        "Шутеры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "resident-evil-triple-pack-ps4-ps5",
+      "title": "Resident Evil Triple Pack PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3530-3264-4233-b265-646663393430/78964660.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры",
+        "Хоррор"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "resident-evil-village-gold-edition-ps4-ps5",
+      "title": "Resident Evil Village Gold Edition PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/FkzwjnJknkrFlozkTdeQBMub.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры",
+        "Хоррор",
+        "VR"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "resident-evil-revelations-1-ps4-ps5",
+      "title": "Resident Evil: Revelations 1 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00804_00/2/i_b9c16b24df5dcc1076afeb80defb6be6cea1855da61aa29f0632a580d66fafd7/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "resident-evil-revelations-2-ps4-ps5",
+      "title": "Resident Evil: Revelations 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00804_00/2/i_b9c16b24df5dcc1076afeb80defb6be6cea1855da61aa29f0632a580d66fafd7/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "resident-evil-revelations-ps4-ps5",
+      "title": "Resident Evil: Revelations PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA06212_00/3/i_5c40c16831bf372318270df308be9323f27a9190542c8f5da4f18d0c0cc58cfb/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
     },
     {
       "slug": "resident-evil-village-ps4-ps5",
@@ -4876,6 +8066,21 @@
       "platforms": "PS5"
     },
     {
+      "slug": "revenge-of-the-savage-planet-ps4",
+      "title": "Revenge of the Savage Planet PS4",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3232-6437-4335-b134-613237656133/14837304.jpg",
+      "categories": [
+        "Все игры",
+        "Игры на двоих",
+        "Приключения",
+        "Платформеры",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "riders-republic-ps4-ps5",
       "title": "Riders Republic PS4/PS5",
       "mark": "",
@@ -4931,6 +8136,22 @@
         "Приключения",
         "Гонки",
         "Стратегии и симуляторы"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "robocop-rogue-city-unfinished-business-ps5",
+      "title": "RoboCop: Rogue City - Unfinished Business PS5",
+      "mark": "",
+      "price_from": 499,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2615/bcb4ef965b7b1f82a3711335fd39cb46425307fb0186e642.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики",
+        "Приключения",
+        "Новинки"
       ],
       "platforms": "PS5"
     },
@@ -5015,11 +8236,26 @@
       "categories": [
         "Новинка главная шапка",
         "Все игры",
-        "Новинки",
-        "Только PS5",
         "Шутеры",
-        "Приключения",
-        "Боевики"
+        "Лента на главной",
+        "Только PS5",
+        "Боевики",
+        "Новинки",
+        "Приключения"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "scooterflow-ps5",
+      "title": "ScooterFlow PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor6335-6633-4736-b434-326365363663/e306f48e0a83b6adbff21adcfb5f2c51.jpg",
+      "categories": [
+        "Все игры",
+        "Только PS5",
+        "Спорт",
+        "Гонки"
       ],
       "platforms": "PS5"
     },
@@ -5293,6 +8529,24 @@
       "platforms": "PS5"
     },
     {
+      "slug": "silent-hill-townfall-ps5",
+      "title": "SILENT HILL: Townfall PS5",
+      "mark": "NEW",
+      "price_from": 390,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1504/61c969e7cb0da1f6ca5809936ac3e56f23a6fe349da0592f.png",
+      "categories": [
+        "Новинки",
+        "Все игры",
+        "Новинка главная шапка",
+        "Только PS5",
+        "Приключения",
+        "Хоррор",
+        "Предзаказы",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "sims-4-ps4-ps5",
       "title": "Sims 4 PS4/PS5",
       "mark": "",
@@ -5467,6 +8721,20 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "sombras-negative-frames-ps5",
+      "title": "SOMBRAS: negative frames PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3438-6238-4335-a638-386132363462/d06ffc705734ee576a34316dd5939255.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "sonic-frontiers-ps4-ps5",
       "title": "Sonic Frontiers PS4/PS5",
       "mark": "",
@@ -5489,6 +8757,21 @@
       "categories": [
         "Лента на главной",
         "Все игры",
+        "Приключения",
+        "Платформеры"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "spelunky-2-ps4",
+      "title": "Spelunky 2 PS4",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor3363-3463-4335-b663-393866663161/9ca30a373314cb21c449c0c231ec342f.jpg",
+      "categories": [
+        "Только PS5",
+        "Все игры",
+        "Новинка главная шапка",
         "Приключения",
         "Платформеры"
       ],
@@ -5570,6 +8853,23 @@
       "platforms": "PS5"
     },
     {
+      "slug": "split-fiction-ps5",
+      "title": "Split Fiction PS5",
+      "mark": "Язык Английский!",
+      "price_from": 449,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2918/90ad70c1ef581f93454184750cba9e0ca37bc7e30a4d1f55.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Игры на двоих",
+        "Приключения",
+        "Платформеры",
+        "Новинки"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "sprawl-zero-ps5",
       "title": "SPRAWL zero PS5",
       "mark": "NEW",
@@ -5644,6 +8944,66 @@
         "Hogwarts Legacy Deluxe рекомендации",
         "RAFT Рекомендации",
         "Только PS5"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "star-wars-outlaws-dopolnenie-a-pirate-s-fortune-ps5",
+      "title": "Star Wars Outlaws: дополнение A Pirate's Fortune PS5",
+      "mark": "NEW",
+      "price_from": 899,
+      "image_url": "https://static.tildacdn.com/stor3530-3365-4333-a438-636536646236/13748767.png",
+      "categories": [
+        "Все игры",
+        "Dragon Age: 2024 рекомендации",
+        "Until Dawn remake рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Life is Strange: Double Exposure рекомендации",
+        "Test Drive Рекомендации",
+        "Spider man 2 рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "COD 6 рекомендации",
+        "Dead Rising рекомендации",
+        "Wukong рекомендации",
+        "GOD2 рекомендации",
+        "A Quiet Place рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Star wars рекомендации",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "FC 25 рекомендации",
+        "Warhammer 40 рекомендации",
+        "RAFT Рекомендации",
+        "Шутеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "star-wars-outlaws-dopolnenie-wild-card-ps5",
+      "title": "Star Wars Outlaws: дополнение Wild Card PS5",
+      "mark": "NEW",
+      "price_from": 899,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202306/3020/bca42b94af09b7a7ffd27fcb76a7bb1e46b60ed0c5f99322.png",
+      "categories": [
+        "Все игры",
+        "Star wars рекомендации",
+        "Wukong рекомендации",
+        "Test Drive Рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "Warhammer 40 рекомендации",
+        "COD 6 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "Until Dawn remake рекомендации",
+        "Dead Rising рекомендации",
+        "FC 25 рекомендации",
+        "GOD2 рекомендации",
+        "Life is Strange: Double Exposure рекомендации",
+        "A Quiet Place рекомендации",
+        "Dragon Age: 2024 рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Spider man 2 рекомендации",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "RAFT Рекомендации",
+        "Шутеры"
       ],
       "platforms": "PS5"
     },
@@ -5741,6 +9101,25 @@
       "platforms": "PS5"
     },
     {
+      "slug": "starfield-ps5-na-russkom-yazyke",
+      "title": "Starfield PS5 на Русском языке",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor3237-6631-4432-b462-383735613034/26c200ef6d6690c2e46f0d9353c53185.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Лента на главной",
+        "Только PS5",
+        "Новинки",
+        "Приключения",
+        "Все игры",
+        "Шутеры",
+        "РПГ",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "steelrising-ps5",
       "title": "Steelrising PS5",
       "mark": "",
@@ -5819,6 +9198,48 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "street-fighter-6-ps5",
+      "title": "Street Fighter 6 PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1407/XFU0aPBvtm3W2od1ZvhByAOv.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Спорт",
+        "Игры на двоих"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "street-of-rage-4-ps4-ps5",
+      "title": "Street of Rage 4 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA16221_00/1/i_5346de103a52708c12687fcc267c4e28855ff7a6e28dc1cfb0a69c9a73721645/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "subnautica-ps4-ps5",
+      "title": "Subnautica PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202009/3006/C76j3lYg8BNBWJRSYtI2ONbo.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "suicide-squad-kill-the-justice-league-ps5",
       "title": "Suicide Squad: Kill the Justice League PS5",
       "mark": "",
@@ -5847,6 +9268,60 @@
         "Стратегии и симуляторы"
       ],
       "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "syberia-the-world-before-ps4-ps5",
+      "title": "Syberia - The World Before PS4/PS5",
+      "mark": "",
+      "price_from": 280,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2115/H4VoqAkqQ4wMgqlIYdN2WLTD.png",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "system-shock-ps4-ps5",
+      "title": "System Shock PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://static.tildacdn.com/stor3233-3434-4236-a563-616339383537/16011629.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "РПГ"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "tales-of-arise-ps4-ps5",
+      "title": "Tales of Arise PS4/PS5",
+      "mark": "",
+      "price_from": 280,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202109/1414/F6vtLdqsnKP4VWwqiSpwmhlO.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "teardown-ps5",
+      "title": "Teardown PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1509/a634acd2429a3848de5de286d078f340b37543b8b86a647b.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Стратегии и симуляторы",
+        "Боевики"
+      ],
+      "platforms": "PS5"
     },
     {
       "slug": "teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants-ps4-ps5",
@@ -5881,6 +9356,21 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "teenage-mutant-ninja-turtles-shredder-s-revenge-ps4-ps5",
+      "title": "Teenage Mutant Ninja Turtles: Shredder’s Revenge PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0919/hq6KtnlrPbnUj7iNNI0V6gwe.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Игры на двоих",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "teenage-mutant-ninja-turtles-splintered-fate-ps4-ps5",
       "title": "Teenage Mutant Ninja Turtles: Splintered Fate PS4/PS5",
       "mark": "NEW",
@@ -5896,6 +9386,36 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "teenage-mutant-ninja-turtles-the-cowabunga-collection-ps4-ps5",
+      "title": "Teenage Mutant Ninja Turtles: The Cowabunga Collection PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0823/Y0bXkLgt0Yet3SvbjV94OHID.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Игры на двоих",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "tekken-8-ps5",
+      "title": "TEKKEN 8 PS5",
+      "mark": "",
+      "price_from": 490,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202212/2009/04S9doVJzhHa0OE8o8wax88S.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Спорт",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "tenebris-somnia-ps5",
       "title": "Tenebris Somnia PS5",
       "mark": "NEW",
@@ -5909,6 +9429,19 @@
         "Приключения"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "tennis-world-tour-2-ps4-ps5",
+      "title": "Tennis world Tour 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6430-3863-4934-a238-623333373131/42753505.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Спорт"
+      ],
+      "platforms": "PS4, PS5"
     },
     {
       "slug": "terminator-2d-no-fate-ps5",
@@ -5927,6 +9460,35 @@
         "Все игры"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "terminator-resistance-enhanced-ps5",
+      "title": "Terminator: Resistance Enhanced PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/l4L73TU9UomgxrcZRwJV8af8.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Только PS5",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "terraria-ps4-ps5",
+      "title": "Terraria PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6466-3531-4436-b164-643766333966/21873286.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "РПГ"
+      ],
+      "platforms": "PS4, PS5"
     },
     {
       "slug": "test-drive-unlimited-solar-crown-ps5",
@@ -5996,6 +9558,21 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "the-beast-inside-ps4-ps5",
+      "title": "The Beast Inside PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2315/md7GEzGKdqbjcFRMhIQa4Uge.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Хоррор",
+        "Боевики",
+        "Приключения"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "the-binding-of-isaac-repentance-ps5",
       "title": "The Binding of Isaac: Repentance PS5",
       "mark": "NEW",
@@ -6014,6 +9591,31 @@
         "Хоррор"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "the-blood-of-dawnwalker-ps5",
+      "title": "The Blood of Dawnwalker PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202603/3009/4bf61f8869f55ee0a930f3d1f00992559c1d4a2d52e00408.png",
+      "categories": [
+        "Предзаказы"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "the-callisto-protocol-ps4-ps5",
+      "title": "The Callisto Protocol PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0222/pqZVlL42HwbUMdSAyNQoRnzg.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
     },
     {
       "slug": "the-casting-of-frank-stone-ps5",
@@ -6050,6 +9652,145 @@
       "platforms": "PS5"
     },
     {
+      "slug": "the-chant-ps5",
+      "title": "The Chant PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202205/0515/4FjplkxQvIxsXJRfD3u0W1dU.png",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "the-complex-ps4-ps5",
+      "title": "The Complex PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA18654_00/2/i_5a639e645cec635da627c2ee639f94824dd8cec5c237e04eb0fcf8b3a3367af2/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Интерактивное кино"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "the-crew-2-gold-edition-ps4-ps5",
+      "title": "The Crew 2 Gold Edition PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202106/2915/1435VrOM5qYnVAYEBjMYDH3E.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Спорт",
+        "Гонки"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "the-crew-motorfest-ps4-ps5",
+      "title": "The Crew Motorfest PS4/PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2315/607d9ed1ac762c9de33ef73fd09b3431d0b96ef4985ac2fb.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Спорт",
+        "Гонки"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "the-dark-pictures-anthology-the-devil-in-me-ps4-ps5",
+      "title": "The Dark Pictures Anthology: The Devil in Me PS4/PS5",
+      "mark": "",
+      "price_from": 359,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202205/0310/djyWRx1PiY91ioSFONyo3we6.png",
+      "categories": [
+        "Все игры",
+        "Хоррор",
+        "Лента на главной",
+        "Интерактивное кино"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "the-division-2-ps4-ps5",
+      "title": "The Division 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6361-3730-4135-b637-393438356466/32023986.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "the-elder-scrolls-v-skyrim-anniversary-edition-ps4-ps5",
+      "title": "The Elder Scrolls V: Skyrim Anniversary Edition PS4/PS5",
+      "mark": "",
+      "price_from": 299,
+      "image_url": "https://static.tildacdn.com/stor6131-3138-4533-b038-636539643935/56375648.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики",
+        "РПГ"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "the-evil-within-1-ps4-ps5",
+      "title": "The Evil Within 1 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0100/iLBYSuHyeGG5CVXTkSm4MKTo.png",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "the-evil-within-1-2-ps4-ps5",
+      "title": "The Evil Within 1+2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0100/iLBYSuHyeGG5CVXTkSm4MKTo.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
+    },
+    {
+      "slug": "the-evil-within-2-ps4-ps5",
+      "title": "The Evil Within 2 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0100/iLBYSuHyeGG5CVXTkSm4MKTo.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
+    },
+    {
       "slug": "the-first-berserker-khazan-ps5",
       "title": "The First Berserker: Khazan PS5",
       "mark": "",
@@ -6081,6 +9822,19 @@
       "platforms": "PS4"
     },
     {
+      "slug": "the-invincible-ps5",
+      "title": "The Invincible PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://static.tildacdn.com/stor6261-3733-4438-b934-303866333734/56897717.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "the-jackbox-party-pack-9-ps4",
       "title": "The Jackbox Party Pack 9 PS4",
       "mark": "NEW",
@@ -6093,6 +9847,21 @@
         "Платформеры",
         "Игры на двоих",
         "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "the-jackbox-party-starter-ps4",
+      "title": "The Jackbox Party Starter PS4",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor6533-6230-4564-a535-636134353566/74086671.jpg",
+      "categories": [
+        "Все игры",
+        "Новинка главная шапка",
+        "Игры на двоих",
+        "Приключения",
+        "Платформеры"
       ],
       "platforms": "PS4, PS5"
     },
@@ -6115,6 +9884,35 @@
       "platforms": "PS5"
     },
     {
+      "slug": "the-last-faith-ps4-ps5",
+      "title": "The last faith PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202311/1102/70b8ca1f5df59bd0d14527d6635ba7a372d554632c9bf1a4.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики",
+        "РПГ"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "the-last-guardian-ps4-ps5",
+      "title": "The last Guardian PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor3836-3738-4564-b339-313739616432/79798627.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Приключения"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "the-last-of-us-part-i-ps5",
       "title": "The Last of Us Part I PS5",
       "mark": "NEW",
@@ -6130,6 +9928,94 @@
         "Новинка главная шапка"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "the-last-of-us-part-ii-ps5",
+      "title": "The Last of Us Part II PS5",
+      "mark": "NEW",
+      "price_from": 390,
+      "image_url": "https://static.tildacdn.com/stor3637-3866-4664-a362-633535303533/39350292.jpg",
+      "categories": [
+        "Новинка главная шапка",
+        "Все игры",
+        "Новинки",
+        "Только PS5",
+        "Игры на двоих",
+        "Шутеры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "the-last-of-us-part-ii-remastered-ps4-ps5",
+      "title": "The Last of Us Part II REMASTERED PS4/PS5",
+      "mark": "",
+      "price_from": 490,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/2618/w48z6bzefZPrRcJHc7L8SO66.png",
+      "categories": [
+        "Все игры",
+        "Spider man 2 рекомендации",
+        "Лента на главной",
+        "Hogwarts Legacy Deluxe рекомендации",
+        "Wukong рекомендации",
+        "Test Drive Рекомендации",
+        "Alane Wake 2 рекомендации",
+        "Silent Hilll 2 рекомендации",
+        "Warhammer 40 рекомендации",
+        "COD 6 рекомендации",
+        "Assassin’s Creed Shadows рекомендации",
+        "GOD2 рекомендации",
+        "Life is Strange: Double Exposure рекомендации",
+        "Lego Horizon Adventures PS5 Рекомендации",
+        "Dragon Age: 2024 рекомендации",
+        "A Quiet Place рекомендации",
+        "Until Dawn remake рекомендации",
+        "RAFT Рекомендации",
+        "Только PS5"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "the-lord-of-the-rings-gollum-ps4-ps5",
+      "title": "The Lord of the Rings: Gollum PS4/PS5",
+      "mark": "",
+      "price_from": 300,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0608/NnJChovgHkrGDzvwWMq22ZE3.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "the-medium-ps5",
+      "title": "The Medium PS5",
+      "mark": "",
+      "price_from": 300,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1814/c391bb90e55fcfa3524e27d848adf47715e39a997348f09b.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "the-order-1886-ps4-ps5",
+      "title": "The Order 1886 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/LSToXWZ9UvC5NBaruzxKbp4W.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "Шутеры"
+      ],
+      "platforms": "PS4"
     },
     {
       "slug": "the-outer-worlds-2-ps5",
@@ -6148,6 +10034,20 @@
         "Новинка главная шапка"
       ],
       "platforms": "PS5"
+    },
+    {
+      "slug": "the-outer-worlds-ps4-ps5",
+      "title": "The Outer Worlds PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/vulcan/img/cfn/11307wMjfgx5P1og84rPU_f7JRWHhWnbDWqpjfHfMPGtwxykE12sZmu8C7n0XrhYwLTdxcQyXwH4Jy4JpS67tQd5Gl0Kd5Rz.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Боевики",
+        "РПГ"
+      ],
+      "platforms": "PS4"
     },
     {
       "slug": "the-outer-worlds-spacer-s-choice-edition-ps4-ps5",
@@ -6210,6 +10110,23 @@
       "platforms": "PS5"
     },
     {
+      "slug": "the-quarry-ps4-ps5",
+      "title": "The Quarry PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0501/FUr3M0kGxyddUfUeuKBBFf2w.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Интерактивное кино",
+        "Игры на двоих",
+        "Хоррор",
+        "Until Dawn remake рекомендации",
+        "Silent Hilll 2 рекомендации"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "the-sims-4-ps4",
       "title": "The Sims 4 PS4",
       "mark": "NEW",
@@ -6221,6 +10138,22 @@
         "Стратегии и симуляторы"
       ],
       "platforms": "PS4"
+    },
+    {
+      "slug": "the-sinking-city-2-ps5",
+      "title": "The Sinking City 2 PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2214/601a67ac0787ae26a4575d61ba77aa9a4b757c9d33dcc5b9.png",
+      "categories": [
+        "Предзаказы",
+        "Все игры",
+        "Новинка главная шапка",
+        "Только PS5",
+        "Новинки",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
     },
     {
       "slug": "the-sinking-city-deluxe-ps5",
@@ -6258,6 +10191,21 @@
       "platforms": "PS5"
     },
     {
+      "slug": "the-walking-dead-the-telltale-definitive-series-ps4-ps5",
+      "title": "The Walking Dead: The Telltale Definitive Series PS4/PS5",
+      "mark": "",
+      "price_from": 290,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA16490_00/11/i_d760d0948c9c39dc458f88648ff13d967b0ebb884894ddab0ffec0094abb5e7a/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Интерактивное кино",
+        "Приключения",
+        "Хоррор"
+      ],
+      "platforms": "PS4"
+    },
+    {
       "slug": "the-witcher-3-wild-hunt-game-of-the-year-edition-ps4-ps5",
       "title": "The Witcher 3: Wild Hunt – Game of the Year Edition PS4/PS5",
       "mark": "",
@@ -6271,6 +10219,20 @@
         "РПГ"
       ],
       "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "the-wolf-among-us-ps4-ps5",
+      "title": "The Wolf Among Us PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA01009_00/4/i_6efe059b013e55b4da55f0c3e9964d063143dfe4ff6c2e1fd55aa2e4ea505a46/i/icon0.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Приключения",
+        "Боевики"
+      ],
+      "platforms": "PS4"
     },
     {
       "slug": "the-wolf-among-us-remastered-ps5",
@@ -6403,6 +10365,20 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "topspin-2k25-ps4-ps5",
+      "title": "Topspin 2к25 PS4/PS5",
+      "mark": "",
+      "price_from": 490,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0618/5eb7a7431f949782b41e96f098f555ad492c2981d1156f18.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Спорт",
+        "Стратегии и симуляторы"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
       "slug": "trails-in-the-sky-2nd-chapter-ps5",
       "title": "Trails in the Sky 2nd Chapter PS5",
       "mark": "NEW",
@@ -6457,6 +10433,19 @@
         "Приключения"
       ],
       "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "twin-mirror-ps4-ps5",
+      "title": "Twin Mirror PS4/PS5",
+      "mark": "",
+      "price_from": 350,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202010/1202/z5tGmstkqZ5YZ8U4DvKNcpbZ.png",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Интерактивное кино"
+      ],
+      "platforms": "PS4"
     },
     {
       "slug": "ufc-3-ps4-ps5",
@@ -6666,6 +10655,22 @@
       "platforms": "PS4, PS5"
     },
     {
+      "slug": "until-dawn-2-ps5",
+      "title": "Until Dawn 2 PS5",
+      "mark": "NEW",
+      "price_from": 697,
+      "image_url": "https://static.tildacdn.com/stor3530-6134-4637-b736-663438373962/e9d468f3ad8b43f4fdd5d7ede10a6759.jpg",
+      "categories": [
+        "Предзаказы",
+        "Все игры",
+        "Новинка главная шапка",
+        "Новинки",
+        "Только PS5",
+        "Хоррор"
+      ],
+      "platforms": "PS5"
+    },
+    {
       "slug": "until-dawn-remake-ps5",
       "title": "Until Dawn remake PS5",
       "mark": "NEW",
@@ -6854,6 +10859,20 @@
         "Лента на главной",
         "Новинки",
         "Интерактивное кино"
+      ],
+      "platforms": "PS5"
+    },
+    {
+      "slug": "winx-club-the-magic-is-back-ps5",
+      "title": "Winx Club: The Magic is Back PS5",
+      "mark": "NEW",
+      "price_from": 257,
+      "image_url": "https://static.tildacdn.com/stor6536-3864-4138-b934-363631626131/6018e102d91c2c95c656f0cd80efa999.jpg",
+      "categories": [
+        "Все игры",
+        "Только PS5",
+        "Игры на двоих",
+        "Платформеры"
       ],
       "platforms": "PS5"
     },
@@ -7281,6 +11300,20 @@
         "Лента на главной",
         "Интерактивное кино",
         "Игры на двоих"
+      ],
+      "platforms": "PS4, PS5"
+    },
+    {
+      "slug": "metro-2033-ps4-ps5",
+      "title": "Метро 2033 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "image_url": "https://static.tildacdn.com/stor6238-6139-4239-a661-643636343063/27254222.jpg",
+      "categories": [
+        "Лента на главной",
+        "Все игры",
+        "Шутеры",
+        "Боевики"
       ],
       "platforms": "PS4, PS5"
     },
