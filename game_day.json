@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T02:03:08Z",
-  "server_time_utc": "2026-12-21T02:03:08Z",
+  "updated_at": "2026-12-22T02:03:01Z",
+  "server_time_utc": "2026-12-22T02:03:01Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-22T02:00:00Z",
-  "expires_at": "2026-12-22T02:00:00Z",
+  "next_rotation_at": "2026-12-23T02:00:00Z",
+  "expires_at": "2026-12-23T02:00:00Z",
   "prices_p2": {
     "7": 200,
     "14": 300,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-22T02:00:00Z"
+    "next_rotation_at": "2026-12-23T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "sonic-superstar-ps4-ps5",
+      "title": "Sonic Superstar PS4/PS5",
+      "description": "Отправляйтесь на острова Северной Звезды в ярком платформере в духе классических игр о Сонике. Играйте за Соника, Тейлза, Наклза или Эми, исследуйте живописные уровни и используйте силы Изумрудов Хаоса: призывайте двойников, замедляйте время и открывайте новые возможности.\n\nПомешайте Эггману, Фэнгу и таинственному врагу превратить жителей островов в бадников. Пройдите сюжет вместе с друзьями в локальном режиме или сразитесь с соперниками в сетевых и локальных боях для восьми игроков.",
+      "image_url": "https://static.tildacdn.com/stor3634-3263-4338-b435-313231653464/44641614.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202307/2416/ca7b3adb31c91d54c7911048db5d05673c28615f20d8480f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202307/2416/66d34862acb309c7aeeb4a66165839fddf3c50d5cc35a581.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202307/2416/ae80a12a4452926032e03702a444568a8c7734fa3a2271fa.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202307/2416/9501ee910f86ae364fe2363f13036867f8e551e0ee0824b7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202307/2416/231c7568333c879ac092b4e39b84d57e21e437d16e8eef7a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202307/2416/f2c3d3e010f749f6956de426a4b25cc39094d22a8f62c545.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202307/2416/207a53c626be6dfe1ae96c70afb4578edc3ae6683829a4a2.jpg"
+      ],
+      "release_date": "17/10/2023",
+      "publisher": "SEGA EUROPE LTD",
+      "platforms": "PS4, PS5",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 3.99,
+      "store_url": "https://store.playstation.com/en-tr/concept/10004658",
+      "tilda_uid": "549295240252",
+      "sku": "",
+      "external_id": "YIS1jv2J24kUjVrSbtKc",
+      "url": "http://arenapsgm.ru/tproduct/549295240252-sonic-superstar-ps4-ps5",
+      "expires_at": "2026-12-23T02:00:00Z",
+      "published_at": "2026-12-22T02:03:01Z",
+      "prices": {
+        "p2": {
+          "7": 200,
+          "14": 300,
+          "21": 400,
+          "28": 500
+        },
+        "p3": {
+          "7": 300,
+          "14": 400,
+          "21": 500,
+          "28": 600
+        }
+      },
+      "prices_p2": {
+        "7": 200,
+        "14": 300,
+        "21": 400,
+        "28": 500
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Отправляйтесь на острова Северной Звезды вместе с Соником, Тейлзом, Наклзом или Эми в ярком платформере в духе классики.\n\nИспользуйте силы Изумрудов Хаоса, остановите Эггмана и Фэнга, а также играйте в кооперативе или сражайтесь в матчах до восьми игроков."
+    }
+  ],
+  "history": [
     {
       "slug": "the-sinking-city-deluxe-ps5",
       "title": "The Sinking City Deluxe PS5",
@@ -50,34 +103,31 @@
       "sku": "",
       "external_id": "rtDEbXktztPEVzMY7lxM",
       "url": "http://arenapsgm.ru/tproduct/862295760362-the-sinking-city-deluxe-ps5",
-      "expires_at": "2026-12-22T02:00:00Z",
       "published_at": "2026-12-21T02:03:08Z",
       "prices": {
         "p2": {
-          "7": 200,
-          "14": 300,
-          "21": 400,
-          "28": 500
+          "7": 299,
+          "14": 499,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 300,
-          "14": 400,
-          "21": 500,
-          "28": 600
+          "7": 399,
+          "14": 599,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 200,
-        "14": 300,
-        "21": 400,
-        "28": 500
+        "7": 299,
+        "14": 499,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "The Sinking City Deluxe для PS5 - мрачный детективный триллер во вселенной Г. Ф. Лавкрафта. Исследуйте полузатопленный Окмонт, собирайте улики и выясняйте, что довело его жителей до безумия.\n\nГород можно изучать пешком, на лодке и в водолазном костюме, а решения влияют на ход расследований. Сражаться с кошмарными существами поможет оружие 1920-х годов…"
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "fortnite-1-000-v-bucks",
       "title": "Fortnite - 1,000 V-Bucks",
@@ -2971,54 +3021,6 @@
       "p3_extra": 0,
       "is_game_day": false,
       "short_description": "Gears of War: Reloaded - полный перезапуск бойца, теперь на ПС5 с Unreal Engine и без доплат.  \nНовый режим «отряд», 120 кадров в секунду, простое управление для всех - от новичков до ветеранов."
-    },
-    {
-      "slug": "wwe-23-ps4-ps5",
-      "title": "WWE 23 PS4/PS5",
-      "description": "WWE 2K23 - настоящая битва в графических и атмосферных деталях. Ты не просто видишь сцену - ты чувствуешь каждый удар, каждый реплику.  \n\nРоман Рейнс, «Американский кошмар» Коди Роудс, Брок Леснар, Стив Остин и другие легенды - в полной живой силе, с реалистичными движениями и глубокими персонажами.  \n\nГотовы к битве? Включи телевизор, выбери своего героя и прыгай в мир WWE.",
-      "image_url": "https://static.tildacdn.com/stor3764-3865-4338-b035-303964626631/90738723.jpg",
-      "screenshots": [
-        "https://static.tildacdn.com/stor3764-3865-4338-b035-303964626631/90738723.jpg",
-        "https://static.tildacdn.com/stor3261-6533-4139-b832-356435386364/9d1ff54f07ab38cf6644dacf97acb506.jpg",
-        "https://static.tildacdn.com/stor6136-3362-4439-b236-623032643234/d46b5e73678b2e2d546be586bbe19471.jpg",
-        "https://static.tildacdn.com/stor3137-6430-4764-a436-326463663632/2d38e87db78e66f71167531c6bae9dbb.jpg",
-        "https://static.tildacdn.com/stor3635-3265-4237-a430-636531316333/5a4c25186bc96f57df32921d9a9811d4.jpg"
-      ],
-      "release_date": "",
-      "publisher": "",
-      "platforms": "",
-      "voice": "",
-      "text_translation": "",
-      "rating": null,
-      "store_url": "",
-      "tilda_uid": "829989682662",
-      "sku": "",
-      "external_id": "SDXSSCV3ca2v6CSjBFCC",
-      "url": "http://arenapsgm.ru/tproduct/829989682662-wwe-23-ps4ps5",
-      "published_at": "2026-10-30T02:02:24Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "WWE 2K23 - как будто ты на сцене: каждый удар, каждое слово - настоящие чувства.  \n\nРоман Рейнс, Коди Роудс, Брок Леснар и другие легенды - в полной силе, как в жизни."
     }
   ]
 }
