@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T01:39:39Z",
+  "updated_at": "2026-12-23T01:46:13Z",
   "page_url": "https://arenapsgm.ru/",
   "buy_url": "https://t.me/m/NrVGWXJpOGNi",
-  "total": 745,
+  "total": 746,
   "sections": [
     {
       "key": "preorders",
@@ -32,7 +32,7 @@
       "key": "action",
       "title": "Боевики",
       "file": "sections/action.json",
-      "count": 363,
+      "count": 364,
       "home": true,
       "banner": false
     },
@@ -40,7 +40,7 @@
       "key": "adventure",
       "title": "Приключения",
       "file": "sections/adventure.json",
-      "count": 384,
+      "count": 385,
       "home": true,
       "banner": false
     },
@@ -48,7 +48,7 @@
       "key": "shooters",
       "title": "Шутеры",
       "file": "sections/shooters.json",
-      "count": 150,
+      "count": 151,
       "home": true,
       "banner": false
     },
@@ -144,7 +144,7 @@
       "key": "all",
       "title": "Все игры",
       "file": "sections/all.json",
-      "count": 685,
+      "count": 686,
       "home": false,
       "banner": false
     }
@@ -163,17 +163,17 @@
     {
       "key": "action",
       "title": "Боевики",
-      "count": 363
+      "count": 364
     },
     {
       "key": "adventure",
       "title": "Приключения",
-      "count": 384
+      "count": 385
     },
     {
       "key": "shooters",
       "title": "Шутеры",
-      "count": 150
+      "count": 151
     },
     {
       "key": "horror",
@@ -228,7 +228,7 @@
     {
       "key": "all",
       "title": "Все игры",
-      "count": 685
+      "count": 686
     }
   ],
   "home_order": [
