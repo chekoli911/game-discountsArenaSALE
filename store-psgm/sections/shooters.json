@@ -1,7 +1,7 @@
 {
   "key": "shooters",
   "title": "Шутеры",
-  "updated_at": "2026-12-22T01:39:39Z",
+  "updated_at": "2026-12-23T01:46:13Z",
   "games": [
     {
       "slug": "007-first-light-ps5",
@@ -5773,6 +5773,69 @@
       "text_translation": "Русский, Английский",
       "store_url": "https://store.playstation.com/en-tr/concept/10001902",
       "edition_banner": "https://image.api.playstation.com/vulcan/img/rnd/202112/1000/V9R0ldWdLSgS6A4d8qplbAgi.png",
+      "rent_days": [
+        7,
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "slug": "fallout-4-ps4-ps5",
+      "title": "Fallout 4 PS4/PS5",
+      "mark": "",
+      "price_from": 250,
+      "price_old": null,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2419/BWMVfyxONkIAlAJVQd96qPuN.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202009/2419/BWMVfyxONkIAlAJVQd96qPuN.png",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTlIBkyGeqHBS6keOz1peS/PREVIEW_SCREENSHOT4_93381.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTYiVZLQerWBq3cTbIw7M8/PREVIEW_SCREENSHOT10_93381.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTpJhCcQfbq2nqLg4oiugQ/PREVIEW_SCREENSHOT9_93381.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTjEZUIxtEmVmBHb4NCc04/PREVIEW_SCREENSHOT8_93381.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTz1kyN0aqz76QXP8jyYbX/PREVIEW_SCREENSHOT7_93381.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTsEpzOFXsgkfeKP4U0RhH/PREVIEW_SCREENSHOT6_93381.jpg",
+        "https://image.api.playstation.com/cdn/UP1003/CUSA03448_00/FREE_CONTENTK8ECFTqrmSqP0FTtUymv/PREVIEW_SCREENSHOT5_93381.jpg"
+      ],
+      "description": "Fallout 4 - ролевая игра от Bethesda Game Studios, где вы становитесь единственным выжившим из Убежища 111 и отправляетесь в мир, испепелённый ядерной войной. Всё, от выбора персонажа до решений на каждом шагу, влияет на ход истории. Огромный открытый мир с сотнями локаций, фракций и заданий даёт свободу действий - вы можете строить, добыть ресурсы или вести битвы с помощью си…",
+      "categories": [
+        "Все игры",
+        "Лента на главной",
+        "Приключения",
+        "Шутеры",
+        "Боевики"
+      ],
+      "platforms": "PS4, PS5",
+      "platform_ps4": true,
+      "platform_ps5": true,
+      "platforms_choice": true,
+      "prices": {
+        "p2": {
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
+        },
+        "p3": {
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
+        }
+      },
+      "tilda_uid": "801002437172",
+      "sku": "",
+      "external_id": "88J0IOVdpG6OJU7Oc6zO",
+      "url": "http://arenapsgm.ru/gamescatalog/tproduct/801002437172-fallout-4-ps4-ps5",
+      "seo_title": "Fallout 4 PS4/PS5 PS4 PS5 — аренда игры на PlayStation",
+      "seo_descr": "Аренда Fallout 4 PS4/PS5 на PS4 и PS5. Играй без покупки полной версии — выгодная аренда игры Fallout 4 PS4/PS5 для PlayStation. Быстрый доступ, без переплат.",
+      "rating": 4.56,
+      "release_date": "25/4/2024",
+      "publisher": "Bethesda",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "store_url": "https://store.playstation.com/en-tr/concept/201511",
+      "edition_banner": "https://image.api.playstation.com/cdn/UP1003/CUSA02557_00/j4PdxSxO3optsrP1SxnAqdq6qCmYPd9x.png",
       "rent_days": [
         7,
         14,
