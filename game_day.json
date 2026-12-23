@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22T02:03:01Z",
-  "server_time_utc": "2026-12-22T02:03:01Z",
+  "updated_at": "2026-12-23T02:02:54Z",
+  "server_time_utc": "2026-12-23T02:02:54Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-23T02:00:00Z",
-  "expires_at": "2026-12-23T02:00:00Z",
+  "next_rotation_at": "2026-12-24T02:00:00Z",
+  "expires_at": "2026-12-24T02:00:00Z",
   "prices_p2": {
     "7": 200,
     "14": 300,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-23T02:00:00Z"
+    "next_rotation_at": "2026-12-24T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "shadow-of-the-tomb-raider-ps4-ps5",
+      "title": "Shadow of the Tomb Raider PS4/PS5",
+      "description": "Shadow of the Tomb Raider рассказывает, как Лара Крофт становится легендарной расхитительницей гробниц. Чтобы остановить апокалипсис, ей предстоит пройти через суровые испытания и раскрыть тайны древнего мира.\n\nОсвойте искусство охоты в джунглях: атакуйте из зарослей, скрывайтесь от врагов и маскируйтесь грязью. Исследуйте смертельно опасные гробницы, избегайте ловушек и найдите затерянный город - крупнейшую центральную локацию в серии Tomb Raider.",
+      "image_url": "https://static.tildacdn.com/stor3031-3234-4166-b635-343236613366/29804931.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/img/cfn/11307ioSyRGdiXRAK6cQ6vkN8K7kbrj-ujxrHk7OiJjYIcXImdNHKP95tfVw4XpQ2WNHnZPyn15OZyv_-pbiv5nLJQ8N05z_.jpg",
+        "https://image.api.playstation.com/vulcan/img/cfn/113076MwGg41h2Fq513zw5JIeYwWrlJR9MXabM45HZiM-QtIrCqL12uRNIy8eurdAy6sV80LE_IByYOX0Nln2tDUvkgMDdOw.jpg",
+        "https://image.api.playstation.com/vulcan/img/cfn/11307tdCVE4yfxfpkxM2tGx7HD-8u9j41MaGIAjkStJ6BAioYrIBKrZZZfdHYSWL24fw0YULV-bsB3NGwDahhQ9L_KkgZUQf.jpg",
+        "https://image.api.playstation.com/vulcan/img/cfn/11307qLCqVZwRjPOqG6EZ9Jez-2pRHmN6QPJp2tMONpFR9GQxqZ7gtfHoAKjS7DjysXKkBo2xS4wcmr56lqsr6B61csn4uE3.jpg",
+        "https://image.api.playstation.com/vulcan/img/cfn/11307MHs7jpzQU1FS5h0ZPuw6YXKPxxB7PZLMr60HZ8NqspoyBSAUaPHXVXL709N45OVNKgWR-xmVDDFvwwQVwQiaOsDJdHO.jpg",
+        "https://image.api.playstation.com/vulcan/img/cfn/113075jnG_BPYQ5vtMUo_W8CpM7rlUDmEQ-rC9LdGvHrFdHIysF9-Cnj2kIzEdK6XKxM0Hmh7BXybq8LYzAZQfjIP1o0JZD1.jpg",
+        "https://image.api.playstation.com/vulcan/img/cfn/113074kJAmXZ4HhR5dkz1Q4-MJtV9VmqpBhEewVaQl94tFSoGjOsqFWMq_aoWw6HoC1hPFHvzP2BUeWH8gkbrtP99_M07xh5.jpg"
+      ],
+      "release_date": "5/11/2019",
+      "publisher": "CRYSTAL DYNAMICS",
+      "platforms": "PS4",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.44,
+      "store_url": "https://store.playstation.com/en-tr/concept/231844",
+      "tilda_uid": "956857543882",
+      "sku": "",
+      "external_id": "ffYGfdvDgOxzCoAGXGsz",
+      "url": "http://arenapsgm.ru/tproduct/956857543882-shadow-of-the-tomb-raider-ps4-ps5",
+      "expires_at": "2026-12-24T02:00:00Z",
+      "published_at": "2026-12-23T02:02:54Z",
+      "prices": {
+        "p2": {
+          "7": 200,
+          "14": 300,
+          "21": 400,
+          "28": 500
+        },
+        "p3": {
+          "7": 300,
+          "14": 400,
+          "21": 500,
+          "28": 600
+        }
+      },
+      "prices_p2": {
+        "7": 200,
+        "14": 300,
+        "21": 400,
+        "28": 500
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Shadow of the Tomb Raider рассказывает о пути Лары Крофт к званию легендарной расхитительницы гробниц и её попытке остановить апокалипсис.\n\nОхотьтесь в джунглях, скрывайтесь от врагов, исследуйте опасные гробницы и найдите затерянный город - крупнейшую центральную локацию в серии Tomb Raider."
+    }
+  ],
+  "history": [
     {
       "slug": "sonic-superstar-ps4-ps5",
       "title": "Sonic Superstar PS4/PS5",
@@ -50,34 +103,31 @@
       "sku": "",
       "external_id": "YIS1jv2J24kUjVrSbtKc",
       "url": "http://arenapsgm.ru/tproduct/549295240252-sonic-superstar-ps4-ps5",
-      "expires_at": "2026-12-23T02:00:00Z",
       "published_at": "2026-12-22T02:03:01Z",
       "prices": {
         "p2": {
-          "7": 200,
-          "14": 300,
-          "21": 400,
-          "28": 500
+          "7": 390,
+          "14": 712,
+          "21": 792,
+          "28": 952
         },
         "p3": {
-          "7": 300,
-          "14": 400,
-          "21": 500,
-          "28": 600
+          "7": 490,
+          "14": 812,
+          "21": 892,
+          "28": 1052
         }
       },
       "prices_p2": {
-        "7": 200,
-        "14": 300,
-        "21": 400,
-        "28": 500
+        "7": 390,
+        "14": 712,
+        "21": 792,
+        "28": 952
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "Отправляйтесь на острова Северной Звезды вместе с Соником, Тейлзом, Наклзом или Эми в ярком платформере в духе классики.\n\nИспользуйте силы Изумрудов Хаоса, остановите Эггмана и Фэнга, а также играйте в кооперативе или сражайтесь в матчах до восьми игроков."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "the-sinking-city-deluxe-ps5",
       "title": "The Sinking City Deluxe PS5",
@@ -2971,56 +3021,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Крестоносец в плаще ведёт борьбу против Брейниака - злодея, который сжигает миры с помощью Сияющих колец.  \n\nПролетайте по миру, найдите кольца и остановите угрозу - динамичные баталии и настоящая вовлечённость для любителей действовать, а не просто смотреть."
-    },
-    {
-      "slug": "gears-of-war-reloaded-ps5-navsegda",
-      "title": "Gears of War: Reloaded PS5",
-      "description": "🔥 Gears of War: Reloaded - на ПС5 навсегда.  \n\nЭто не просто ремастер. Это полный перезапуск классического боевика, отработанный под Unreal Engine и смотрящийся как на последнем поколении. Всё, что было после оригинала - включено: бонусы, карты, персонажи, косметика - без доплат.  \n\nИграешь без ограничений по времени. Можно удалить или скачать игру в любой момент. Управление подстраивается под тебя: новички - суперпросто, ветераны - классическая магия.  \n\nДля братьев по оружию - идеально: двое на экране, противостояние в режиме «отряд» - чётко, без задержек, до 120 кадров в секунду.  \n\nА если хочешь - потом перепродать на БАЗАР Store PSGM.",
-      "image_url": "https://static.tildacdn.com/stor3364-6537-4564-a666-306238646537/29828091.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202504/2820/f4ca6ced3f816e70a019453df0daa1d169151645665fefac.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202504/2822/89009fd7aca97eac9c056a6449c879e2b22a8046c03b473d.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202504/2822/98371d458ed73d1f9a25679de05fdc622b5c86573e650b02.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202504/2822/87d629a484df5a196e9fbf2da5a8598ecacefe90fcb5a8f5.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202504/2822/56d6021e28901d91a211928b8286ccb93dea01fce4ecf5be.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202504/2822/a48bc3cd5f06c85dac748b477108d8033c55a74aa1f068fd.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202504/2822/a48a4b63feeac597e0b6f2478a3b73954d9fb0ed0e0455df.jpg"
-      ],
-      "release_date": "26/8/2025",
-      "publisher": "Microsoft Corporation",
-      "platforms": "PS5",
-      "voice": "Русский, Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.32,
-      "store_url": "https://store.playstation.com/en-tr/concept/10008829",
-      "tilda_uid": "336611650112",
-      "sku": "",
-      "external_id": "rfjDGiPx8HSG18MIyrHJ",
-      "url": "http://arenapsgm.ru/p2p3/tproduct/336611650112-gears-of-war-reloaded-ps5-navsegda",
-      "published_at": "2026-10-30T11:05:17Z",
-      "prices": {
-        "p2": {
-          "7": 0,
-          "14": 0,
-          "21": 0,
-          "28": 0
-        },
-        "p3": {
-          "7": 0,
-          "14": 0,
-          "21": 0,
-          "28": 0
-        }
-      },
-      "prices_p2": {
-        "7": 0,
-        "14": 0,
-        "21": 0,
-        "28": 0
-      },
-      "p3_extra": 0,
-      "is_game_day": false,
-      "short_description": "Gears of War: Reloaded - полный перезапуск бойца, теперь на ПС5 с Unreal Engine и без доплат.  \nНовый режим «отряд», 120 кадров в секунду, простое управление для всех - от новичков до ветеранов."
     }
   ]
 }
