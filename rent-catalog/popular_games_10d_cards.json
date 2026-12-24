@@ -1,18 +1,18 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-23",
-  "updated_at": "2026-12-23T23:15:50.693191+03:00",
+  "built_date_msk": "2026-12-24",
+  "updated_at": "2026-12-24T03:00:57.747136+03:00",
   "days": 10,
-  "count": 9,
+  "count": 8,
   "items": [
     {
       "rank": 2,
       "pct": 14,
-      "title": "007 First Light PS5",
-      "title_src": "007 First Light PS5",
-      "slug": "007-first-light",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0215/f98041a10ccc22d45fc2f6eded09eec50abd106d01547a5d.png",
+      "title": "Phantom Blade Zero PS5",
+      "title_src": "Phantom Blade Zero PS5",
+      "slug": "phantom-blade-zero",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/8ea15bce1b7336894aa364867c03a3ea32ecd2f1455a4333.png",
       "price_min": 392,
       "price_day": 392
     },
@@ -28,7 +28,7 @@
     },
     {
       "rank": 4,
-      "pct": 9,
+      "pct": 10,
       "title": "CONTROL Resonant PS5",
       "title_src": "CONTROL Resonant PS5",
       "slug": "control-resonant",
@@ -38,27 +38,7 @@
     },
     {
       "rank": 5,
-      "pct": 9,
-      "title": "Far Cry New Dawn PS4",
-      "title_src": "Far Cry 5 + New Dawn PS4/PS5",
-      "slug": "far-cry-new-dawn",
-      "image_url": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA13885_00/2/i_26f5de10bfd55ff9d0bbbb6f253ef91fa6cb93dad780eb8a2f002aa3f6e9e5a0/i/icon0.png",
-      "price_min": 697,
-      "price_day": 697
-    },
-    {
-      "rank": 6,
-      "pct": 9,
-      "title": "Phantom Blade Zero PS5",
-      "title_src": "Phantom Blade Zero PS5",
-      "slug": "phantom-blade-zero",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/8ea15bce1b7336894aa364867c03a3ea32ecd2f1455a4333.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
-      "rank": 7,
-      "pct": 9,
+      "pct": 10,
       "title": "Hela: of Mice & Magic PS5",
       "title_src": "Hela: of Mice & Magic PS5",
       "slug": "hela-of-mice-magic",
@@ -67,8 +47,8 @@
       "price_day": 497
     },
     {
-      "rank": 8,
-      "pct": 9,
+      "rank": 6,
+      "pct": 10,
       "title": "UFC 6 PS5",
       "title_src": "UFC 6 PS5",
       "slug": "ufc-6",
@@ -77,8 +57,8 @@
       "price_day": 392
     },
     {
-      "rank": 9,
-      "pct": 9,
+      "rank": 7,
+      "pct": 10,
       "title": "REANIMAL: The Prisoner PS5",
       "title_src": "REANIMAL: The Prisoner PS5",
       "slug": "reanimal-the-prisoner",
@@ -87,7 +67,7 @@
       "price_day": 279
     },
     {
-      "rank": 10,
+      "rank": 9,
       "pct": 5,
       "title": "Cyberpunk 2077 PS4/PS5",
       "title_src": "Cyberpunk 2077 PS4/PS5",
@@ -95,6 +75,16 @@
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/1517/UyPJCxbE3EoeLtUxjoFBnsD4.png",
       "price_min": 280,
       "price_day": 280
+    },
+    {
+      "rank": 10,
+      "pct": 5,
+      "title": "PlateUp! PS4/PS5",
+      "title_src": "PlateUp! PS4/PS5",
+      "slug": "plateup",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202312/1503/5e741eb41252699cefd7fef206925f119715edd0213e1b00.png",
+      "price_min": 286,
+      "price_day": 286
     }
   ]
 }
