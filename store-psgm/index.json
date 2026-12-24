@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T01:46:13Z",
+  "updated_at": "2026-12-24T01:44:05Z",
   "page_url": "https://arenapsgm.ru/",
   "buy_url": "https://t.me/m/NrVGWXJpOGNi",
-  "total": 746,
+  "total": 744,
   "sections": [
     {
       "key": "preorders",
@@ -16,7 +16,7 @@
       "key": "header",
       "title": "Шапка",
       "file": "sections/header.json",
-      "count": 144,
+      "count": 143,
       "home": false,
       "banner": false
     },
@@ -24,7 +24,7 @@
       "key": "novinki",
       "title": "Новинки",
       "file": "sections/novinki.json",
-      "count": 192,
+      "count": 191,
       "home": true,
       "banner": false
     },
@@ -32,7 +32,7 @@
       "key": "action",
       "title": "Боевики",
       "file": "sections/action.json",
-      "count": 364,
+      "count": 362,
       "home": true,
       "banner": false
     },
@@ -40,7 +40,7 @@
       "key": "adventure",
       "title": "Приключения",
       "file": "sections/adventure.json",
-      "count": 385,
+      "count": 383,
       "home": true,
       "banner": false
     },
@@ -48,7 +48,7 @@
       "key": "shooters",
       "title": "Шутеры",
       "file": "sections/shooters.json",
-      "count": 151,
+      "count": 150,
       "home": true,
       "banner": false
     },
@@ -56,7 +56,7 @@
       "key": "horror",
       "title": "Хоррор",
       "file": "sections/horror.json",
-      "count": 108,
+      "count": 107,
       "home": true,
       "banner": false
     },
@@ -128,7 +128,7 @@
       "key": "ps5",
       "title": "Только PS5",
       "file": "sections/ps5.json",
-      "count": 220,
+      "count": 219,
       "home": true,
       "banner": false
     },
@@ -144,7 +144,7 @@
       "key": "all",
       "title": "Все игры",
       "file": "sections/all.json",
-      "count": 686,
+      "count": 684,
       "home": false,
       "banner": false
     }
@@ -158,27 +158,27 @@
     {
       "key": "novinki",
       "title": "Новинки",
-      "count": 192
+      "count": 191
     },
     {
       "key": "action",
       "title": "Боевики",
-      "count": 364
+      "count": 362
     },
     {
       "key": "adventure",
       "title": "Приключения",
-      "count": 385
+      "count": 383
     },
     {
       "key": "shooters",
       "title": "Шутеры",
-      "count": 151
+      "count": 150
     },
     {
       "key": "horror",
       "title": "Хоррор",
-      "count": 108
+      "count": 107
     },
     {
       "key": "rpg",
@@ -223,12 +223,12 @@
     {
       "key": "ps5",
       "title": "Только PS5",
-      "count": 220
+      "count": 219
     },
     {
       "key": "all",
       "title": "Все игры",
-      "count": 686
+      "count": 684
     }
   ],
   "home_order": [
