@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T20:35:21+03:00",
-  "updated_at_msk": "25.12.2026 20:35",
+  "updated_at": "2026-12-25T21:35:32+03:00",
+  "updated_at_msk": "25.12.2026 21:35",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 4025,
+  "total": 4026,
   "unique_games": 1286,
   "in_demand": 296,
   "one_off": 784,
@@ -5762,8 +5762,8 @@
       "id": "ea-sports-fc-27-ultimate-edition-ps4-ps5",
       "title": "EA sports FC 27 Ultimate Edition PS4 & PS5",
       "item_id": "8276915748",
-      "url": "https://avito.ru",
-      "count": 44,
+      "url": "https://avito.ru/1/igry_pristavki_i_programmy/ea_sports_fc_27_ultimate_edition_ps4_ps5_8276915748",
+      "count": 45,
       "demand": "high",
       "avg_price": 257,
       "min_price": 257,
@@ -5999,7 +5999,7 @@
         44,
         44,
         44,
-        44
+        45
       ],
       "hourly": [
         0,
@@ -6209,7 +6209,7 @@
         0,
         0,
         0,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -6422,7 +6422,7 @@
         257
       ],
       "first_at": "2026-08-28T10:12:25+03:00",
-      "last_at": "2026-12-16T08:26:27+03:00"
+      "last_at": "2026-12-25T21:21:49+03:00"
     },
     {
       "id": "fifa-22-ultimate-edition-ps4-ps5",
@@ -834484,6 +834484,12 @@
   ],
   "recent": [
     {
+      "title": "EA sports FC 27 Ultimate Edition PS4 & PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-25T21:21:49+03:00"
+    },
+    {
       "title": "The Jackbox Party Pack 12 PS4/PS5",
       "price": 257,
       "price_string": "257 ₽",
@@ -834716,12 +834722,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-20T21:03:56+03:00"
-    },
-    {
-      "title": "OpsCam - Body Cam Shooter PS4",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-20T20:13:42+03:00"
     }
   ]
 }
