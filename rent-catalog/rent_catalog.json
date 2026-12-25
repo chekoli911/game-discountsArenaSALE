@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-25T17:05:04Z",
-  "generated_at": "2026-12-25T17:36:20Z",
-  "count": 11772,
+  "catalog_id": "2026-12-25T18:13:09Z",
+  "generated_at": "2026-12-25T18:19:03Z",
+  "count": 11787,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-25T17:05:39Z",
+      "catalog_added_at": "2026-12-25T18:17:39Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-25T17:05:39Z",
+      "catalog_added_at": "2026-12-25T18:17:39Z",
       "rent_days": [
         1,
         7,
@@ -4290,6 +4290,963 @@
       "catalog_added_at": "2026-12-18T17:13:20Z"
     },
     {
+      "id": "room-for-homicide",
+      "slug": "room-for-homicide",
+      "sku": "rent-room-for-homicide",
+      "title": "Room for Homicide PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "Findon Software Limited",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "24.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2313/72c38aa835d803f4984d08edd3a989a6a6634f65e34fc976.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2313/cdc9973dabb4cd15fcfe1cc4ff71eb46afb045fae0ff34b9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2313/e3bad7554ce04d354cd80f23f7809de952fa6ac6b539a955.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2313/143e0bfa5c2911d851f097e8c3ea4b074e0c1caae271b924.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2313/40257b30632f3d2a111c6c41ff59fb97aae5ecacd248ed8f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0709/f6cd1f490deb9552b87a739d6e7d1c359c81ed4f3844a2fe.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021685",
+      "description": "Взрыв в подвале, горящий дом и один из самых затяжных триллеров на консоли - всё это ждет вас в Room for Homicide. В этой игре вы играете за детектива, который должен найти убийцу среди жителей крошечного городка, но каждый шаг может обернуться новой угрозой или неожиданным поворотом сюжета.\n\nАтмосфера здесь на высоте: мрачные переулки, звуковое окружение и психологический дак, который держит в напряжении с первых минут. Вы не просто наблюдаете за событиями - сами становитесь частью загадочной истории, где решения влияют на исход.",
+      "seo_title": "Room for Homicide PS5 аренда игры",
+      "seo_descr": "Аренда Room for Homicide PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:12:29Z"
+    },
+    {
+      "id": "lumi-a-cat-in-the-mist",
+      "slug": "lumi-a-cat-in-the-mist",
+      "sku": "rent-lumi-a-cat-in-the-mist",
+      "title": "Lumi: A Cat in the Mist PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Экшен, Приключение",
+      "categories": [],
+      "publisher": "COMMANDO PANDA  SP. Z O.O.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "24.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1208/44655fff6a8403a76881e2bf851997da0365ba65c2b2fdac.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0716/a487af82752c8a97efbfee9cf4661532e85d5e92f6faa118.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0716/3b737229a67d5e8dd521ab5fab9907b8baa83edd2faa906f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0716/e1a8307562369d9328beaf4d054d5bd6422918a78d199c8c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0716/e66284418d2bc2cf9c153222b69f2bfaef53ee3fc1b9e419.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0716/ae94bc3c88247207418c58fa1ef76b4c8dd26efff0d3988f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0716/0bbce9163f979811992e9e64e5d6acf066f45b68d7ea6492.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021161",
+      "description": "В «Луми» вы играете за кота-неудачника, который случайно оказался в туманном мире и не знает, как вернуться домой.\n\nГлавная цель - собрать четыре флага разных цветов. Но тут вас поджидают гадкие монстры, которые хотят отобрать эти предметы у всех подряд.\n\nИменно поэтому вам придется объединяться с другими котами, чтобы выжить вместе и найти путь обратно в безопасное место.",
+      "seo_title": "Lumi: A Cat in the Mist PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Lumi: A Cat in the Mist PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:11:42Z"
+    },
+    {
+      "id": "hero-making-tycoon",
+      "slug": "hero-making-tycoon",
+      "sku": "rent-hero-making-tycoon",
+      "title": "Hero Making Tycoon PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Казуальная, Приключение, Экшен",
+      "categories": [],
+      "publisher": "QUBICGAMES SP. Z O.O.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 3.95,
+      "release_date": "24.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/d0f6eb7fdd7b66a59adfe36527aa12882f86b3f3755b379e.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/d49f642c7c87dc538341bf9e2971970eac46195f9fa454bb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/8cfebc10ddda4aec91af33c269196e35a080fca7484dc474.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/f8bc2687d5b60b0c56cef8ea2be2353e56b9b18fbfe2ce9a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/b1eda9e484ef1cde011e16e7aa929647aa1eae396d4b8e10.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/40de8fcb12c56bfafb86f463d1b1088beead8a6885c00ed8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/98915c71ee8b23581dcde0ad6f5717c1ecce7730aadc2812.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/a48bb3c56de0852189f5d586787f57c96c0a6f9ca5e34d27.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/609c948fd82cb2e0bbe542885b2abad90cc6f2b8a394680f.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020945",
+      "description": "Hero Making Tycoon на PS5 уже доступен для аренды! Это динамичный симулятор, где ты начинаешь с нуля и заставляешь свой игровой бизнес расти до небес.\n\nПострой свой собственный киберспортивный клуб: найми талантливых игроков, создай уникальную команду и стань легендой онлайн-сцены. Каждый шаг зависит от твоих решений, а конкуренция в мире Hero Making - это настоящий вызов!",
+      "seo_title": "Hero Making Tycoon PS5 аренда игры",
+      "seo_descr": "Аренда Hero Making Tycoon PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:11:22Z"
+    },
+    {
+      "id": "doctor-odd-duck",
+      "slug": "doctor-odd-duck",
+      "sku": "rent-doctor-odd-duck",
+      "title": "Doctor Odd Duck PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "Cascadia Games LLC",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "24.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1121/a06af302f410eb9d3af3de60482750668daea4b0f9bda18e.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1121/2ad97943cf9c590827031a77c2fbd63b6a401c580540eb29.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1121/4c3d9deefee61c5287edeac105a7c0ec63fc6841d05b4abb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1121/4b75ce183609fbd0a2cc5bcd33882a4dd2b016bb77a8f850.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1121/d4e12c149f1d17b74cb77448842682bbcb894f7d2ce5eb79.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1121/23c731d75b515815099c3f688bb27978841a6aabdcdeffbc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1121/2c07feec757ba5f98d015f12b66221c76df359f33baf7819.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1121/429c2e2a52aa633dcbfe528dccdf753db5cd0394ba55852e.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021413",
+      "description": "Представь себе кучу квантовых теней, которые буквально выкапывают дыры в реальности. Это не просто зомби-гонки - это абсурдный, гениальный шедевр от разработчиков из студии Kuro, создателей The Stanley Parable.\n\nВ центре событий - Доктор Гадкий Утка с необычным названием. Он обитает в бесконечном ландшафте, где физика работает как хочет автор игры: иногда она вообще перестает работать, а иногда начинает играть пранка на игрока.\n\nГлавная фишка здесь - это полная свобода действий. Можно бежать, прыгать, строить невероятные сооружения или просто смотреть, как утка меняет форму и цвет. Игра не требует никаких сложностей, но взамен дарит безумное чувство юмора и ощущение настоящего приключения в мире, где можно стать гением в любой момент.",
+      "seo_title": "Doctor Odd Duck PS5 аренда игры",
+      "seo_descr": "Аренда Doctor Odd Duck PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:10:26Z"
+    },
+    {
+      "id": "gravity-trialed",
+      "slug": "gravity-trialed",
+      "sku": "rent-gravity-trialed",
+      "title": "Gravity Trialed PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Симулятор, Гонки, Аркада",
+      "categories": [],
+      "publisher": "Artem Shyriaiev trading as Frostweep Games",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 4.5,
+      "release_date": "23.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0823/78dc46b8f1ec4f142916aad1fb422873ae79175388cefc85.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0823/49a6dce80c0240ed16eb17a8e1958da508645805f1884741.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0823/cd9c1ec5cf7fd4e28154e6e4d75a4071f5d6541915388140.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0823/cf0e37f1783443ed366487009dcd23570d945a6d4fbf9979.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0823/a04d0bd60a0e26a1b05cf4796cc0301c7c1fbd2f49de3e7f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0823/e910f779048b9aa8ddc15bf33f1599226e16688775f98a6d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0823/ae628dfcec38c4cd87289afaf48ef38df39c2250a67f69ec.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0823/584e4a2c7989674625f0a997067194514b64cf80d7aa2027.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020874",
+      "description": "Вас ждет интригующий эксперимент от Gravity Games на PlayStation 5. Это не просто игра, а глубокая проработанная вселенная, в которой каждая деталь мира работает как единый механизм.\n\nСюжет тянется далеко вперед, и вы погрузитесь в атмосферу, где каждый шаг раскрывает новые тайны истории. Природа загадок здесь уникальна, создавая постоянное ощущение удивления даже после долгих часов погружения.",
+      "seo_title": "Gravity Trialed PS5 аренда игры",
+      "seo_descr": "Аренда Gravity Trialed PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:11:00Z"
+    },
+    {
+      "id": "grandpa-high-on-retro",
+      "slug": "grandpa-high-on-retro",
+      "sku": "rent-grandpa-high-on-retro",
+      "title": "Grandpa High on Retro PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Приключение, Экшен",
+      "categories": [],
+      "publisher": "Ashnell Games LLC",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 4.57,
+      "release_date": "23.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202506/1107/665e05ecedd078aa4ecd0691ab5683faa0377ac0eb103048.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1221/b836c186b40d627538dc59db46d29b620aa4851ffb8ce9c4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1221/3d1f7accc301c664bd337ff1faff3e20c5796a19e7f70c05.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1221/9227c3ca7e87fb828164ea4a23b06f7b93facb1a486f5ab9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1221/d301585b78d068d55d94e080aad35490513e6b263f7692b0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1221/67ca15953c46aec455443140c36c357aea6ac7324de2be76.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1221/14dc74ed6a0a4c3963bcc675b3a13bbb5b5e8d3b4c678859.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1221/66252bdad42f7a223f80734d601daea11d5c8bfacc537739.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10014609",
+      "description": "Ты знаешь, что такое настоящие квесты? Это история о том, как дед с огромным ретро-консолями пытается проникнуть в дом своей внучки и спасти мир от злых сил. Только представьте: старая плеть вместо меча и палочки из лего в качестве оружия.\n\nЭто не просто игра про бабушку. Это масштабная сага, где придется решать загадки, помогать дедушке находить ключи к секретным комнатам и выживать в его собственной голове.\n\nБери на PS5 - это захватывающее приключение, которое точно заставит улыбнуться и подмигнуть!",
+      "seo_title": "Grandpa High on Retro PS5 аренда игры",
+      "seo_descr": "Аренда Grandpa High on Retro PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:06:48Z"
+    },
+    {
+      "id": "fix-flip-dream-house",
+      "slug": "fix-flip-dream-house",
+      "sku": "rent-fix-flip-dream-house",
+      "title": "Fix&Flip Dream House PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Simulator",
+      "categories": [],
+      "publisher": "FaGames Studio",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 1.86,
+      "release_date": "23.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1100/baacaa0365d357011510684738b117bbafbc86033974095f.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1700/866d8e106f4f43d3a4322df02dd7c53a43348fbb033508a6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1700/00e030e05c5e4035bcb351b3ec653965add331b45e888932.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1700/8252754bb3dcbd052db78373f04ec64ed6159e9d2f71e28e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1700/d5f8a05b4651f46a15f83c74723f94805c57aafb5efb46ac.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1700/a39bcd61bc5034261021823cc8942be397308d6412d6c5a8.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1700/bbbd47d9c152f692ff4e2c8123925f571b67c801d92208b4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/1700/2748b602955c7999d05d7b1bca974123f30b07c4b782d167.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020352",
+      "description": "Представляю вам Fix&Flip Dream House - это не просто симулятор ремонта, а настоящий квест, в котором вы становитесь главным риелтором. Сценарий завязан на истории неудачной покупки: герой скупил старое, серое и гнилое жилье, пока не понял, что продал его за копейки.\n\nВаша главная задача - полностью переделать этот дом до неузнаваемости, превратив его в современную квартиру мечты. Вы сможете менять планировку, расставлять мебель и даже перепланировать стены, чтобы сделать пространство максимально удобным и стильным.\n\nГлавная фишка игры в том, что процесс ремонта часто выходит из-под контроля: могут наплывать расходы, меняться приоритеты или просто не хватать времени. Получается очень динамично!",
+      "seo_title": "Fix&Flip Dream House PS5 аренда игры",
+      "seo_descr": "Аренда Fix&Flip Dream House PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:05:44Z"
+    },
+    {
+      "id": "console-archives-raiden-dx",
+      "slug": "console-archives-raiden-dx",
+      "sku": "rent-console-archives-raiden-dx",
+      "title": "Console Archives RAIDEN DX PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Шутер",
+      "categories": [],
+      "publisher": "HAMSTER CORPORATION",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 4.96,
+      "release_date": "23.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0709/8f28ad541024729746274774bc01a7de628ba9d60ee44adf.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/00dfe8f45714b75ec392bff8afccfc222e33cedae4732296.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/20f519ee998820e13bff374ea21f081d20ecfe2a4df54033.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/64903b58bb5974e72e3575b832f95822c9289cb13ea5baaf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/18fd69cbdbff47568639cb923b0d8dca8b9bec82dcc7c073.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/d8a1d8d0af2c9b05997ad5a86343e8cf0cb1bfe006a5d706.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/1923eaa7f6a22bc199883b5223342adc3d1ddb7ec28609cb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/7e0f94740f1f324fed583c093914f0aa30da680ff0ec3ed4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/08e8848cd37fbe21b0292c52f899e12fd5f1cc7dde64611d.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019778",
+      "description": "Вот и она, редкая классика от SEIBU KAIHATSU 1997 года - стрелялка «RAIDEN DX». Это настоящий шедевр для 32-битных консолей, где можно выбрать три разных курса: от новичка до профи. Каждый из них завязан на систему оценки навыков и кучу секретных бонусов, которые затягивают даже после победы над всеми уровнями.\n\nСерия «Console Archives» специально собралась для того, чтобы перевезти такие безумные хиты прямо на PS5 с минимальными потерями. Тут всё работает как часы: кастомизация клавиатуры под любой стиль игры и гибкие настройки экрана. Плюс можно сохранять прогресс в любой момент - играть потом не страшно.\n\nВажно знать, что перед вами японская локализация: интерфейс полностью на японском. Но меню настроек и руководство уже доступны на английском, немецком, испанском и ещё пяти языках. Так что погружаться в атмосферу 2000 года из Major Wave Series можно с комфортом.",
+      "seo_title": "Console Archives RAIDEN DX PS5 аренда игры",
+      "seo_descr": "Аренда Console Archives RAIDEN DX PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:10:02Z"
+    },
+    {
+      "id": "arcade-archives-2-guzzler",
+      "slug": "arcade-archives-2-guzzler",
+      "sku": "rent-arcade-archives-2-guzzler",
+      "title": "Arcade Archives 2 GUZZLER PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "HAMSTER CORPORATION",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "23.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/6d5e785c39cefafd71ee48a3bb70e686551c3d664a77d2a9.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/f9e0b36d652bb09b221811c244708da977377773c100c9d1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/4af917568b709e73f1c6054403c5e1440aeb758c415c3079.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/3bf50bc594a6e0c0251fa1f6de08f56be210161765eafec7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/3b64a6cacff21d31afcd5cded292462589ae8ab3258e3ea1.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/8a5efa01b2135ebf7ef7c5b4d7bf1f9b67f9cbc48220ef65.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/81a842e998f8bb27d5cd9cbfcbc7d8ef19b50441a8cbc6f7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/2b6c953b7d3d079774e81463288ba73df50af685596fc66e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0910/14ab56c92f71ec531c620cad6b821a13219c97a3a2374e33.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020514",
+      "description": "Arcade Archives 2 - это марафон из 14 культовых аркадных гонек, которые наконец-то обретают новую жизнь на PlayStation 5. Сюда собрали такие легенды жанра, как «Guitar Hero», «Road Fighter» или знаменитый «OutRun».\n\nГлавное оружие в этой коллекции - мощная графика нового поколения. Запасенные в памяти SSD диски позволяют играм загружаться мгновенно, а физика на PS5 делает гонки невероятно плавными и отзывчивыми.\n\nТы сможешь выложиться на полную с виртуальным джойстиком, наслаждаясь скоростью, которую дают современные консоли. Это отличный шанс пересмотреть свои старые любимые ретро-гонки в формате 4K с подстраховкой от разрывов кадров.",
+      "seo_title": "Arcade Archives 2 GUZZLER PS5 аренда игры",
+      "seo_descr": "Аренда Arcade Archives 2 GUZZLER PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:08:34Z"
+    },
+    {
+      "id": "arcade-archives-2-gaiapolis",
+      "slug": "arcade-archives-2-gaiapolis",
+      "sku": "rent-arcade-archives-2-gaiapolis",
+      "title": "Arcade Archives 2 GAIAPOLIS PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "HAMSTER CORPORATION",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 4.87,
+      "release_date": "23.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0901/de5f51aaba0ef87fed5d7e308738094a91ee54e5bc300485.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0901/22fe1249ed06deb88ca177fc8e1df8d2ea4ae141f9185ac7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0901/b65eff6285861789cf412fc4864ede2e69fcdaf8eae4c92f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0901/b8985e4026254d25577156072055b4cb51f6e98c3a022e57.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0901/057a1d5beca17740439d44b950218b188e87f856491db713.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0901/f70f0aeb8ff9c3a6fa9339025535e4a1eb7bc08f938d28bd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0901/13b7aff78464c22df13f9eabd8cf72213d345be15fe8e959.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0901/8704f191c8d4d0f0607d03db9deaabee27a476d3fd9411f0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0901/6a31560217d06bef55934e4ceec5e2a9cc5d3476f5360285.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019571",
+      "description": "Включи в свой выбор из легендарных аркадных хитов от Capcom, Sega и Namco! Это не просто ретро-сборник, а полноценная эмуляция старых автоматов с невероятной детализацией графики.\n\nДва полноценных диска позволяют играть одновременно на двух консолях - идеально для совместного квеста с друзьями. В комплекте много классики: «Пакмэн», «Фрилансер», «Акула-Терминатор» и другие шедевры, которые можно было поиграть в 90-е.\n\nСмотри на экран как будто ты сидишь за реальным пультом автомата. Графика, звук и управление настроены так, чтобы вернуть дух лучших аркадных вечеров.",
+      "seo_title": "Arcade Archives 2 GAIAPOLIS PS5 аренда игры",
+      "seo_descr": "Аренда Arcade Archives 2 GAIAPOLIS PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:08:01Z"
+    },
+    {
+      "id": "merge-match-march",
+      "slug": "merge-match-march",
+      "sku": "rent-merge-match-march",
+      "title": "Merge Match March PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен, Ролевая игра, Головоломка",
+      "categories": [],
+      "publisher": "eastasiasoft",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 1.5,
+      "release_date": "22.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/eaaca590bcc54856b2fd8e638f59164a0bd65c71a6af5246.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/58d6125c5179f80397ddfde83b0afb1bb7f14412a098dd9f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/8dc338101f777ed81bd19b0b38aa66209ba50281d0d13d72.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/0aeef45dc239cddc55dc207a7f1329a6a8933d03101f5682.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/1f057d67448f3eedb0c94afddfebfce7664e3892d235bf43.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/6d7baabb1ac16635fcb641cc31e86c665ab26f915fdd8120.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/1f1a7e3361a2e122b62744bc48fe4f9238bdfa9aa4dcd7de.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/78c504592819c5f474df36aa2c5d0e142fab75d29a66d71e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/1a6b87063fbf64166c14fb954df100e70da14e24ac07a67b.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020436",
+      "description": "Уже в марте стартует Merge Match March! Это свежий тайтл от Big Ant Studios, который станет отличным выбором для совместной игры с друзьями или одиночной сессии с партнером.\n\nВ основе механики простая и понятная: просто своди одинаковые предметы на игровом поле. Но за этой кажущейся простотой скрывается веселая динамика и интересные головоломки, которые не дадут заскучать даже опытным игрокам.\n\nПопулярный шутер от первого лица уже ждут в библиотеке PlayStation!",
+      "seo_title": "Merge Match March PS4/PS5 аренда игры",
+      "seo_descr": "Аренда Merge Match March PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:12:04Z"
+    },
+    {
+      "id": "fpv-simulator",
+      "slug": "fpv-simulator",
+      "sku": "rent-fpv-simulator",
+      "title": "FPV Simulator PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Симулятор, Гонки, Simulator",
+      "categories": [],
+      "publisher": "Kistler Studios",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 1.83,
+      "release_date": "22.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202210/1009/JgkKJCIdV30HUWJBGhnTKP03.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202210/1011/HlDf6qF19FAUcnMzDFCX8nuv.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202210/1011/okkLgGGcdRXXxNuRubJRMtLN.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202210/1011/jMunNTPzzw3oQ5F9Y3hPUUwt.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202210/1011/FejR2q8LoXffMkbK2fTGH9uZ.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202210/1011/Vk37tVj01sePQmMC4zMUKOfC.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202210/1011/9vHcPk08iGGWL2XB65yRPK4p.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202210/1011/Ey1p5c8NbccbNmOKNTyk9YK7.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202210/1011/83fOcAhfoPqrtV1f1u94dxME.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10004823",
+      "description": "Привет! Представляешь? Это не просто полет на дроне в игре. Ты реально чувствуешь, как FPV-дрон выхватывает из воздуха обрывки окон и сгибает металл.\n\nВсё это погружено в тотал-режим от первого лица: камера - это твои глаза, а управление - твои руки. Никаких «нажми здесь», ты сам пишешь код полета, чувствуешь вибрацию рации и каждый взрыв рядом.",
+      "seo_title": "FPV Simulator PS5 аренда игры",
+      "seo_descr": "Аренда FPV Simulator PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:06:22Z"
+    },
+    {
+      "id": "blood-paws-spears",
+      "slug": "blood-paws-spears",
+      "sku": "rent-blood-paws-spears",
+      "title": "Blood,Paws&Spears PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Аркада, Казуальная",
+      "categories": [],
+      "publisher": "Kistler Studios",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "22.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0815/ecdea8de7832f42c4a2f8d3c8aa2be12cb10966249c19192.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1213/d1fb27133eae865a7ac8d271bc2ea23a6d709987e8822278.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1213/9cdce49513c77519833c307a9b78149cf7da9b4da2a60932.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1213/e19eb5b1608ae4e78a95e51c088c852d9eaff1c4ba574ceb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1213/6c129e8d895590a6a971f486863ef6b680cc7434c8b75536.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1213/c5c4402d084f3509aaae744ce83a3ae010ad673ed8dc3b74.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1213/4d94486a468e2d7e7a9f4e621861c76c05752cc3c2d548cf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1213/88aeb5791ffa2c72df06606fb63378d7768f864a9d239b15.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1213/dd500380cf2360b131f0117287175c461876c07f95cd6402.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021724",
+      "description": "Вот список из трех игр, которые вы могли бы узнать как Bloodborne, Paws of Steel или Spears in the Wild, но под другим углом.\n\nПредставьте себе мрачный фэнтези, где вам предстоит противостоять монстрам в неоновом освещении, а затем переключитесь на динамичные экшн-игры с огромными драконами и воинскими сборками. Это три совершенно разных мира, которые объединяет одно дело: дать игроку настоящий азарт и захватывающий геймплей.\n\nПогружение в атмосферу - это то, что делает эти проекты уникальными. Будь то мрачные переулки с механиками клонирования или бесконечные равнины, где нужно управлять целой армией драконов и биться за выживание. Каждая игра предлагает свой собственный набор инструментов для победы над сложными противниками.\n\nИдеально подходит для тех, кто любит смелые приключения без лишних слов.",
+      "seo_title": "Blood,Paws&Spears PS5 аренда игры",
+      "seo_descr": "Аренда Blood,Paws&Spears PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:09:10Z"
+    },
+    {
+      "id": "tidy-up-the-christmas-shop",
+      "slug": "tidy-up-the-christmas-shop",
+      "sku": "rent-tidy-up-the-christmas-shop",
+      "title": "Tidy Up The Christmas Shop PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Симулятор, Семейная, Казуальная",
+      "categories": [],
+      "publisher": "Dinomore Games Yazilim Oyun Teknolojileri Limited Sirketi",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 3.96,
+      "release_date": "21.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1614/58076f6ae58d0a80a2b1524a2704cd75ebab6496aa965226.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1614/9cb2bfe8cf2fc5bb826ec7793999bc6cb292cbed0b3b815b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1415/7bfe66c922e3ac364ec74dcf8e3e082f9dfceccb6237f003.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1415/dc77d1558f5166fef085b844c5130507baf348a2426a0bbc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1614/69c9d0138558193035eda9bac09b2c1b7b5820c5fa4a136d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1614/a4dc08aae315f081d647a01c5435a330c48d3a1c0f5ff972.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/2116/275ecd3379dabb2fcf7ae095c2e65ad01cb102766c323f1f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/2116/439e73a023417046ecd2ab3feb489482db4818af438f7339.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/2116/12f09e1a67048078e6fb1903ea19f7d58e910d8983798f79.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021635",
+      "description": "Слишком много подарков! Говорят, в этом году они улетели за пределы Марса. Но кто-то из семейств всё равно решил их купить и разбросать по всей комнате, создавая настоящую кучу хлама.\n\nВам предстоит собрать весь этот мусор на полочках, чтобы вы могли спокойно сделать Рождество для всех детей. Это действительно весело!",
+      "seo_title": "Tidy Up The Christmas Shop PS5 аренда игры",
+      "seo_descr": "Аренда Tidy Up The Christmas Shop PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:07:17Z"
+    },
+    {
       "id": "pixoids",
       "slug": "pixoids",
       "sku": "rent-pixoids",
@@ -4559,6 +5516,73 @@
       "seo_descr": "Аренда Cast n Chill PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-21T04:49:33Z"
+    },
+    {
+      "id": "aquapark-io",
+      "slug": "aquapark-io",
+      "sku": "rent-aquapark-io",
+      "title": "Aquapark io PS4",
+      "platform": "PS4",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Гонки, Party, Казуальная",
+      "categories": [],
+      "publisher": "QUBICGAMES SP. Z O.O.",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 3.79,
+      "release_date": "21.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/0bbfcf51708c68c2fa5cce51b3b6d558ef344027efced81f.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/7e59a14e08bfbb82e6d83f18c1fa49acf6ad3c6e3031996b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/9ae941243e7a9163676f96a859c13eb3f29bc38f091321b3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/12e8ef05874aaf95fee5ec4b24c4f712521b7c0e6832387f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/4919a6b60ac5a3e1077a0f8fc3e67694a5a516e41e903865.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/0b32749ea0a7700e75244e6298ac3b5dfff81a4b3a62aadf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/b70b81b72d237ff123aa3a044a778470ca89386a664e3276.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10009948",
+      "description": "Классическая аркада на волнах для PlayStation 4. Просто загрузись в виртуальную воду и плыви по бесконечному парку развлечений.\n\nТут можно кататься на самых разнообразных водных снарядах: от простых досок до скоростных рафтов и зиплайн-катамаранов. Главное - держись за перекладины, иначе рискуешь утонуть в цифровых волнах.",
+      "seo_title": "Aquapark io PS4 аренда игры",
+      "seo_descr": "Аренда Aquapark io PS4 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T18:07:38Z"
     },
     {
       "id": "galactic-glory-colosseum",
