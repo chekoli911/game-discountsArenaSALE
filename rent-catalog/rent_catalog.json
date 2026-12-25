@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-25T15:33:02Z",
-  "generated_at": "2026-12-25T15:44:52Z",
-  "count": 11768,
+  "catalog_id": "2026-12-25T15:47:47Z",
+  "generated_at": "2026-12-25T15:49:47Z",
+  "count": 11772,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-25T15:41:02Z",
+      "catalog_added_at": "2026-12-25T15:48:20Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-25T15:41:02Z",
+      "catalog_added_at": "2026-12-25T15:48:20Z",
       "rent_days": [
         1,
         7,
@@ -1242,6 +1242,212 @@
       "seo_descr": "Аренда Spyro: A Realm Beyond - Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-11T10:16:43Z"
+    },
+    {
+      "id": "resident-evil-requiem-anniversary-edition",
+      "slug": "resident-evil-requiem-anniversary-edition",
+      "sku": "rent-resident-evil-requiem-anniversary-edition",
+      "title": "Resident Evil Requiem Anniversary Edition PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "CE EUROPE LIMITED",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "18.03.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/54949e0fd6428f3052a6b2a78f37c03f71ef9ba86651374b.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/f6f74c72c9c147e16956df5855302f229e07a760f3133238.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/ad1b72360c22255cce0a0349b0db70ec8b79fca703dbd7c0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/5a504716b27267eaea9b46384878e535b1683ff05a1e4bb4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/e0c87efa3cc89e71ee701bc7aadfcad4e8a5d777b5527f1a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/23344bb49dcbfe95c9f580ff1444ecbf53c2361aa4cf6945.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/d59b927fac8a56b751c6f511586b2cb88833bbe5071fa41f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/7a1e2ff5cda42b460676d3fb05b2c0c32ca2620c1324bfe2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/f1879f3165f3075f5f11ba33a9173bad24a0ca834cb3784a.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/EP0102-PPSA31246_00-REREQUIEMAE00000",
+      "description": "Погрузитесь в новый виток survival horror вместе с аналитиком ФБР Грейс Эшкрофт и легендарным агентом Леоном С. Кеннеди. Их истории переплетаются, а разные стили игры ведут сквозь леденящий душу ужас.\n\nAnniversary Edition включает Resident Evil Requiem, сюжет «Эхо Спенсера» и материалы к 30-летию серии. В Deluxe Kit также входят дополнительные костюмы, образы оружия, украшения, звуковой набор и документы.\n\nДля истории «Эхо Спенсера» приготовлен особый костюм Грейс BABYMETAL, а Леон сможет примерить образ «Апокалипсис».",
+      "seo_title": "Resident Evil Requiem Anniversary Edition PS5 аренда игры",
+      "seo_descr": "Аренда Resident Evil Requiem Anniversary Edition PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T15:47:06Z"
+    },
+    {
+      "id": "resident-evil-requiem-echoes-of-spencer",
+      "slug": "resident-evil-requiem-echoes-of-spencer",
+      "sku": "rent-resident-evil-requiem-echoes-of-spencer",
+      "title": "Resident Evil Requiem - Echoes of Spencer PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "CE EUROPE LIMITED",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "18.03.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/c443c515cb149682d2d263fa7f37087ebe5430b49714f1d4.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/2e59f9db10e2e555ce547b995cc8f6f70e1587d7b592e704.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/9f84fd2d3194fc74973259ecce8249e51ee63ed1ad75fc61.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/737f8df2b6b28b84f6c9cc86f9fd4e33b10902667732d885.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/36e9d4c88bfccd2de476ee8ad7ec1be64e8519479b427baa.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/1c294fa063e49052d745a6653ac7241a924416c34ff18a50.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/19984767a2617f639ffe64ee1636f75bea830c145b448e96.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/baefe4fe2a7ed31a5092e2628d7b9bd6cc67ca4d38d6e638.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/5527a45974c40d8e50d79e8e1dbe5ca5be435b0832cb27ff.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/EP0102-PPSA31246_00-REREQUIEMDLC0100",
+      "description": "Resident Evil Requiem - Echoes of Spencer отправит вас в разрушенный Раккун-Сити зимой 2021 года. В роли молодого бойца отряда «Гончие волки» предстоит найти Озвелла Э. Спенсера, которого давно считали погибшим.\n\nОказавшись в ловушке посреди города мёртвых, Пёс продолжает миссию в одиночку. Исследуйте мрачные улицы, раскрывайте тайны наследия Спенсера и тщательно взвешивайте каждое решение.\n\nДля прохождения требуется основная игра Resident Evil Requiem.",
+      "seo_title": "Resident Evil Requiem - Echoes of Spencer PS5 аренда игры",
+      "seo_descr": "Аренда Resident Evil Requiem - Echoes of Spencer PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T15:47:16Z"
+    },
+    {
+      "id": "resident-evil-requiem-anniversary-kit",
+      "slug": "resident-evil-requiem-anniversary-kit",
+      "sku": "rent-resident-evil-requiem-anniversary-kit",
+      "title": "Resident Evil Requiem - Anniversary Kit PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "CE EUROPE LIMITED",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "18.03.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/9e5cd606ffda88ecf5253d58890bd6ff2a52b5853241ec55.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/b43e57421a0dd28811cb57daadceff612ae5fce02501335f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/dfb27b4f78cdd4f20f60c9aaf040d981f7f830ab6b0c7437.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/b8a99b8e7d01ae8792eaa9c84cc862554fcb5aab771031ec.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/8af95f65b38f31310a9d586248ab6b7ba2bf611e8b1ad1fd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/36172cf916c39f3743157399940c2fec74b22b1ef5062d81.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/3e422fb78673087d73db01e0c41f81a45235a7f407117702.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/1f38021ed58d7a8c0cb6e6c050131f5f06b2e164f315bdd6.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/EP0102-PPSA31246_00-REREQUIEMAKIT000",
+      "description": "Resident Evil Requiem продолжает легендарную серию survival horror и отправляет игроков навстречу пробирающему до дрожи ужасу.\n\nВ центре истории - аналитик ФБР Грейс Эшкрофт и легендарный агент Леон С. Кеннеди. Их сюжетные линии и стили игры переплетаются, создавая напряжённое и эмоциональное приключение.\n\nAnniversary Kit включает дополнительную историю «Эхо Спенсера», три серии мини-сериала Resident Evil Fragments, коллекцию Symphony of Legacy и костюм Грейс BABYMETAL.",
+      "seo_title": "Resident Evil Requiem - Anniversary Kit PS5 аренда игры",
+      "seo_descr": "Аренда Resident Evil Requiem - Anniversary Kit PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T15:47:11Z"
     },
     {
       "id": "the-apothecary-diaries-the-false-imperial-brothe",
@@ -3000,6 +3206,75 @@
       "seo_descr": "Аренда Tropico 7 - Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-10-20T12:48:04Z"
+    },
+    {
+      "id": "i-want-to-play-the-villain",
+      "slug": "i-want-to-play-the-villain",
+      "sku": "rent-i-want-to-play-the-villain",
+      "title": "I Want to Play the Villain! PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "",
+      "genre": "Приключение, Уникальное, Головоломка",
+      "categories": [],
+      "publisher": "Ohhio s.r.o.",
+      "voice": "",
+      "text_translation": "",
+      "rating": 0.0,
+      "release_date": "26.01.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1712/6e369798779545118b975718cb84d5bebaff2d7d3d28d8c5.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1011/1e94330e51cbb02fdd6a0246a9bcc2bb114458f871496acc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1011/23d6ac85235d94e067bd670c1dc4d2f1769a690b153f6947.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1011/50efbac1ffc1232547f1f65cb2275480579d37ca376d46a9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1011/7e505cd523216798dc305a5f3bdc57920bb903531e82ddb4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1011/24c29138b13f4c1c2bf98bc68ef765e325c511413044b72e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1011/70ed4221b9d303baa40d5e099def777f7547b764286e868b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1011/c34b524790dbe14a362e5848d0ef55087dd6468833f386ae.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1011/a2656ab03a58d8b8dd7bfce7c95f1d0c4a94b44b80368a39.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/product/EP7349-PPSA39171_00-0597884405141672",
+      "description": "Вот короткое креативное описание для карточки игры:\n\nПредзаказ - Требует немедленной оплаты. Подробнее о предварительном заказе, в том числе и о его отмене, можно узнать из Условий обслуживания и Лицензионного соглашения Sony Entertainment Network. Автоматическая загрузка осуществляется, если на системе PS5™/PS4™ включены настройки «Автоматический вход в систему» и «Автоматический вход в сеть». Оформите предзаказ прямо сейчас, чтобы получить лучшую цену и ранний доступ к игре!\n\nИстория под вашим контролем. Villain! - театральная логическая головоломка, где у каждого актёра свой характер, желания и страхи. Переставляйте актёров, чтобы создать спектакль, который устроит всех. Идеальная роль для каждого актёра. Подберите каждому актёру желанную роль, подходящего партнёра и комфортные для него ситуации.\n\nМеняйте костюмы, переставляйте актёров и меняйте историю, чтобы все остались довольны. Решайте увлекательные логические головоломки с театральной тематикой. Перестраивайте модульные истории, создавая разные спектакли и исходы. Узнавайте предпочтения, амбиции и страхи каждого актёра. Принимайте стратегические решения по мере усложнения головоломок.\n\nСоздавайте уникальные спектакли при каждом прохождении. Сможете ли вы создать идеальный спектакль?",
+      "seo_title": "I Want to Play the Villain! PS5 аренда игры",
+      "seo_descr": "Аренда I Want to Play the Villain! PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-25T15:47:41Z"
     },
     {
       "id": "forza-horizon-6",
