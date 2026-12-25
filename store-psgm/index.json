@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:00:05Z",
+  "updated_at": "2026-12-25T01:43:12Z",
   "page_url": "https://arenapsgm.ru/",
   "buy_url": "https://t.me/m/NrVGWXJpOGNi",
   "total": 744,
@@ -16,7 +16,7 @@
       "key": "header",
       "title": "Шапка",
       "file": "sections/header.json",
-      "count": 143,
+      "count": 142,
       "home": false,
       "banner": false
     },
@@ -24,7 +24,7 @@
       "key": "novinki",
       "title": "Новинки",
       "file": "sections/novinki.json",
-      "count": 191,
+      "count": 190,
       "home": true,
       "banner": false
     },
@@ -32,7 +32,7 @@
       "key": "action",
       "title": "Боевики",
       "file": "sections/action.json",
-      "count": 361,
+      "count": 363,
       "home": true,
       "banner": false
     },
@@ -48,7 +48,7 @@
       "key": "shooters",
       "title": "Шутеры",
       "file": "sections/shooters.json",
-      "count": 150,
+      "count": 151,
       "home": true,
       "banner": false
     },
@@ -56,7 +56,7 @@
       "key": "horror",
       "title": "Хоррор",
       "file": "sections/horror.json",
-      "count": 107,
+      "count": 108,
       "home": true,
       "banner": false
     },
@@ -96,7 +96,7 @@
       "key": "strategy",
       "title": "Стратегии и симуляторы",
       "file": "sections/strategy.json",
-      "count": 57,
+      "count": 56,
       "home": true,
       "banner": false
     },
@@ -104,7 +104,7 @@
       "key": "platformers",
       "title": "Платформеры",
       "file": "sections/platformers.json",
-      "count": 61,
+      "count": 60,
       "home": true,
       "banner": false
     },
@@ -112,7 +112,7 @@
       "key": "cinema",
       "title": "Интерактивное кино",
       "file": "sections/cinema.json",
-      "count": 28,
+      "count": 27,
       "home": true,
       "banner": false
     },
@@ -128,7 +128,7 @@
       "key": "ps5",
       "title": "Только PS5",
       "file": "sections/ps5.json",
-      "count": 219,
+      "count": 218,
       "home": true,
       "banner": false
     },
@@ -158,12 +158,12 @@
     {
       "key": "novinki",
       "title": "Новинки",
-      "count": 191
+      "count": 190
     },
     {
       "key": "action",
       "title": "Боевики",
-      "count": 361
+      "count": 363
     },
     {
       "key": "adventure",
@@ -173,12 +173,12 @@
     {
       "key": "shooters",
       "title": "Шутеры",
-      "count": 150
+      "count": 151
     },
     {
       "key": "horror",
       "title": "Хоррор",
-      "count": 107
+      "count": 108
     },
     {
       "key": "rpg",
@@ -203,17 +203,17 @@
     {
       "key": "strategy",
       "title": "Стратегии и симуляторы",
-      "count": 57
+      "count": 56
     },
     {
       "key": "platformers",
       "title": "Платформеры",
-      "count": 61
+      "count": 60
     },
     {
       "key": "cinema",
       "title": "Интерактивное кино",
-      "count": 28
+      "count": 27
     },
     {
       "key": "vr",
@@ -223,7 +223,7 @@
     {
       "key": "ps5",
       "title": "Только PS5",
-      "count": 219
+      "count": 218
     },
     {
       "key": "all",
