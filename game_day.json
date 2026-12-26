@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T02:02:52Z",
-  "server_time_utc": "2026-12-25T02:02:52Z",
+  "updated_at": "2026-12-26T02:02:47Z",
+  "server_time_utc": "2026-12-26T02:02:47Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-26T02:00:00Z",
-  "expires_at": "2026-12-26T02:00:00Z",
+  "next_rotation_at": "2026-12-27T02:00:00Z",
+  "expires_at": "2026-12-27T02:00:00Z",
   "prices_p2": {
     "7": 200,
     "14": 300,
@@ -21,10 +21,62 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-26T02:00:00Z"
+    "next_rotation_at": "2026-12-27T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "sackboy-a-big-adventure-ps4-ps5",
+      "title": "Sackboy: A Big Adventure PS4/PS5",
+      "description": "Отправляйтесь вместе с Сэкбоем в яркое приключение по Миру творчества! Вас ждут рукотворные локации, опасные враги, неожиданные испытания и забавные секреты. Осваивайте новые движения и способности, чтобы остановить коварного Векса и его Хаосинатор.\n\nПроходите игру в одиночку или соберите команду из 2-4 человек. В совместном режиме вас ждут весёлые задания и особые уровни, созданные специально для прохождения вместе.",
+      "image_url": "https://static.tildacdn.com/stor3964-6162-4332-b637-336639616561/32909786.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202006/1221/o866uzc8gGnkGAvuSNYnLZC4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202006/1221/0xMQ4MUO7aJGI1wwjsa5Fty4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202006/1221/HxonDO4Scu6usNRrq3oLNrQy.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202006/1221/g63hKPsKKbcCXHqIlhKlLv7b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202006/1221/xEHEvZ8DSjmY8K4LH6XDnyit.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202006/1221/Oe8ukIIPIgBtygCZAICQGTKy.jpg"
+      ],
+      "release_date": "12/11/2020",
+      "publisher": "Sony Interactive Entertainment",
+      "platforms": "PS4, PS5",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.35,
+      "store_url": "https://store.playstation.com/en-tr/concept/10000177",
+      "tilda_uid": "366582947812",
+      "sku": "",
+      "external_id": "nUTHfGeNbdTZGHleLr7B",
+      "url": "http://arenapsgm.ru/tproduct/366582947812-sackboy-a-big-adventure-ps4-ps5",
+      "expires_at": "2026-12-27T02:00:00Z",
+      "published_at": "2026-12-26T02:02:47Z",
+      "prices": {
+        "p2": {
+          "7": 200,
+          "14": 300,
+          "21": 400,
+          "28": 500
+        },
+        "p3": {
+          "7": 300,
+          "14": 400,
+          "21": 500,
+          "28": 600
+        }
+      },
+      "prices_p2": {
+        "7": 200,
+        "14": 300,
+        "21": 400,
+        "28": 500
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Сэкбой отправляется в яркое приключение по Миру творчества, чтобы остановить Векса и его Хаосинатор. Впереди рукотворные локации, враги, испытания, секреты и новые способности.\n\nИграйте в одиночку или соберите команду из 2-4 человек: вместе вас ждут особые уровни и задания."
+    }
+  ],
+  "history": [
     {
       "slug": "dishonored-2-ps4-ps5",
       "title": "Dishonored 2 PS4/PS5",
@@ -50,34 +102,31 @@
       "sku": "",
       "external_id": "IuMPHdyezNvdMSTPtdEo",
       "url": "http://arenapsgm.ru/tproduct/599186053002-dishonored-2-ps4-ps5",
-      "expires_at": "2026-12-26T02:00:00Z",
       "published_at": "2026-12-25T02:02:52Z",
       "prices": {
         "p2": {
-          "7": 200,
-          "14": 300,
-          "21": 400,
-          "28": 500
+          "7": 290,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 300,
-          "14": 400,
-          "21": 500,
-          "28": 600
+          "7": 390,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 200,
-        "14": 300,
-        "21": 400,
-        "28": 500
+        "7": 290,
+        "14": 400,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "В Dishonored 2 выберите Корво Аттано или Эмили Колдуин и отправляйтесь в Карнаку - город интриг и тайных убийств.\n\nПроходите миссии скрытно или вступайте в бой, сочетая оружие и магию. Ваши решения влияют на события, а разные пути позволяют пройти игру по-своему."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "prince-of-persia-the-lost-crown-ps4-ps5",
       "title": "Prince of Persia: The Lost Crown PS4/PS5",
@@ -2977,54 +3026,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Каждый мир в игре - как новый шок: от богов до диких зверей, битвы рвутся прямо в твою реальность.  \nС топором Левиафан и клинками Хаоса каждый удар чувствуешь почти физически - как будто сражаешься сам."
-    },
-    {
-      "slug": "rise-of-the-tomb-raider-ps4-ps5",
-      "title": "Rise of the Tomb Raider PS4/PS5",
-      "description": "Лары возвращается - с новыми узами, зомби и экстремальными испытаниями! 🌪️  \nВ «Rise of the Tomb Raider: 20 Year Celebration» - полноценный геймплей на PS4 Pro, а теперь с ещё одним уровнем сложности и режимом «Кошмар Лары».  \n\nТеперь можно играть в VR с «Узами крови», бороться с зомби, сражаться в команде - и даже погрузиться в атмосферу 20-летнего юбилея.  \n\nВ наборе - новый костюм, пистолет, 5 классических обликов Лары и все старые додатки.  \nДля PS5: используйте DUALSHOCK®4 или подключайте PS Camera с адаптером (сайт: playstation.com/camera-adaptor).",
-      "image_url": "https://static.tildacdn.com/stor6563-6265-4937-b065-386131383436/41489433.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/cdn/EP0082/CUSA05716_00/FREE_CONTENTV8MGuA54hzI1wu4ioNVj/TR_01.jpg",
-        "https://image.api.playstation.com/cdn/EP0082/CUSA05716_00/FREE_CONTENTZut2OcFO64HV1bilaSnm/TR_02.jpg",
-        "https://image.api.playstation.com/cdn/EP0082/CUSA05716_00/FREE_CONTENTXKmkIOHdkROfmZFPL2GF/TR_03.jpg",
-        "https://image.api.playstation.com/cdn/EP0082/CUSA05716_00/FREE_CONTENT0wjMsKRvAhKN2V4wFYCc/TR_04.jpg",
-        "https://static.tildacdn.com/stor6563-6265-4937-b065-386131383436/41489433.jpg"
-      ],
-      "release_date": "11/10/2016",
-      "publisher": "CRYSTAL DYNAMICS",
-      "platforms": "PS4",
-      "voice": "Русский, Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.49,
-      "store_url": "https://store.playstation.com/en-tr/concept/221750",
-      "tilda_uid": "430570405282",
-      "sku": "",
-      "external_id": "LXn1RZT2jIhFRk4kdy60",
-      "url": "http://arenapsgm.ru/tproduct/430570405282-rise-of-the-tomb-raider-ps4ps5",
-      "published_at": "2026-11-02T02:02:37Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Лары возвращается - с зомби, узами и кошмаром в VR!  \nНовый уровень сложности, костюм, оружие и классики - всё для настоящего юбилея."
     }
   ]
 }
