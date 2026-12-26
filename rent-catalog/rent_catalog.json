@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-26T02:41:37Z",
-  "generated_at": "2026-12-26T02:43:16Z",
-  "count": 11787,
+  "catalog_id": "2026-12-26T03:44:43Z",
+  "generated_at": "2026-12-26T03:49:29Z",
+  "count": 11789,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -12,39 +12,39 @@
       "platform": "PS5",
       "prices": {
         "p2": {
-          "1": 2898,
-          "7": 2998,
-          "14": 3998,
-          "21": 4998,
-          "28": 5998,
-          "56": 10796
+          "1": 1898,
+          "7": 1998,
+          "14": 2998,
+          "21": 3998,
+          "28": 4998,
+          "56": 8996
         },
         "p3": {
-          "1": 2899,
-          "7": 2999,
-          "14": 3999,
-          "21": 4999,
-          "28": 5999,
-          "56": 10798
+          "1": 1899,
+          "7": 1999,
+          "14": 2999,
+          "21": 3999,
+          "28": 4999,
+          "56": 8998
         }
       },
       "prices_p2": {
-        "1": 2898,
-        "7": 2998,
-        "14": 3998,
-        "21": 4998,
-        "28": 5998,
-        "56": 10796
+        "1": 1898,
+        "7": 1998,
+        "14": 2998,
+        "21": 3998,
+        "28": 4998,
+        "56": 8996
       },
       "prices_p3": {
-        "1": 2899,
-        "7": 2999,
-        "14": 3999,
-        "21": 4999,
-        "28": 5999,
-        "56": 10798
+        "1": 1899,
+        "7": 1999,
+        "14": 2999,
+        "21": 3999,
+        "28": 4999,
+        "56": 8998
       },
-      "price_min": 2898,
+      "price_min": 1898,
       "lang_label": "На русском языке! (субтитры)",
       "genre": "Экшен",
       "categories": [
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-26T02:42:45Z",
+      "catalog_added_at": "2026-12-26T03:46:25Z",
       "rent_days": [
         1,
         7,
@@ -92,7 +92,7 @@
       "platform": "PS5",
       "prices": {
         "p2": {
-          "1": 3198,
+          "1": 3898,
           "7": 3998,
           "14": 4998,
           "21": 5998,
@@ -100,7 +100,7 @@
           "56": 12596
         },
         "p3": {
-          "1": 3199,
+          "1": 3899,
           "7": 3999,
           "14": 4999,
           "21": 5999,
@@ -109,7 +109,7 @@
         }
       },
       "prices_p2": {
-        "1": 3198,
+        "1": 3898,
         "7": 3998,
         "14": 4998,
         "21": 5998,
@@ -117,14 +117,14 @@
         "56": 12596
       },
       "prices_p3": {
-        "1": 3199,
+        "1": 3899,
         "7": 3999,
         "14": 4999,
         "21": 5999,
         "28": 6999,
         "56": 12598
       },
-      "price_min": 3198,
+      "price_min": 3898,
       "lang_label": "",
       "genre": "Экшен",
       "categories": [
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-26T02:42:45Z",
+      "catalog_added_at": "2026-12-26T03:46:25Z",
       "rent_days": [
         1,
         7,
@@ -4290,6 +4290,75 @@
       "catalog_added_at": "2026-12-18T17:13:20Z"
     },
     {
+      "id": "cat-over-here",
+      "slug": "cat-over-here",
+      "sku": "rent-cat-over-here",
+      "title": "Cat Over Here! PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Уникальное, Головоломка, Казуальная",
+      "categories": [],
+      "publisher": "Dinomore Games Yazilim Oyun Teknolojileri Limited Sirketi",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 4.25,
+      "release_date": "25.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0811/694436f6f53e3668776b38cc3ddeebc84cefa588ed9d0a65.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0701/7190181d299a0bc98dc00326b4b377e39a932fe4ce87fb8e.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0701/e4bb5a46219db3fa827cc3c797625c363d57d6d89e880e0d.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0701/48f6b3642452fdeb7b4247bdb3273dded1a177bf12e1d30f.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0701/5415372176ce6e08566a97556b6b9fe6771b21cce6dc724f.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0701/1a9ef03b905af5ed26f61241e344380f947285a2b9c885b2.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0701/124e02f63c80f2b519261eb6a696d45638c71f512c260c2b.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0701/076d9103ab1ec0e02453d586e80eac7e84a5095fefd09e08.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0701/4f5c40e8afc801f50451ff12396fef673ad704fc718bbc9d.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020280",
+      "description": "Cat Over Here! - игра для PS5 с пушистым настроением и простым, запоминающимся названием.\n\nИдеальный вариант для тех, кто любит котиков и лёгкие игровые приключения.",
+      "seo_title": "Cat Over Here! PS5 аренда игры",
+      "seo_descr": "Аренда Cat Over Here! PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-26T03:49:18Z"
+    },
+    {
       "id": "room-for-homicide",
       "slug": "room-for-homicide",
       "sku": "rent-room-for-homicide",
@@ -6054,6 +6123,73 @@
       "seo_descr": "Аренда Village Merchant PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-19T11:45:18Z"
+    },
+    {
+      "id": "super-trix-s-adventures-heart-of-the-forest",
+      "slug": "super-trix-s-adventures-heart-of-the-forest",
+      "sku": "rent-super-trix-s-adventures-heart-of-the-forest",
+      "title": "Super Trix's Adventures: Heart of the Forest PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "Kanuni games oyun YAZILIM VE Pazarlama Ticaret limited Sirketi",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2420/d32674046d60722cfb28d87db60d099feb0d5c638fa9b05c.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2420/f59b956ad8fa9c4212b61512b478929699664698f62fea87.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2420/f052ebbc3ef662b43ca3aba28037b717c7c231d38e05a066.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2420/94690a66533586cd066dd9f2176e6dea24975ce2ca527a56.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2420/38142bafe131236af7c5a1c8c802c24b3540d2a8145a0f7c.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2420/9fe1421f800951e3e23ca7169a37f40ba54f944931770c29.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2420/2fc7c5c8f783ddd0ae4bbc7c5e160dbe377d0abb1c75557f.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021771",
+      "description": "Super Trix's Adventures: Heart of the Forest - яркое приключение в самом сердце таинственного леса.\n\nПогрузитесь в атмосферу волшебного путешествия вместе с Super Trix и раскройте секреты дикой природы.",
+      "seo_title": "Super Trix's Adventures: Heart of the Forest PS5 аренда игры",
+      "seo_descr": "Аренда Super Trix's Adventures: Heart of the Forest PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-26T03:49:18Z"
     },
     {
       "id": "race-condition",
