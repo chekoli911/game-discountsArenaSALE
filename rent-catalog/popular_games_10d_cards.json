@@ -1,23 +1,13 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-25",
-  "updated_at": "2026-12-25T21:14:29.743054+03:00",
+  "built_date_msk": "2026-12-26",
+  "updated_at": "2026-12-26T03:00:13.351642+03:00",
   "days": 10,
   "count": 8,
   "items": [
     {
       "rank": 1,
-      "pct": 15,
-      "title": "Phantom Blade Zero PS5",
-      "title_src": "Phantom Blade Zero PS5",
-      "slug": "phantom-blade-zero",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/8ea15bce1b7336894aa364867c03a3ea32ecd2f1455a4333.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
-      "rank": 2,
       "pct": 15,
       "title": "REANIMAL PS5",
       "title_src": "REANIMAL PS5",
@@ -27,12 +17,22 @@
       "price_day": 279
     },
     {
-      "rank": 4,
+      "rank": 3,
       "pct": 10,
       "title": "CONTROL Resonant PS5",
       "title_src": "CONTROL Resonant PS5",
       "slug": "control-resonant",
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 4,
+      "pct": 10,
+      "title": "Phantom Blade Zero PS5",
+      "title_src": "Phantom Blade Zero PS5",
+      "slug": "phantom-blade-zero",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/8ea15bce1b7336894aa364867c03a3ea32ecd2f1455a4333.png",
       "price_min": 392,
       "price_day": 392
     },
@@ -67,7 +67,17 @@
       "price_day": 279
     },
     {
-      "rank": 9,
+      "rank": 8,
+      "pct": 10,
+      "title": "UFC 5 PS5",
+      "title_src": "UFC 5 PS5",
+      "slug": "ufc-5",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0421/418704276d35ce02e8cb532c6ca3826cf866ad2ec66c0b17.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 10,
       "pct": 5,
       "title": "Cyberpunk 2077 PS4/PS5",
       "title_src": "Cyberpunk 2077 PS4/PS5",
@@ -75,16 +85,6 @@
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/1517/UyPJCxbE3EoeLtUxjoFBnsD4.png",
       "price_min": 280,
       "price_day": 280
-    },
-    {
-      "rank": 10,
-      "pct": 5,
-      "title": "PlateUp! PS4/PS5",
-      "title_src": "PlateUp! PS4/PS5",
-      "slug": "plateup",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202312/1503/5e741eb41252699cefd7fef206925f119715edd0213e1b00.png",
-      "price_min": 286,
-      "price_day": 286
     }
   ]
 }
