@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-26T22:48:25Z",
-  "generated_at": "2026-12-26T22:59:34Z",
-  "count": 11789,
+  "catalog_id": "2026-12-26T23:09:38Z",
+  "generated_at": "2026-12-26T23:10:54Z",
+  "count": 11795,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-26T22:48:58Z",
+      "catalog_added_at": "2026-12-26T23:10:09Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-26T22:48:58Z",
+      "catalog_added_at": "2026-12-26T23:10:09Z",
       "rent_days": [
         1,
         7,
@@ -4629,6 +4629,74 @@
       "catalog_added_at": "2026-12-25T18:47:08Z"
     },
     {
+      "id": "w4ifu-station",
+      "slug": "w4ifu-station",
+      "sku": "rent-w4ifu-station",
+      "title": "W4IFU Station PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Казуальная, Приключение",
+      "categories": [],
+      "publisher": "Somequest Sp. z o. o.",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 3.53,
+      "release_date": "23.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0612/0fb2c193b9bfcd5a9c3405e676c064d3d65abccfcc0d774a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0617/79d581dc2792114213b0b13c433811b4575fdb4d69b2a8a9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0617/ec85243433e6baddb1bdc27507bdd97fcdce7c55cef44e08.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0617/7ae42537117c51c75d3381bd5d1981b8319cc22cf4c721fc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0617/b9d4b512fbf61680fea73cc0368b7a2a9a160bb976b8e390.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0617/20f567ea83572a1596683052c3ed593332cf02b34047ffd4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0617/b64068b38c334c83d743f6c930ff21c44d488f506940f4de.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0617/f6d753f5a5a9e59254e80b7936af630ef479c9435c6cc450.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10018071",
+      "description": "W4IFU Station - необычное приключение на PlayStation, где встречаются игры и симпатичные персонажи.\n\nЗагляните на станцию и узнайте, какие сюрпризы она приготовила!",
+      "seo_title": "W4IFU Station PS4/PS5 аренда игры",
+      "seo_descr": "Аренда W4IFU Station PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-26T23:09:11Z"
+    },
+    {
       "id": "gravity-trialed",
       "slug": "gravity-trialed",
       "sku": "rent-gravity-trialed",
@@ -5038,6 +5106,75 @@
       "seo_descr": "Аренда Arcade Archives 2 GAIAPOLIS PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-25T18:47:08Z"
+    },
+    {
+      "id": "thunder-spikes-volleyball",
+      "slug": "thunder-spikes-volleyball",
+      "sku": "rent-thunder-spikes-volleyball",
+      "title": "Thunder Spikes Volleyball PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Спорт",
+      "categories": [],
+      "publisher": "Thunder Bros Srl",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 4.89,
+      "release_date": "22.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1714/52756cba11d2490d2410b3cddad0ae4a3babe7b40d09b3ef.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0920/2a39bc05d3c30f741382f1bb5f784e99e475de036263d477.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0920/7adfde311dbbfaaf7d5c09e4f211aa3b4d90da66ee4e3066.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0920/f4bd73fa6b74e09f80ec8aff39ae2e4e9e58e9d048e19638.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0920/e93923242d9220a864581d8df6de1dd7a549256fbe9b9a3a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0920/99cd484a9ab8cfc399cb6ab203d3635d4359a5967bb3babe.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0920/e31ad3db3c4911886d08943d0f3ea3a3efe1ea9cc8734dee.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0920/c9a09681b4e79eccac1692d7ec3c541f8e9dbff34649d728.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0920/0dae0541976424b2d24d0962bc8b69fd09c4ffb9f37d4cbc.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020941",
+      "description": "Thunder Spikes Volleyball - динамичный волейбол, где важны реакция, точность и командная игра.\n\nВыходи на площадку, ловко принимай подачи и пробивайся к победе в напряжённых матчах.",
+      "seo_title": "Thunder Spikes Volleyball PS5 аренда игры",
+      "seo_descr": "Аренда Thunder Spikes Volleyball PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-26T23:08:58Z"
     },
     {
       "id": "merge-match-march",
@@ -6056,6 +6193,75 @@
       "catalog_added_at": "2026-12-19T11:45:18Z"
     },
     {
+      "id": "walter-walnut",
+      "slug": "walter-walnut",
+      "sku": "rent-walter-walnut",
+      "title": "Walter Walnut PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Казуальная, Приключение, Экшен",
+      "categories": [],
+      "publisher": "Q&A Sp. z o.o.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 4.5,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/e503099160fc9d03ed2a290c934f149be2bba105ac301673.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/7dedd8528a564174dd95064a68e40c8f09c7f796cb684345.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/01bd7b1bfe8796f8f6b4033f5967cf59f91c8226e2e0eb9a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/b4fa53653f68f48601b4f38bdd235ba4a3379aafa1cfdf2e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/97265cdd1115236ee061061f56709077932bc060e1f08b28.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/e5d31ffe1fac45da1f64311f16a225004cac64b862498116.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/c59d92e52cd70a5346b485c5af5b00da15ae959fa5fe8e58.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/483ad85607013f81dc19fe23ddae6925c1a6a2b6b2514990.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0819/6d01839dc9de34682e2d2d0675c5b91da24324c233b294e5.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021555",
+      "description": "Walter Walnut - приключение на PS5, где даже обычный орех может стать началом большой истории.\n\nОтправляйся навстречу неожиданным открытиям и узнай, что ждёт Уолтера впереди.",
+      "seo_title": "Walter Walnut PS5 аренда игры",
+      "seo_descr": "Аренда Walter Walnut PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-26T23:09:32Z"
+    },
+    {
       "id": "village-merchant",
       "slug": "village-merchant",
       "sku": "rent-village-merchant",
@@ -6123,6 +6329,144 @@
       "seo_descr": "Аренда Village Merchant PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-19T11:45:18Z"
+    },
+    {
+      "id": "too-many-gulls",
+      "slug": "too-many-gulls",
+      "sku": "rent-too-many-gulls",
+      "title": "Too Many Gulls PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Стратегия",
+      "categories": [],
+      "publisher": "Pigeon Games S.L.",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/2c246536a02f8a13487789ab3a0f52178442774c0b3989a4.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/a6cb3a96789a052c600f8bee0fa1a377cbbfb1a50935d29d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/93f88ec491d067ce889accb9aefb174ea3c65e418db50e93.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/a7dc3652e62b956c0869ca8f8db7497151aa08a79c207a30.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/62f32f7480cba9f6df62df330a720025bf1ddb9f3fce9b49.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/488483de072776ff6fc669ecb3678a920b14368754676718.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/4d0032b829d87e99423e7f734920b2dc092990dc6a31cf91.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/a1173e5b6a71d08d6f0e1f51df9b4930dc61d623faf53e7b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0108/bff83347c213b1a93fa48b8b7421e87c0f077fe4fe25dd60.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021795",
+      "description": "Too Many Gulls - забавное приключение на PS5, где чаек явно больше, чем хотелось бы!\n\nГотовьтесь к шумной встрече с пернатыми и весёлому хаосу на экране.",
+      "seo_title": "Too Many Gulls PS5 аренда игры",
+      "seo_descr": "Аренда Too Many Gulls PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-26T23:09:04Z"
+    },
+    {
+      "id": "the-preservation-district",
+      "slug": "the-preservation-district",
+      "sku": "rent-the-preservation-district",
+      "title": "The Preservation District PS4/PS5",
+      "platform": "PS4 и PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "Orca Games Pty Ltd",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1004/08ce215fa76902319b95398d2a9ac57608fc035465ce46f6.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1005/3a34d8f5d1414dc76211e6ab2d5a122096ffdd78986fe52a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1005/e8aabe0a26598e73fc8a0334582d313356e94475a70ddacf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1005/97f3a7ed85809ae3f52d2a7110b44cf208a38772f5d65063.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1005/d381b0af1a3acd2f6dfffafb29ae00611d94a9cb5e2aa478.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1005/19248b5fde701a501444c4fefa24e10696602656b941090a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1005/85265150f1ce0a809d507dea16e8596ed0c25b2372648f54.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1005/829faf1816343289422300ba257f425f033d3f8ed223c168.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1005/ebe777e0a9166d0434b9bf8c857bfe44c0850b527c264cd7.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021080",
+      "description": "The Preservation District - игра для PS4 и PS5, которая приглашает исследовать необычный район и раскрывать его тайны.\n\nПогрузитесь в атмосферу загадочного места и узнайте, что скрывается за его стенами.",
+      "seo_title": "The Preservation District PS4/PS5 аренда игры",
+      "seo_descr": "Аренда The Preservation District PS4/PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-26T23:08:52Z"
     },
     {
       "id": "super-trix-s-adventures-heart-of-the-forest",
@@ -7624,6 +7968,73 @@
       "seo_descr": "Аренда A Game About Cleaning A Lake PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-18T17:05:17Z"
+    },
+    {
+      "id": "the-mystery-of-atlantis",
+      "slug": "the-mystery-of-atlantis",
+      "sku": "rent-the-mystery-of-atlantis",
+      "title": "The Mystery of Atlantis PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен, Приключение",
+      "categories": [],
+      "publisher": "SUNSOFT",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "16.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1809/13cdac0742886b8a7f760dc53f272deb84085e525e78f0a4.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1809/f82a4e1658572c4e7fa9b2150be8b67c3531d60352c788ce.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1809/69a744ed29cc4352d020dde2e69ec3f0a1ccea39477ebbcf.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1809/2b12c3bf8ea6421a7987afd1168f8bff7e0feac04bc018c9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1809/026f0d894b0600025e6fb657086a5e67feffaed2e85f946f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1809/6ac41295927f8543fba55eb43b1b981753681ef499ad20fb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/1809/8a424c2f41388bba7851f15f147282c0f02319bec49cabcd.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020449",
+      "description": "Отправьтесь на поиски затерянной Атлантиды в The Mystery of Atlantis. Вас ждёт загадочное приключение, полное древних тайн.\n\nРаскройте секреты легендарного мира и узнайте, что скрывает его прошлое.",
+      "seo_title": "The Mystery of Atlantis PS5 аренда игры",
+      "seo_descr": "Аренда The Mystery of Atlantis PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-26T23:08:45Z"
     },
     {
       "id": "super-arabian",
