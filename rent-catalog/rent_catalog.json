@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-27T16:22:40Z",
-  "generated_at": "2026-12-27T16:23:57Z",
-  "count": 11796,
+  "catalog_id": "2026-12-27T16:48:08Z",
+  "generated_at": "2026-12-27T17:04:10Z",
+  "count": 11797,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-27T16:23:29Z",
+      "catalog_added_at": "2026-12-27T16:48:42Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-27T16:23:29Z",
+      "catalog_added_at": "2026-12-27T16:48:42Z",
       "rent_days": [
         1,
         7,
@@ -6258,6 +6258,75 @@
       "seo_descr": "Аренда Gas N Cars PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-19T11:45:18Z"
+    },
+    {
+      "id": "whispers-of-brokenwood",
+      "slug": "whispers-of-brokenwood",
+      "sku": "rent-whispers-of-brokenwood",
+      "title": "Whispers of Brokenwood PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение, Экшен, Приключение",
+      "categories": [],
+      "publisher": "Wild Sphere S.L.",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 3.67,
+      "release_date": "18.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1821/e9a51aa991feecd4c34b0f956f6a9917ab65bff89f495fc2.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1821/22e1e81e44c29f7fa4cc3c0dca475a846dbe1f94c278a441.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1821/02f33d0964382233368520e0533f52b9a0a54ec3bcd3b767.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1821/d2e34df3efb2d965bebbf2013ed0c8852d219652135b55a4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1821/5430871ab46f1240ca2c0706f9db9961f765d1673887c04a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1821/70502aa6acaed25a8519bedbe333cac4c5e111dd8847772f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1821/f4bb43f055e38f55dd8553e70ae908aebd961cbb28645a45.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1821/3f80841176d2c111278ea4281eea099e51bacb8630b8ce0f.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1821/01861c6033d2fa3f7ddf382bbcfa5d19890b6fc12cbd4ed7.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021960",
+      "description": "Whispers of Brokenwood - загадочная история, которая ждёт своего исследователя на PS5.\n\nПогрузитесь в атмосферу тайн и откройте для себя мир Brokenwood.",
+      "seo_title": "Whispers of Brokenwood PS5 аренда игры",
+      "seo_descr": "Аренда Whispers of Brokenwood PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-27T17:03:09Z"
     },
     {
       "id": "walter-walnut",
