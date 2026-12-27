@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-27T09:53:36Z",
-  "generated_at": "2026-12-27T09:54:54Z",
-  "count": 11795,
+  "catalog_id": "2026-12-27T10:48:04Z",
+  "generated_at": "2026-12-27T10:49:46Z",
+  "count": 11796,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-27T09:54:25Z",
+      "catalog_added_at": "2026-12-27T10:48:42Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-27T09:54:25Z",
+      "catalog_added_at": "2026-12-27T10:48:42Z",
       "rent_days": [
         1,
         7,
@@ -4288,6 +4288,66 @@
       "seo_descr": "Аренда 13Z: The Zodiac Trials Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-18T17:13:20Z"
+    },
+    {
+      "id": "napoleon-maiden-moon-night-and-dreaming-rondo",
+      "slug": "napoleon-maiden-moon-night-and-dreaming-rondo",
+      "sku": "rent-napoleon-maiden-moon-night-and-dreaming-rondo",
+      "title": "Napoleon Maiden ~Moon, Night and Dreaming Rondo~ PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "Moesoft Limited",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "26.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0815/311bd5daf094c61d0181e317d17b5d72ed4789b60c4581fc.png",
+      "screenshots": [],
+      "store_url": "https://store.playstation.com/en-tr/concept/10007251",
+      "description": "Окунитесь в Napoleon Maiden ~Moon, Night and Dreaming Rondo~ на PS5. История, где Наполеон встречает новый поворот судьбы.\n\nНочь, мечты и неожиданные приключения ждут вас. Готовы узнать, куда приведёт этот роман?",
+      "seo_title": "Napoleon Maiden ~Moon, Night and Dreaming Rondo~ PS5 аренда игры",
+      "seo_descr": "Аренда Napoleon Maiden ~Moon, Night and Dreaming Rondo~ PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-27T10:47:56Z"
     },
     {
       "id": "cat-over-here",
