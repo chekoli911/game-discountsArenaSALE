@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T12:38:33+03:00",
-  "updated_at_msk": "27.12.2026 12:38",
+  "updated_at": "2026-12-27T13:39:03+03:00",
+  "updated_at_msk": "27.12.2026 13:39",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 4030,
+  "total": 4031,
   "unique_games": 1286,
   "in_demand": 298,
   "one_off": 783,
@@ -5815,7 +5815,7 @@
       "title": "EA sports FC 27 Ultimate Edition PS4 & PS5",
       "item_id": "8276915748",
       "url": "https://avito.ru/1/igry_pristavki_i_programmy/ea_sports_fc_27_ultimate_edition_ps4_ps5_8276915748",
-      "count": 45,
+      "count": 46,
       "demand": "high",
       "avg_price": 257,
       "min_price": 257,
@@ -6053,7 +6053,7 @@
         44,
         45,
         45,
-        45
+        46
       ],
       "hourly": [
         0,
@@ -6265,7 +6265,7 @@
         0,
         1,
         0,
-        0
+        1
       ],
       "price_series": [
         null,
@@ -6480,7 +6480,7 @@
         257
       ],
       "first_at": "2026-08-28T10:12:25+03:00",
-      "last_at": "2026-12-25T21:21:49+03:00"
+      "last_at": "2026-12-27T13:09:20+03:00"
     },
     {
       "id": "fifa-22-ultimate-edition-ps4-ps5",
@@ -842208,6 +842208,12 @@
   ],
   "recent": [
     {
+      "title": "EA sports FC 27 Ultimate Edition PS4 & PS5",
+      "price": 257,
+      "price_string": "257 ₽",
+      "at": "2026-12-27T13:09:20+03:00"
+    },
+    {
       "title": "EA sports MVP Bundle (College Football 27 Deluxe Edition & Madden NFL 27 Deluxe Edition) PS5",
       "price": 257,
       "price_string": "257 ₽",
@@ -842440,12 +842446,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-21T21:41:47+03:00"
-    },
-    {
-      "title": "Zero Caliber 2 Remastered PS5",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-21T14:10:11+03:00"
     }
   ]
 }
