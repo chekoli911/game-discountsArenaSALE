@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-28T04:41:27Z",
-  "generated_at": "2026-12-28T04:43:00Z",
-  "count": 11797,
+  "catalog_id": "2026-12-28T04:58:33Z",
+  "generated_at": "2026-12-28T04:59:49Z",
+  "count": 11799,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-28T04:42:32Z",
+      "catalog_added_at": "2026-12-28T04:59:19Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-28T04:42:32Z",
+      "catalog_added_at": "2026-12-28T04:59:19Z",
       "rent_days": [
         1,
         7,
@@ -4288,6 +4288,139 @@
       "seo_descr": "Аренда 13Z: The Zodiac Trials Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-18T17:13:20Z"
+    },
+    {
+      "id": "beltbound",
+      "slug": "beltbound",
+      "sku": "rent-beltbound",
+      "title": "Beltbound PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Головоломка",
+      "categories": [],
+      "publisher": "SOUZA E COSTA DESENVOLVIMENTO DE SISTEMAS LTDA",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 4.0,
+      "release_date": "28.12.2026",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0922/62d29302a508ac510a90efdac22c232b9c2a062e81b40122.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1122/20e498ce104b51da00b8cbd1c7a8be81d5a57bf7af843f05.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1122/40b325256b951a2c153331820c688d7c69b202bc9f5e2412.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1122/0b715ee8cdf01eabfd84a5bdc434ac36c9c5fe34fda26ae4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1122/cf9a36768b8221a2b617fb40011b64a9fc43c89e9d530f25.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/1122/a51fd164eaefb978f2fc114d58925c9851ba56614d3eea25.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021991",
+      "description": "Beltbound - приключение для PS5, которое зовёт отправиться в путь и узнать, что скрывается за горизонтом.\n\nПриготовься к новому игровому миру и собственным открытиям.",
+      "seo_title": "Beltbound PS5 аренда игры",
+      "seo_descr": "Аренда Beltbound PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-28T04:48:11Z"
+    },
+    {
+      "id": "td-survivors-donut-defense",
+      "slug": "td-survivors-donut-defense",
+      "sku": "rent-td-survivors-donut-defense",
+      "title": "TD Survivors: Donut Defense PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Стратегия",
+      "categories": [],
+      "publisher": "Paper Plane Studio LLC",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "27.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0100/81057ee25a05ef777881c7c3db03a1af32b15f833c3fb900.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0100/02067eeec4af23036d194b10701a0d00d9333bc859ba1f92.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0100/0ed8a5d29344d80db8917260d2c4986c2281736bf74f551a.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0100/3b167bc7c8a7f3999149a5d904631331a0d944af42f34a70.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0100/c4276b270c260b70e1a740c90a0915ff466a70ab2e68900b.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0100/35c3d444e215fc3ee70ee268ef93b1ee387493711bf58b93.jpeg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0100/0583c0d0b9bc0df99ad8ed870a481b0d68a2a62608d88680.jpeg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021718",
+      "description": "В TD Survivors: Donut Defense вас ждёт необычная битва за пончики!\n\nСтройте оборону, отбивайтесь от волн врагов и не дайте им добраться до сладкого запаса.",
+      "seo_title": "TD Survivors: Donut Defense PS5 аренда игры",
+      "seo_descr": "Аренда TD Survivors: Donut Defense PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-28T04:48:17Z"
     },
     {
       "id": "napoleon-maiden-moon-night-and-dreaming-rondo",
