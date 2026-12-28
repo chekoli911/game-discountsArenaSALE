@@ -1,24 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-27",
-  "updated_at": "2026-12-27T03:00:49.427086+03:00",
+  "built_date_msk": "2026-12-28",
+  "updated_at": "2026-12-28T03:00:31.005115+03:00",
   "days": 10,
-  "count": 9,
+  "count": 8,
   "items": [
     {
       "rank": 1,
-      "pct": 11,
-      "title": "007 First Light PS5",
-      "title_src": "007 First Light PS5",
-      "slug": "007-first-light",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0215/f98041a10ccc22d45fc2f6eded09eec50abd106d01547a5d.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
-      "rank": 2,
-      "pct": 13,
+      "pct": 10,
       "title": "UFC 6 PS5",
       "title_src": "UFC 6 PS5",
       "slug": "ufc-6",
@@ -28,17 +18,7 @@
     },
     {
       "rank": 3,
-      "pct": 13,
-      "title": "REANIMAL PS5",
-      "title_src": "REANIMAL PS5",
-      "slug": "reanimal",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2010/3574955c64a46d1405b273ce98314c3e29b699be4ad12812.png",
-      "price_min": 279,
-      "price_day": 279
-    },
-    {
-      "rank": 5,
-      "pct": 9,
+      "pct": 10,
       "title": "It Takes Two PS4 & PS4/PS5",
       "title_src": "It Takes Two PS4 & PS4/PS5",
       "slug": "it-takes-two-ps4-ps5",
@@ -47,8 +27,18 @@
       "price_day": 697
     },
     {
-      "rank": 6,
-      "pct": 9,
+      "rank": 4,
+      "pct": 10,
+      "title": "Baldur's Gate 3 PS5",
+      "title_src": "Baldurs Gate 3 PS5",
+      "slug": "baldur-s-gate-3",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/ba706e54d68d10a0eb6ab7c36cdad9178c58b7fb7bb03d28.png",
+      "price_min": 519,
+      "price_day": 519
+    },
+    {
+      "rank": 5,
+      "pct": 10,
       "title": "CONTROL Resonant PS5",
       "title_src": "CONTROL Resonant PS5",
       "slug": "control-resonant",
@@ -57,8 +47,8 @@
       "price_day": 392
     },
     {
-      "rank": 7,
-      "pct": 9,
+      "rank": 6,
+      "pct": 10,
       "title": "Phantom Blade Zero PS5",
       "title_src": "Phantom Blade Zero PS5",
       "slug": "phantom-blade-zero",
@@ -67,8 +57,8 @@
       "price_day": 392
     },
     {
-      "rank": 8,
-      "pct": 9,
+      "rank": 7,
+      "pct": 10,
       "title": "Hela: of Mice & Magic PS5",
       "title_src": "Hela: of Mice & Magic PS5",
       "slug": "hela-of-mice-magic",
@@ -77,24 +67,24 @@
       "price_day": 497
     },
     {
-      "rank": 9,
-      "pct": 9,
-      "title": "REANIMAL: The Prisoner PS5",
-      "title_src": "REANIMAL: The Prisoner PS5",
-      "slug": "reanimal-the-prisoner",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1609/0185a2283b294c0d3252a8477023c6ee4c2389274cc25f6e.png",
-      "price_min": 279,
-      "price_day": 279
+      "rank": 8,
+      "pct": 10,
+      "title": "007 First Light PS5",
+      "title_src": "007 First Light PS5",
+      "slug": "007-first-light",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0215/f98041a10ccc22d45fc2f6eded09eec50abd106d01547a5d.png",
+      "price_min": 392,
+      "price_day": 392
     },
     {
       "rank": 10,
-      "pct": 9,
-      "title": "UFC 5 PS5",
-      "title_src": "UFC 5 PS5",
-      "slug": "ufc-5",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0421/418704276d35ce02e8cb532c6ca3826cf866ad2ec66c0b17.png",
-      "price_min": 392,
-      "price_day": 392
+      "pct": 10,
+      "title": "REANIMAL PS5",
+      "title_src": "REANIMAL PS5",
+      "slug": "reanimal",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2010/3574955c64a46d1405b273ce98314c3e29b699be4ad12812.png",
+      "price_min": 279,
+      "price_day": 279
     }
   ]
 }
