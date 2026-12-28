@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T02:03:07Z",
-  "server_time_utc": "2026-12-27T02:03:07Z",
+  "updated_at": "2026-12-28T02:02:53Z",
+  "server_time_utc": "2026-12-28T02:02:53Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-28T02:00:00Z",
-  "expires_at": "2026-12-28T02:00:00Z",
+  "next_rotation_at": "2026-12-29T02:00:00Z",
+  "expires_at": "2026-12-29T02:00:00Z",
   "prices_p2": {
     "7": 200,
     "14": 300,
@@ -21,10 +21,61 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-28T02:00:00Z"
+    "next_rotation_at": "2026-12-29T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "thief-master-thief-edition-ps4-ps5",
+      "title": "Thief: Master Thief Edition PS4/PS5",
+      "description": "Гарретт - мастер-вор, а город полон тайн и ценных трофеев. Пробирайтесь по тёмным улицам, взламывайте охраняемые особняки и оставайтесь незамеченным.\n\nВыбирайте свой стиль прохождения: действуйте скрытно, отвлекайте врагов или находите собственный путь к цели. Атмосферные локации, звук и поведение противников помогают с головой погрузиться в мир Thief.",
+      "image_url": "https://static.tildacdn.com/stor3766-3963-4565-b836-316435393834/80435208.jpg",
+      "screenshots": [
+        "https://static.tildacdn.com/stor3766-3963-4565-b836-316435393834/80435208.jpg",
+        "https://static.tildacdn.com/stor3430-6634-4666-a362-386533396137/f123b9aa362c3c66dd2a20dd7a48fcdc.jpg",
+        "https://static.tildacdn.com/stor3565-6462-4965-b665-313730626339/be313ecd3dd1e7718321dd411ac8c1cc.jpg",
+        "https://static.tildacdn.com/stor3732-3236-4131-b161-313738303231/d17fafb9594a0af1c901655420926f83.jpg",
+        "https://static.tildacdn.com/stor3734-3966-4738-b630-363233666161/b8221da516386bcbbe42607312ec675a.jpg"
+      ],
+      "release_date": "",
+      "publisher": "",
+      "platforms": "",
+      "voice": "",
+      "text_translation": "",
+      "rating": null,
+      "store_url": "",
+      "tilda_uid": "415649071742",
+      "sku": "",
+      "external_id": "fFTCgfREF7FYGp9cPTYH",
+      "url": "https://arenapsgm.ru/tproduct/415649071742-thief-master-thief-edition-ps4-ps5",
+      "expires_at": "2026-12-29T02:00:00Z",
+      "published_at": "2026-12-28T02:02:53Z",
+      "prices": {
+        "p2": {
+          "7": 200,
+          "14": 300,
+          "21": 400,
+          "28": 500
+        },
+        "p3": {
+          "7": 300,
+          "14": 400,
+          "21": 500,
+          "28": 600
+        }
+      },
+      "prices_p2": {
+        "7": 200,
+        "14": 300,
+        "21": 400,
+        "28": 500
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "Гарретт - мастер-вор, которому предстоит обчищать особняки и пробираться по тёмным улицам, оставаясь незамеченным.\n\nВ Thief можно действовать скрытно, отвлекать врагов или искать свой путь. Атмосферу поддерживают детализированные локации, звук и поведение противников."
+    }
+  ],
+  "history": [
     {
       "slug": "the-chant-ps5",
       "title": "The Chant PS5",
@@ -48,34 +99,31 @@
       "sku": "",
       "external_id": "Brvyzgn9jH8cYltIUVTX",
       "url": "http://arenapsgm.ru/gamescatalog/tproduct/679099979522-the-chant-ps5",
-      "expires_at": "2026-12-28T02:00:00Z",
       "published_at": "2026-12-27T02:03:07Z",
       "prices": {
         "p2": {
-          "7": 200,
-          "14": 300,
-          "21": 400,
-          "28": 500
+          "7": 290,
+          "14": 535,
+          "21": 594,
+          "28": 725
         },
         "p3": {
-          "7": 300,
-          "14": 400,
-          "21": 500,
-          "28": 600
+          "7": 390,
+          "14": 635,
+          "21": 694,
+          "28": 825
         }
       },
       "prices_p2": {
-        "7": 200,
-        "14": 300,
-        "21": 400,
-        "28": 500
+        "7": 290,
+        "14": 535,
+        "21": 594,
+        "28": 725
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "Семинар по духовному росту на острове оборачивается кошмаром: ритуал открывает врата в Мрак - измерение, питающееся негативной энергией.\n\nВ The Chant предстоит раскрыть тайну исчезнувшей коммуны, сразиться с жуткими созданиями и остановить ритуал, пока Мрак не поглотил остров."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "sackboy-a-big-adventure-ps4-ps5",
       "title": "Sackboy: A Big Adventure PS4/PS5",
@@ -2975,55 +3023,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "В Battlefield Hardline ты либо с законом, либо с криминалом - выбор делает тебя виноватым или героем.  \n\nБои, переговоры, драма - всё как в реальной телепередаче. Каждый шаг меняет ход сюжета."
-    },
-    {
-      "slug": "evil-inside-ps4-ps5",
-      "title": "Evil Inside PS4/PS5",
-      "description": "Потерял родителей, а теперь - ты один с братом в тёмном доме.  \nМарк пытается связаться с матерью через доску духов… но вместо ответа - только мрачные шорохи, мерцание лампочек и что-то не так в воздухе.  \n\nДом кажется обычным, а на деле - крепко обернулся вокруг тебя.  \nКаждый шаг - как угадывание: кто был папа? Зачем он это сделал? И почему теперь он в тюрьме?  \n\nТы должен собрать разбитые части доски, проникнуть в дом до конца и найти Розу - единственную, кто знает правду.  \nПотому что только она могла видеть то, что происходит… а ты уже начал слышать ту мелодию.  \n\nСядь на диван - и вдруг всё становится слишком реальным.  \nТы не один. Но никто тебе не верит. А может быть… они просто ждут, пока ты включишь свет.",
-      "image_url": "https://static.tildacdn.com/stor6138-3261-4237-a536-353135363331/40148544.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202103/0312/PxjUPcnyl5tvJziTDn49gszF.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202103/0312/EK6fVk1hneVVaZlqd1PpGSrJ.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202103/0312/ZNFKK9ojrQlkzeDFnoUY7mpp.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202103/0312/eOW0PvGfjpwwmVRzrcGaNd9k.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202103/0312/CbHBkb6aKIEflZmcuU4qML4j.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202103/0312/0flFYlFm96JLDqMgF5cfT0Iu.jpg"
-      ],
-      "release_date": "25/3/2021",
-      "publisher": "JANDUSOFT S.L.",
-      "platforms": "PS5",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 3.26,
-      "store_url": "https://store.playstation.com/en-tr/concept/10002054",
-      "tilda_uid": "744126918102",
-      "sku": "",
-      "external_id": "eIuBSlRdzkx211V9SoGT",
-      "url": "http://arenapsgm.ru/tproduct/744126918102-evil-inside-ps4ps5",
-      "published_at": "2026-11-05T02:02:35Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Потерял родителей - теперь ты один с братом в тёмном доме.  \n\nМарк ищет мать через доску духов, но слышит только шорохи и мерцание лампочек. Дом не обычный - он наблюдает. Ты должен найти Розу - единственную, кто видел правду. Всё начинается с дивана. Свет включится сам - если ты его включишь."
     }
   ]
 }
