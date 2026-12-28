@@ -2,13 +2,13 @@
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
   "built_date_msk": "2026-12-28",
-  "updated_at": "2026-12-28T03:00:31.005115+03:00",
+  "updated_at": "2026-12-28T06:02:25.878069+03:00",
   "days": 10,
   "count": 8,
   "items": [
     {
       "rank": 1,
-      "pct": 10,
+      "pct": 14,
       "title": "UFC 6 PS5",
       "title_src": "UFC 6 PS5",
       "slug": "ufc-6",
@@ -17,58 +17,8 @@
       "price_day": 392
     },
     {
-      "rank": 3,
-      "pct": 10,
-      "title": "It Takes Two PS4 & PS4/PS5",
-      "title_src": "It Takes Two PS4 & PS4/PS5",
-      "slug": "it-takes-two-ps4-ps5",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/0Xqi1LgRoEtJ5zlFprpd54Vu.png",
-      "price_min": 697,
-      "price_day": 697
-    },
-    {
-      "rank": 4,
-      "pct": 10,
-      "title": "Baldur's Gate 3 PS5",
-      "title_src": "Baldurs Gate 3 PS5",
-      "slug": "baldur-s-gate-3",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/ba706e54d68d10a0eb6ab7c36cdad9178c58b7fb7bb03d28.png",
-      "price_min": 519,
-      "price_day": 519
-    },
-    {
-      "rank": 5,
-      "pct": 10,
-      "title": "CONTROL Resonant PS5",
-      "title_src": "CONTROL Resonant PS5",
-      "slug": "control-resonant",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
-      "rank": 6,
-      "pct": 10,
-      "title": "Phantom Blade Zero PS5",
-      "title_src": "Phantom Blade Zero PS5",
-      "slug": "phantom-blade-zero",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/8ea15bce1b7336894aa364867c03a3ea32ecd2f1455a4333.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
-      "rank": 7,
-      "pct": 10,
-      "title": "Hela: of Mice & Magic PS5",
-      "title_src": "Hela: of Mice & Magic PS5",
-      "slug": "hela-of-mice-magic",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
-      "price_min": 497,
-      "price_day": 497
-    },
-    {
-      "rank": 8,
-      "pct": 10,
+      "rank": 2,
+      "pct": 14,
       "title": "007 First Light PS5",
       "title_src": "007 First Light PS5",
       "slug": "007-first-light",
@@ -77,8 +27,58 @@
       "price_day": 392
     },
     {
+      "rank": 4,
+      "pct": 9,
+      "title": "It Takes Two PS4 & PS4/PS5",
+      "title_src": "It Takes Two PS4 & PS4/PS5",
+      "slug": "it-takes-two-ps4-ps5",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/0Xqi1LgRoEtJ5zlFprpd54Vu.png",
+      "price_min": 697,
+      "price_day": 697
+    },
+    {
+      "rank": 5,
+      "pct": 9,
+      "title": "Baldur's Gate 3 PS5",
+      "title_src": "Baldurs Gate 3 PS5",
+      "slug": "baldur-s-gate-3",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/ba706e54d68d10a0eb6ab7c36cdad9178c58b7fb7bb03d28.png",
+      "price_min": 519,
+      "price_day": 519
+    },
+    {
+      "rank": 6,
+      "pct": 9,
+      "title": "CONTROL Resonant PS5",
+      "title_src": "CONTROL Resonant PS5",
+      "slug": "control-resonant",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 7,
+      "pct": 9,
+      "title": "Phantom Blade Zero PS5",
+      "title_src": "Phantom Blade Zero PS5",
+      "slug": "phantom-blade-zero",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/8ea15bce1b7336894aa364867c03a3ea32ecd2f1455a4333.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 8,
+      "pct": 9,
+      "title": "Hela: of Mice & Magic PS5",
+      "title_src": "Hela: of Mice & Magic PS5",
+      "slug": "hela-of-mice-magic",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
+      "price_min": 497,
+      "price_day": 497
+    },
+    {
       "rank": 10,
-      "pct": 10,
+      "pct": 9,
       "title": "REANIMAL PS5",
       "title_src": "REANIMAL PS5",
       "slug": "reanimal",
