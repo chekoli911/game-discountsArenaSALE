@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-28T09:35:17Z",
-  "generated_at": "2026-12-28T09:45:00Z",
-  "count": 11799,
+  "catalog_id": "2026-12-28T10:48:06Z",
+  "generated_at": "2026-12-28T10:50:31Z",
+  "count": 11800,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-28T09:36:19Z",
+      "catalog_added_at": "2026-12-28T10:48:42Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-28T09:36:19Z",
+      "catalog_added_at": "2026-12-28T10:48:42Z",
       "rent_days": [
         1,
         7,
@@ -4421,6 +4421,73 @@
       "seo_descr": "Аренда TD Survivors: Donut Defense PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-28T05:01:32Z"
+    },
+    {
+      "id": "blightstone",
+      "slug": "blightstone",
+      "sku": "rent-blightstone",
+      "title": "Blightstone PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Стратегия",
+      "categories": [],
+      "publisher": "Unfinished Pixel",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.0,
+      "release_date": "27.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2110/77ac7c6f3002c95d1f27afc4cd09d7201ccc8c55b0f10ec5.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2115/7a9e9d87a76b45a8edafa81e18daee3f1b97d82a18708103.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2115/1fd88d2fc6f4fc9a4487630671590cf088a644eebfc61dc9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2115/9d0247e3fef08a6f596d5450273d504a1e74d0f0e080a118.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2115/3faa4cf9691b33cb9eedf2c3cd67765ba2b712669012449b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2115/c474107247a9bde5ab0d17c55c259a6e0eb18483a78bfb5e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2115/631f236e2d34d76b58ca01749d44098820f0bd327a27c56b.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019797",
+      "description": "Blightstone - мрачное приключение для PS5, где опасность подстерегает на каждом шагу.\n\nПогрузитесь в атмосферу тьмы и отправьтесь навстречу неизвестности.",
+      "seo_title": "Blightstone PS5 аренда игры",
+      "seo_descr": "Аренда Blightstone PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-28T10:48:00Z"
     },
     {
       "id": "napoleon-maiden-moon-night-and-dreaming-rondo",
