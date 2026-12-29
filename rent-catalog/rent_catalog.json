@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-29T10:48:08Z",
-  "generated_at": "2026-12-29T11:13:44Z",
-  "count": 11800,
+  "catalog_id": "2026-12-29T11:36:22Z",
+  "generated_at": "2026-12-29T11:37:24Z",
+  "count": 11802,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-29T10:48:46Z",
+      "catalog_added_at": "2026-12-29T11:36:56Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-29T10:48:46Z",
+      "catalog_added_at": "2026-12-29T11:36:56Z",
       "rent_days": [
         1,
         7,
@@ -4288,6 +4288,144 @@
       "seo_descr": "Аренда 13Z: The Zodiac Trials Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-18T17:13:20Z"
+    },
+    {
+      "id": "the-awakener-battle-tendency",
+      "slug": "the-awakener-battle-tendency",
+      "sku": "rent-the-awakener-battle-tendency",
+      "title": "The Awakener: Battle Tendency PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Экшен, Приключение, Экшен",
+      "categories": [],
+      "publisher": "Shanghai Minghuan Software Technology Co., Ltd",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 4.16,
+      "release_date": "28.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0609/1046ce10aaec556657a7c2f6dfeda35518c758e3085b4203.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0609/a04e951f365fe5fad792c0eb786d87f146292191cf6bb8dd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0609/803b41fbd43a5d6f4db07a42ab816b44d9a37612cfa3df4b.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0609/a7a35464730012a059d15e48e1227516779fcdcb3d25e045.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0609/182d9b9dbbb43794d871cf838547ddbff8b2e9e36324de09.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0609/e8c96a2412738238f0e636c04f17b43b119b10977825c321.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0609/6812155407d36499abe9e0c050bf49f74555dc53f4e3f643.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0609/8b07fc80ce8c5517d7bf0a279dfd26056494b0037aaae5a6.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202608/0609/9a6b0608b2d332f2e8488e402446af1a32e57ac996673f10.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020099",
+      "description": "The Awakener: Battle Tendency - динамичное фэнтези-приключение на PS5, где каждый бой проверит вашу реакцию и умение выбирать тактику.\n\nОтправляйтесь навстречу опасностям и докажите, что достойны стать настоящим пробуждённым.",
+      "seo_title": "The Awakener: Battle Tendency PS5 аренда игры",
+      "seo_descr": "Аренда The Awakener: Battle Tendency PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-29T11:12:44Z"
+    },
+    {
+      "id": "exd-extra-dimensional",
+      "slug": "exd-extra-dimensional",
+      "sku": "rent-exd-extra-dimensional",
+      "title": "EXD - Extra Dimensional PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Экшен, Приключение",
+      "categories": [],
+      "publisher": "Lords of Illusion S.R.L",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "28.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0216/80fa673519dc4003c643954cf21a8a3599ff5a340e63805f.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2513/1b530e8770342ace2d4091987c170b4651ae37f42ad0dd0a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2513/93fe3a4299c0e172570fdc26e10685767b19ccebea599064.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2513/4628efff71478d45e12c79764801a7c8e6060d5eed9cfdad.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2513/65a782b21e5f92157c4f89f6af56e343d64780a5590d0323.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2513/bed093103d49134605c41900005d802a0096ee56ad4c0408.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2513/8bcf20cf93571a9215f39e3b0689fdf6d1f120bf536eaabd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2513/e990fd22f32e3415714030aff5af3f1ed3e0a205f61eaba2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/2513/2780f9dc3f4eeef58ea690313f3bc9626d0c791b7a0b1481.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10019655",
+      "description": "EXD - Extra Dimensional отправит вас за пределы привычного мира. Исследуйте необычные измерения и погрузитесь в приключение на PlayStation 5.",
+      "seo_title": "EXD - Extra Dimensional PS5 аренда игры",
+      "seo_descr": "Аренда EXD - Extra Dimensional PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-29T11:12:37Z"
     },
     {
       "id": "beltbound",
