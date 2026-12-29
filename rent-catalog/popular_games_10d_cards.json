@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-28",
-  "updated_at": "2026-12-28T14:41:32.304568+03:00",
+  "built_date_msk": "2026-12-29",
+  "updated_at": "2026-12-29T03:00:51.880560+03:00",
   "days": 10,
   "count": 8,
   "items": [
@@ -39,6 +39,16 @@
     {
       "rank": 5,
       "pct": 9,
+      "title": "Call of Duty: Black Ops PS4/PS5",
+      "title_src": "Call of Duty: Black Ops 6 PS4/PS5",
+      "slug": "call-of-duty-black-ops",
+      "image_url": "https://static.tildacdn.com/stor3335-3064-4631-a139-333961646264/9617b41c42173f3e38b5d23dbbc0b235.jpg",
+      "price_min": 359,
+      "price_day": 359
+    },
+    {
+      "rank": 6,
+      "pct": 9,
       "title": "Baldur's Gate 3 PS5",
       "title_src": "Baldurs Gate 3 PS5",
       "slug": "baldur-s-gate-3",
@@ -47,44 +57,34 @@
       "price_day": 519
     },
     {
-      "rank": 6,
-      "pct": 9,
-      "title": "CONTROL Resonant PS5",
-      "title_src": "CONTROL Resonant PS5",
-      "slug": "control-resonant",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
       "rank": 7,
       "pct": 9,
-      "title": "Phantom Blade Zero PS5",
-      "title_src": "Phantom Blade Zero PS5",
-      "slug": "phantom-blade-zero",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/8ea15bce1b7336894aa364867c03a3ea32ecd2f1455a4333.png",
-      "price_min": 392,
-      "price_day": 392
+      "title": "Black Myth: Wukong PS5",
+      "title_src": "Black Myth: Wukong PS5",
+      "slug": "black-myth-wukong",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/bd406f42e9352fdb398efcf21a4ffe575b2306ac40089d21.png",
+      "price_min": 399,
+      "price_day": 399
     },
     {
       "rank": 8,
       "pct": 9,
-      "title": "Hela: of Mice & Magic PS5",
-      "title_src": "Hela: of Mice & Magic PS5",
-      "slug": "hela-of-mice-magic",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
-      "price_min": 497,
-      "price_day": 497
+      "title": "Call of Duty: Modern Warfare II PS4/PS5",
+      "title_src": "Call of Duty: Modern Warfare II PS4/PS5",
+      "slug": "call-of-duty-modern-warfare-ii",
+      "image_url": "https://static.tildacdn.com/stor3036-6230-4931-b263-636631623364/60345488.jpg",
+      "price_min": 287,
+      "price_day": 287
     },
     {
       "rank": 10,
       "pct": 9,
-      "title": "REANIMAL PS5",
-      "title_src": "REANIMAL PS5",
-      "slug": "reanimal",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2010/3574955c64a46d1405b273ce98314c3e29b699be4ad12812.png",
-      "price_min": 279,
-      "price_day": 279
+      "title": "Mafia: Trilogy PS4",
+      "title_src": "Mafia: Trilogy PS4",
+      "slug": "mafia-trilogy",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202307/1422/cc8f9a5fea22800aaeed6c8b38032fcc94ab2c0c57a6746e.png",
+      "price_min": 231,
+      "price_day": 231
     }
   ]
 }
