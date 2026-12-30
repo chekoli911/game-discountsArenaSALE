@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30T10:44:25+03:00",
-  "updated_at_msk": "30.12.2026 10:44",
+  "updated_at": "2026-12-30T11:44:34+03:00",
+  "updated_at_msk": "30.12.2026 11:44",
   "source": "avito-bot",
   "since": "2026-06-01",
-  "total": 4040,
+  "total": 4041,
   "unique_games": 1286,
   "in_demand": 298,
   "one_off": 781,
@@ -5212,16 +5212,16 @@
       "title": "Marvel's Avengers Endgame Edition PS4/PS5",
       "item_id": "3893870276",
       "url": "https://avito.ru/1/igry_pristavki_i_programmy/marvels_avengers_endgame_edition_ps4ps5_3893870276",
-      "count": 59,
+      "count": 60,
       "demand": "high",
-      "avg_price": 306,
+      "avg_price": 305,
       "min_price": 209,
       "max_price": 350,
       "last_price": 287,
       "prices": [
         257,
         257,
-        257,
+        287,
         287,
         287,
         287,
@@ -5453,7 +5453,7 @@
         58,
         58,
         58,
-        59
+        60
       ],
       "hourly": [
         1,
@@ -5668,7 +5668,7 @@
         0,
         0,
         0,
-        1
+        2
       ],
       "price_series": [
         350,
@@ -5886,7 +5886,7 @@
         287
       ],
       "first_at": "2026-06-01T22:20:43+03:00",
-      "last_at": "2026-12-30T02:13:20+03:00"
+      "last_at": "2026-12-30T11:29:48+03:00"
     },
     {
       "id": "ea-sports-fc-27-ultimate-edition-ps4-ps5",
@@ -853793,6 +853793,12 @@
   ],
   "recent": [
     {
+      "title": "Marvel's Avengers Endgame Edition PS4/PS5",
+      "price": 287,
+      "price_string": "287 ₽",
+      "at": "2026-12-30T11:29:48+03:00"
+    },
+    {
       "title": "NBA 2K27 Ultra Edition PS5",
       "price": 257,
       "price_string": "257 ₽",
@@ -854025,12 +854031,6 @@
       "price": 257,
       "price_string": "257 ₽",
       "at": "2026-12-22T21:49:35+03:00"
-    },
-    {
-      "title": "Prototype PS4",
-      "price": 257,
-      "price_string": "257 ₽",
-      "at": "2026-12-22T20:18:56+03:00"
     }
   ]
 }
