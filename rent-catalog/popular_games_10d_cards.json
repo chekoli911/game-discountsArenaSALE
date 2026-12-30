@@ -1,20 +1,20 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-29",
-  "updated_at": "2026-12-29T23:29:25.296425+03:00",
+  "built_date_msk": "2026-12-30",
+  "updated_at": "2026-12-30T03:00:34.477763+03:00",
   "days": 10,
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "rank": 1,
-      "pct": 14,
-      "title": "UFC 6 PS5",
-      "title_src": "UFC 6 PS5",
-      "slug": "ufc-6",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/83baec5746075ec3e379c096dfe68111095c91cb7139a633.png",
-      "price_min": 392,
-      "price_day": 392
+      "pct": 11,
+      "title": "Call of Duty: Black Ops PS4/PS5",
+      "title_src": "Call of Duty: Black Ops 6 PS4/PS5",
+      "slug": "call-of-duty-black-ops",
+      "image_url": "https://static.tildacdn.com/stor3335-3064-4631-a139-333961646264/9617b41c42173f3e38b5d23dbbc0b235.jpg",
+      "price_min": 359,
+      "price_day": 359
     },
     {
       "rank": 2,
@@ -27,38 +27,18 @@
       "price_day": 392
     },
     {
+      "rank": 3,
+      "pct": 10,
+      "title": "Cyberpunk 2077 PS4/PS5",
+      "title_src": "Cyberpunk 2077 PS4/PS5",
+      "slug": "cyberpunk-2077",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/1517/UyPJCxbE3EoeLtUxjoFBnsD4.png",
+      "price_min": 280,
+      "price_day": 280
+    },
+    {
       "rank": 4,
-      "pct": 9,
-      "title": "It Takes Two PS4 & PS4/PS5",
-      "title_src": "It Takes Two PS4 & PS4/PS5",
-      "slug": "it-takes-two-ps4-ps5",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/0Xqi1LgRoEtJ5zlFprpd54Vu.png",
-      "price_min": 697,
-      "price_day": 697
-    },
-    {
-      "rank": 5,
-      "pct": 9,
-      "title": "Call of Duty: Black Ops PS4/PS5",
-      "title_src": "Call of Duty: Black Ops 6 PS4/PS5",
-      "slug": "call-of-duty-black-ops",
-      "image_url": "https://static.tildacdn.com/stor3335-3064-4631-a139-333961646264/9617b41c42173f3e38b5d23dbbc0b235.jpg",
-      "price_min": 359,
-      "price_day": 359
-    },
-    {
-      "rank": 6,
-      "pct": 9,
-      "title": "Baldur's Gate 3 PS5",
-      "title_src": "Baldurs Gate 3 PS5",
-      "slug": "baldur-s-gate-3",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/ba706e54d68d10a0eb6ab7c36cdad9178c58b7fb7bb03d28.png",
-      "price_min": 519,
-      "price_day": 519
-    },
-    {
-      "rank": 7,
-      "pct": 9,
+      "pct": 10,
       "title": "Black Myth: Wukong PS5",
       "title_src": "Black Myth: Wukong PS5",
       "slug": "black-myth-wukong",
@@ -67,8 +47,28 @@
       "price_day": 399
     },
     {
-      "rank": 8,
-      "pct": 9,
+      "rank": 5,
+      "pct": 10,
+      "title": "UFC 6 PS5",
+      "title_src": "UFC 6 PS5",
+      "slug": "ufc-6",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/83baec5746075ec3e379c096dfe68111095c91cb7139a633.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 6,
+      "pct": 10,
+      "title": "Hela: of Mice & Magic PS5",
+      "title_src": "Hela: of Mice & Magic PS5",
+      "slug": "hela-of-mice-magic",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
+      "price_min": 497,
+      "price_day": 497
+    },
+    {
+      "rank": 7,
+      "pct": 10,
       "title": "Call of Duty: Modern Warfare II PS4/PS5",
       "title_src": "Call of Duty: Modern Warfare II PS4/PS5",
       "slug": "call-of-duty-modern-warfare-ii",
@@ -77,14 +77,24 @@
       "price_day": 287
     },
     {
-      "rank": 10,
-      "pct": 9,
+      "rank": 9,
+      "pct": 10,
       "title": "Mafia: Trilogy PS4",
       "title_src": "Mafia: Trilogy PS4",
       "slug": "mafia-trilogy",
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202307/1422/cc8f9a5fea22800aaeed6c8b38032fcc94ab2c0c57a6746e.png",
       "price_min": 231,
       "price_day": 231
+    },
+    {
+      "rank": 10,
+      "pct": 5,
+      "title": "It Takes Two PS4 & PS4/PS5",
+      "title_src": "It Takes Two PS4 & PS4/PS5",
+      "slug": "it-takes-two-ps4-ps5",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/0Xqi1LgRoEtJ5zlFprpd54Vu.png",
+      "price_min": 697,
+      "price_day": 697
     }
   ]
 }
