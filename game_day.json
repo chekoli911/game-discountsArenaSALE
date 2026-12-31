@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30T02:03:00Z",
-  "server_time_utc": "2026-12-30T02:03:00Z",
+  "updated_at": "2026-12-31T02:03:02Z",
+  "server_time_utc": "2026-12-31T02:03:02Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2026-12-31T02:00:00Z",
-  "expires_at": "2026-12-31T02:00:00Z",
+  "next_rotation_at": "2027-01-01T02:00:00Z",
+  "expires_at": "2027-01-01T02:00:00Z",
   "prices_p2": {
     "7": 200,
     "14": 300,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2026-12-31T02:00:00Z"
+    "next_rotation_at": "2027-01-01T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "the-crew-2-gold-edition-ps4-ps5",
+      "title": "The Crew 2 Gold Edition PS4/PS5",
+      "description": "The Crew 2 Gold Edition - ваш пропуск в большой мир американского автоспорта. За рулём сотен моделей отправляйтесь в скоростное путешествие по США, покоряйте дороги, реки и небо, участвуйте в гонках и открывайте впечатляющие пейзажи.\n\nВас ждут новые режимы, трассы, транспорт и события, которые регулярно пополняют игру. Соберите компанию до семи друзей и вместе проверьте, кто здесь настоящий чемпион.\n\nВ Gold Edition входят Season Pass и особый цифровой набор.",
+      "image_url": "https://static.tildacdn.com/stor3639-3639-4534-b561-646337323965/93568558.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/cdn/UP0001/CUSA08600_00/FREE_CONTENTDgOYAjg0pogPdpoITAq0/PREVIEW_SCREENSHOT1_155407.jpg",
+        "https://image.api.playstation.com/cdn/UP0001/CUSA08600_00/FREE_CONTENTGOhl9eClJENnqdT9uDjh/PREVIEW_SCREENSHOT2_155407.jpg",
+        "https://image.api.playstation.com/cdn/UP0001/CUSA08600_00/FREE_CONTENTolN8uYY8c0bepstedNrf/PREVIEW_SCREENSHOT3_155407.jpg",
+        "https://image.api.playstation.com/cdn/UP0001/CUSA08600_00/FREE_CONTENTN9Q2tQTeHzlkgUD3pjIq/PREVIEW_SCREENSHOT4_155407.jpg",
+        "https://image.api.playstation.com/cdn/UP0001/CUSA08600_00/FREE_CONTENTImsd9VptO6YcxtfqnLEt/PREVIEW_SCREENSHOT5_155407.jpg",
+        "https://image.api.playstation.com/cdn/UP0001/CUSA08600_00/FREE_CONTENTAfX18CR7V9Vi470w2Zfr/PREVIEW_SCREENSHOT6_155407.jpg",
+        "https://image.api.playstation.com/cdn/UP0001/CUSA08600_00/FREE_CONTENTDSBjKL8WR5peAfD2SCDG/PREVIEW_SCREENSHOT7_155407.jpg"
+      ],
+      "release_date": "29/6/2018",
+      "publisher": "Ubisoft",
+      "platforms": "PS4",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.14,
+      "store_url": "https://store.playstation.com/en-tr/concept/227552",
+      "tilda_uid": "689345727522",
+      "sku": "",
+      "external_id": "H6i62V9udy6LjvuhOI3F",
+      "url": "https://arenapsgm.ru/tproduct/689345727522-the-crew-2-gold-edition-ps4-ps5",
+      "expires_at": "2027-01-01T02:00:00Z",
+      "published_at": "2026-12-31T02:03:02Z",
+      "prices": {
+        "p2": {
+          "7": 200,
+          "14": 300,
+          "21": 400,
+          "28": 500
+        },
+        "p3": {
+          "7": 300,
+          "14": 400,
+          "21": 500,
+          "28": 600
+        }
+      },
+      "prices_p2": {
+        "7": 200,
+        "14": 300,
+        "21": 400,
+        "28": 500
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "The Crew 2 Gold Edition отправит вас покорять дороги, реки и небо США на сотнях машин, лодок и самолётов. В игре есть гонки, новые режимы, трассы, транспорт и события.\n\nСоберите до семи друзей и соревнуйтесь вместе. В издание Gold Edition входят Season Pass и специальный цифровой набор."
+    }
+  ],
+  "history": [
     {
       "slug": "psychonauts-2-ps4-ps5",
       "title": "Psychonauts 2 PS4/PS5",
@@ -50,34 +103,31 @@
       "sku": "",
       "external_id": "5LaNa6dyIIyUc3B12NMd",
       "url": "https://arenapsgm.ru/tproduct/507871266182-psychonauts-2-ps4-ps5",
-      "expires_at": "2026-12-31T02:00:00Z",
       "published_at": "2026-12-30T02:03:00Z",
       "prices": {
         "p2": {
-          "7": 200,
-          "14": 300,
-          "21": 400,
-          "28": 500
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 300,
-          "14": 400,
-          "21": 500,
-          "28": 600
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 200,
-        "14": 300,
-        "21": 400,
-        "28": 500
+        "7": 250,
+        "14": 400,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "Раз «Раз» Аквато наконец стал психонавтом, но после похищения лидера в секретной организации экстрасенсов завёлся предатель. Чтобы раскрыть заговор, Раз будет исследовать сознание друзей и врагов.\n\nPsychonauts 2 сочетает яркий платформинг, экстрасенсорные способности и необычные лабиринты разума - с загадками, опасностями и фирменным юмором Тима Шафера."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "empire-of-the-ants-ps5",
       "title": "Empire Of The Ants PS5",
@@ -2973,56 +3023,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Бой за Звёздные Войны - как в фильме, без лишних слов.  \nВыбирайте роль, стройте команду и вступайте в бой - только на PS4/PS5."
-    },
-    {
-      "slug": "lego-ninjago-ps4-ps5",
-      "title": "LEGO NINJAGO PS4/PS5",
-      "description": "Найдите своих ниндзя-героев - в «ЛЕГО НИНДЗЯГО: Игра по фильму» вы находитесь не просто в мире, а прямо в его сердце.  \n\nЗащищайте остров Ниндзяго от Лорда Гармадона и его армии акул - с каждым уровнем вы растёте как ниндза и улучшаете боевые навыки.  \n\nИграйте на 8 локациях, включая «Додзё испытания» - каждый уровень подобен настоящему фильму. Соревнуйтесь с друзьями на картах битв и узнайте, кто из вас самый крутой.  \n\n🔥 Только на PS4 и PS5 - всё в одном флажке, без воды, только фанатская атмосфера.",
-      "image_url": "https://static.tildacdn.com/stor3131-6334-4362-b637-306566336132/32861509.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/cdn/EP1018/CUSA07744_00/FREE_CONTENTFSnkipfHnZASIWaRJaYy/LN_01.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA07744_00/FREE_CONTENTlgurhCRKJVFJ9nTyj6go/LN_02.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA07744_00/FREE_CONTENTCGAlS3LVmwTChvshirUP/LN_03.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA07744_00/FREE_CONTENTJ0H5HLIBHmDmVyBut6Zq/LN_04.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA07744_00/FREE_CONTENTXE4B3W8cwEmV4KCbXlrq/LN_05.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA07744_00/FREE_CONTENTK2zr8gzxTXxYWaCfw1y9/LN_06.jpg",
-        "https://image.api.playstation.com/cdn/EP1018/CUSA07744_00/FREE_CONTENTUVyUjDKn185UlpY1nUa0/LN_07.jpg"
-      ],
-      "release_date": "22/9/2017",
-      "publisher": "WARNER BROS. INTERACTIVE",
-      "platforms": "PS4",
-      "voice": "Английский",
-      "text_translation": "Русский, Английский",
-      "rating": 4.27,
-      "store_url": "https://store.playstation.com/en-tr/concept/228782",
-      "tilda_uid": "464586936482",
-      "sku": "",
-      "external_id": "sMFi8heVVLnuctFb4EMk",
-      "url": "http://arenapsgm.ru/tproduct/464586936482-lego-ninjago-ps4ps5",
-      "published_at": "2026-11-07T02:02:36Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Найдите своих ниндзя-героев - вы прямо в сердце мира Ниндзяго.  \nЗащищайте остров от Гармадона, растёте как ниндза и боритесь на 8 локациях, где каждый уровень - как в фильме."
     }
   ]
 }
