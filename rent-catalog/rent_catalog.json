@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2026-12-31T04:15:29Z",
-  "generated_at": "2026-12-31T05:24:16Z",
-  "count": 11793,
+  "catalog_id": "2026-12-31T06:44:36Z",
+  "generated_at": "2026-12-31T06:45:12Z",
+  "count": 11795,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-31T04:15:29Z",
+      "catalog_added_at": "2026-12-31T06:44:36Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2026-12-31T04:15:29Z",
+      "catalog_added_at": "2026-12-31T06:44:36Z",
       "rent_days": [
         1,
         7,
@@ -4288,6 +4288,144 @@
       "seo_descr": "Аренда 13Z: The Zodiac Trials Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-18T17:13:20Z"
+    },
+    {
+      "id": "tilesmith",
+      "slug": "tilesmith",
+      "sku": "rent-tilesmith",
+      "title": "Tilesmith PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Brain Training",
+      "categories": [],
+      "publisher": "Mangy Goblin Games, LLC",
+      "voice": "",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "30.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2918/c9fdacc30a861621179fe1b6ec1735a1057c949602caec93.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0718/5d2e102ab72e24d10cdb64e66a0530a0287166e9649120e0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0718/e4d24b1199f9821a82f7b72c5e29c9c1c6d06a25d593157e.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0718/61d2f475ef7af8d79094e10a4626969fde61e9dcc250f128.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0718/adb1958f3651c7573eb8c88aa82a20aba6d983f2f94ec081.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0718/9f97c075e93c0e93606597bcd05f984f4a55144c315714b3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0718/8b832f9114ca825fb8f070ff67e15635d7187968715eb815.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0718/d76531d1d12fad727801a758428a341a0c4fef60f74b5427.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0718/eeaaced25c4dda2eed5c00e58b7267b8988ca48423281fed.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021388",
+      "description": "Tilesmith - игра для тех, кто любит складывать, подбирать и находить удачное решение среди множества деталей.\n\nПогрузитесь в спокойный игровой процесс и проверьте, насколько далеко заведёт вас ваша смекалка.",
+      "seo_title": "Tilesmith PS5 — аренда игры",
+      "seo_descr": "Аренда Tilesmith PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-31T06:41:37Z"
+    },
+    {
+      "id": "arcade-archives-2-kung-fu-taikun",
+      "slug": "arcade-archives-2-kung-fu-taikun",
+      "sku": "rent-arcade-archives-2-kung-fu-taikun",
+      "title": "Arcade Archives 2 KUNG-FU TAIKUN PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Экшен",
+      "categories": [],
+      "publisher": "HAMSTER CORPORATION",
+      "voice": "",
+      "text_translation": "Английский",
+      "rating": 4.5,
+      "release_date": "30.12.2026",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0906/1983c78b132279159a32ae2f85e5042f910a3df5cf734121.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0906/ad6e8087c266bd5b8dfda56e4356cd1d6d576c8913af42cb.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0906/a255685995496ddd132bf15be44cf86b3b1bc450c2fb95d4.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0906/25b214f672c998a1c43cef4fc52e99329c762e91c28f4169.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0906/fa8c81375795bc9ffcf71bd0e6032d38d28b6f58da3045b0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0906/70e0c8ce30e89d34120cd15e30fed5b596a210961e0e39ef.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0906/975c0b1a67fb0c5917429b4c7834fc2c9cc1c2e9bbd5b8ee.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0906/80d624a39efc927321bcf01a49edb462e3582278817406a2.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0906/c8a2993ef681e5d3b704423e2577d54c2325555b46f8716c.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10020728",
+      "description": "Погрузитесь в атмосферу классических аркадных боев: KUNG-FU TAIKUN возвращает на экран дух ретро и динамичные схватки в стиле кунг-фу.\n\nПроверьте реакцию, освойте боевые приёмы и бросьте вызов соперникам в этой олдскульной игре для PS5.",
+      "seo_title": "Arcade Archives 2 KUNG-FU TAIKUN PS5 — аренда игры",
+      "seo_descr": "Аренда Arcade Archives 2 KUNG-FU TAIKUN PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2026-12-31T06:41:37Z"
     },
     {
       "id": "the-awakener-battle-tendency",
