@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-30",
-  "updated_at": "2026-12-30T03:00:34.477763+03:00",
+  "built_date_msk": "2026-12-31",
+  "updated_at": "2026-12-31T03:00:52.292193+03:00",
   "days": 10,
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "rank": 1,
-      "pct": 11,
+      "pct": 14,
       "title": "Call of Duty: Black Ops PS4/PS5",
       "title_src": "Call of Duty: Black Ops 6 PS4/PS5",
       "slug": "call-of-duty-black-ops",
@@ -28,7 +28,7 @@
     },
     {
       "rank": 3,
-      "pct": 10,
+      "pct": 9,
       "title": "Cyberpunk 2077 PS4/PS5",
       "title_src": "Cyberpunk 2077 PS4/PS5",
       "slug": "cyberpunk-2077",
@@ -38,7 +38,7 @@
     },
     {
       "rank": 4,
-      "pct": 10,
+      "pct": 9,
       "title": "Black Myth: Wukong PS5",
       "title_src": "Black Myth: Wukong PS5",
       "slug": "black-myth-wukong",
@@ -48,27 +48,17 @@
     },
     {
       "rank": 5,
-      "pct": 10,
-      "title": "UFC 6 PS5",
-      "title_src": "UFC 6 PS5",
-      "slug": "ufc-6",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/83baec5746075ec3e379c096dfe68111095c91cb7139a633.png",
-      "price_min": 392,
-      "price_day": 392
+      "pct": 9,
+      "title": "GTA 5 PS4/PS5",
+      "title_src": "GTA 5 PS4/PS5",
+      "slug": "grand-theft-auto-v-playstation-5",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2816/K6mmm89oNII1iI1aqaClO0wh.png",
+      "price_min": 280,
+      "price_day": 280
     },
     {
       "rank": 6,
-      "pct": 10,
-      "title": "Hela: of Mice & Magic PS5",
-      "title_src": "Hela: of Mice & Magic PS5",
-      "slug": "hela-of-mice-magic",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
-      "price_min": 497,
-      "price_day": 497
-    },
-    {
-      "rank": 7,
-      "pct": 10,
+      "pct": 9,
       "title": "Call of Duty: Modern Warfare II PS4/PS5",
       "title_src": "Call of Duty: Modern Warfare II PS4/PS5",
       "slug": "call-of-duty-modern-warfare-ii",
@@ -77,8 +67,18 @@
       "price_day": 287
     },
     {
-      "rank": 9,
-      "pct": 10,
+      "rank": 7,
+      "pct": 9,
+      "title": "EA SPORTS FC 27 PS5",
+      "title_src": "EA SPORTS FC 27 PS5",
+      "slug": "ea-sports-fc-27",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2321/c7c534e1e9b24ccf7ff11c429948f31494ccce402b452647.png",
+      "price_min": 497,
+      "price_day": 697
+    },
+    {
+      "rank": 8,
+      "pct": 9,
       "title": "Mafia: Trilogy PS4",
       "title_src": "Mafia: Trilogy PS4",
       "slug": "mafia-trilogy",
@@ -87,14 +87,24 @@
       "price_day": 231
     },
     {
+      "rank": 9,
+      "pct": 9,
+      "title": "CONTROL Resonant PS5",
+      "title_src": "CONTROL Resonant PS5",
+      "slug": "control-resonant",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
       "rank": 10,
-      "pct": 5,
-      "title": "It Takes Two PS4 & PS4/PS5",
-      "title_src": "It Takes Two PS4 & PS4/PS5",
-      "slug": "it-takes-two-ps4-ps5",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/0Xqi1LgRoEtJ5zlFprpd54Vu.png",
-      "price_min": 697,
-      "price_day": 697
+      "pct": 9,
+      "title": "Rayman Legends Retold PS5",
+      "title_src": "Rayman Legends Retold PS5",
+      "slug": "rayman-legends-retold",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
+      "price_min": 591,
+      "price_day": 591
     }
   ]
 }
