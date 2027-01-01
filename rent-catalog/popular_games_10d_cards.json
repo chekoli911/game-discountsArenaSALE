@@ -1,74 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2026-12-31",
-  "updated_at": "2026-12-31T21:34:10.421335+03:00",
+  "built_date_msk": "2027-01-01",
+  "updated_at": "2027-01-01T03:00:22.717865+03:00",
   "days": 10,
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "pct": 14,
-      "title": "Call of Duty: Black Ops PS4/PS5",
-      "title_src": "Call of Duty: Black Ops 6 PS4/PS5",
-      "slug": "call-of-duty-black-ops",
-      "image_url": "https://static.tildacdn.com/stor3335-3064-4631-a139-333961646264/9617b41c42173f3e38b5d23dbbc0b235.jpg",
-      "price_min": 359,
-      "price_day": 359
-    },
-    {
-      "rank": 2,
-      "pct": 14,
-      "title": "007 First Light PS5",
-      "title_src": "007 First Light PS5",
-      "slug": "007-first-light",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0215/f98041a10ccc22d45fc2f6eded09eec50abd106d01547a5d.png",
-      "price_min": 392,
-      "price_day": 392
-    },
-    {
-      "rank": 3,
-      "pct": 9,
-      "title": "Cyberpunk 2077 PS4/PS5",
-      "title_src": "Cyberpunk 2077 PS4/PS5",
-      "slug": "cyberpunk-2077",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/1517/UyPJCxbE3EoeLtUxjoFBnsD4.png",
-      "price_min": 280,
-      "price_day": 280
-    },
-    {
-      "rank": 4,
-      "pct": 9,
-      "title": "Black Myth: Wukong PS5",
-      "title_src": "Black Myth: Wukong PS5",
-      "slug": "black-myth-wukong",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/bd406f42e9352fdb398efcf21a4ffe575b2306ac40089d21.png",
-      "price_min": 399,
-      "price_day": 399
-    },
-    {
-      "rank": 5,
-      "pct": 9,
-      "title": "GTA 5 PS4/PS5",
-      "title_src": "GTA 5 PS4/PS5",
-      "slug": "grand-theft-auto-v-playstation-5",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2816/K6mmm89oNII1iI1aqaClO0wh.png",
-      "price_min": 280,
-      "price_day": 280
-    },
-    {
-      "rank": 6,
-      "pct": 9,
-      "title": "Call of Duty: Modern Warfare II PS4/PS5",
-      "title_src": "Call of Duty: Modern Warfare II PS4/PS5",
-      "slug": "call-of-duty-modern-warfare-ii",
-      "image_url": "https://static.tildacdn.com/stor3036-6230-4931-b263-636631623364/60345488.jpg",
-      "price_min": 287,
-      "price_day": 287
-    },
-    {
-      "rank": 7,
-      "pct": 9,
+      "pct": 16,
       "title": "EA SPORTS FC 27 PS5",
       "title_src": "EA SPORTS FC 27 PS5",
       "slug": "ea-sports-fc-27",
@@ -77,8 +17,78 @@
       "price_day": 697
     },
     {
+      "rank": 2,
+      "pct": 12,
+      "title": "Call of Duty: Black Ops PS4/PS5",
+      "title_src": "Call of Duty: Black Ops 6 PS4/PS5",
+      "slug": "call-of-duty-black-ops",
+      "image_url": "https://static.tildacdn.com/stor3335-3064-4631-a139-333961646264/9617b41c42173f3e38b5d23dbbc0b235.jpg",
+      "price_min": 359,
+      "price_day": 359
+    },
+    {
+      "rank": 3,
+      "pct": 12,
+      "title": "Call of Duty: Modern Warfare 4 PS5",
+      "title_src": "Call of Duty: Modern Warfare 4 PS5",
+      "slug": "call-of-duty-modern-warfare-4",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/39e532d5d5a31d9113c7fa8f3e4c332af9428613efe01037.png",
+      "price_min": 591,
+      "price_day": 874
+    },
+    {
+      "rank": 4,
+      "pct": 12,
+      "title": "007 First Light PS5",
+      "title_src": "007 First Light PS5",
+      "slug": "007-first-light",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0215/f98041a10ccc22d45fc2f6eded09eec50abd106d01547a5d.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 5,
+      "pct": 8,
+      "title": "Cyberpunk 2077 PS4/PS5",
+      "title_src": "Cyberpunk 2077 PS4/PS5",
+      "slug": "cyberpunk-2077",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/1517/UyPJCxbE3EoeLtUxjoFBnsD4.png",
+      "price_min": 280,
+      "price_day": 280
+    },
+    {
+      "rank": 6,
+      "pct": 8,
+      "title": "Black Myth: Wukong PS5",
+      "title_src": "Black Myth: Wukong PS5",
+      "slug": "black-myth-wukong",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/bd406f42e9352fdb398efcf21a4ffe575b2306ac40089d21.png",
+      "price_min": 399,
+      "price_day": 399
+    },
+    {
+      "rank": 7,
+      "pct": 8,
+      "title": "GTA 5 PS4/PS5",
+      "title_src": "GTA 5 PS4/PS5",
+      "slug": "grand-theft-auto-v-playstation-5",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2816/K6mmm89oNII1iI1aqaClO0wh.png",
+      "price_min": 280,
+      "price_day": 280
+    },
+    {
       "rank": 8,
-      "pct": 9,
+      "pct": 8,
+      "title": "Call of Duty: Modern Warfare II PS4/PS5",
+      "title_src": "Call of Duty: Modern Warfare II PS4/PS5",
+      "slug": "call-of-duty-modern-warfare-ii",
+      "image_url": "https://static.tildacdn.com/stor3036-6230-4931-b263-636631623364/60345488.jpg",
+      "price_min": 287,
+      "price_day": 287
+    },
+    {
+      "rank": 9,
+      "pct": 8,
       "title": "Mafia: Trilogy PS4",
       "title_src": "Mafia: Trilogy PS4",
       "slug": "mafia-trilogy",
@@ -87,24 +97,14 @@
       "price_day": 231
     },
     {
-      "rank": 9,
-      "pct": 9,
+      "rank": 10,
+      "pct": 8,
       "title": "CONTROL Resonant PS5",
       "title_src": "CONTROL Resonant PS5",
       "slug": "control-resonant",
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png",
       "price_min": 392,
       "price_day": 392
-    },
-    {
-      "rank": 10,
-      "pct": 9,
-      "title": "Rayman Legends Retold PS5",
-      "title_src": "Rayman Legends Retold PS5",
-      "slug": "rayman-legends-retold",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
-      "price_min": 591,
-      "price_day": 591
     }
   ]
 }
