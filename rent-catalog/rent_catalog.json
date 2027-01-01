@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2027-01-01T00:02:54Z",
-  "generated_at": "2027-01-01T00:03:29Z",
-  "count": 11795,
+  "catalog_id": "2027-01-01T00:27:42Z",
+  "generated_at": "2027-01-01T00:28:51Z",
+  "count": 11796,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2027-01-01T00:02:54Z",
+      "catalog_added_at": "2027-01-01T00:27:42Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2027-01-01T00:02:54Z",
+      "catalog_added_at": "2027-01-01T00:27:42Z",
       "rent_days": [
         1,
         7,
@@ -4288,6 +4288,71 @@
       "seo_descr": "Аренда 13Z: The Zodiac Trials Digital Deluxe Edition PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2026-12-18T17:13:20Z"
+    },
+    {
+      "id": "for-research-purposes",
+      "slug": "for-research-purposes",
+      "sku": "rent-for-research-purposes",
+      "title": "For Research Purposes PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "На русском языке! (субтитры)",
+      "genre": "Аркада",
+      "categories": [],
+      "publisher": "Mangy Goblin Games, LLC",
+      "voice": "Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 5.0,
+      "release_date": "01.01.2027",
+      "is_preorder": true,
+      "is_new": false,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0122/ea4cba9b59d4e825dfd74cc803fb0b8748b78b582d0ebc0a.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0122/e3b6d28526d8bad07364bf1345b40a62f57c336a7ba248d5.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0122/d719aa8db0cf48e5747073f25b43782da4f9993fac2530b3.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0122/9e307166e4d07bee24e650e25d55ff2e03cf5274f1ccf3fd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202612/0122/c1e1128a4a61b7e750b7e0531ec15d8971f7057a88d282f2.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021883",
+      "description": "For Research Purposes - загадочная игра для PS5, в которой название уже намекает: здесь предстоит исследовать и выяснять, что скрывается за происходящим.\n\nОтличный вариант для тех, кто любит необычные игровые впечатления и хочет узнать больше самому.",
+      "seo_title": "For Research Purposes PS5 — аренда игры",
+      "seo_descr": "Аренда For Research Purposes PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2027-01-01T00:27:35Z"
     },
     {
       "id": "tilesmith",
