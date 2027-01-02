@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01T02:03:03Z",
-  "server_time_utc": "2027-01-01T02:03:03Z",
+  "updated_at": "2027-01-02T02:03:07Z",
+  "server_time_utc": "2027-01-02T02:03:07Z",
   "page_url": "https://arenapsgm.ru/allgames",
-  "next_rotation_at": "2027-01-02T02:00:00Z",
-  "expires_at": "2027-01-02T02:00:00Z",
+  "next_rotation_at": "2027-01-03T02:00:00Z",
+  "expires_at": "2027-01-03T02:00:00Z",
   "prices_p2": {
     "7": 200,
     "14": 300,
@@ -21,10 +21,63 @@
     "p3_extra": 100,
     "page_url": "https://arenapsgm.ru/allgames",
     "cards_count": 1,
-    "next_rotation_at": "2027-01-02T02:00:00Z"
+    "next_rotation_at": "2027-01-03T02:00:00Z"
   },
   "cards_count": 1,
   "cards": [
+    {
+      "slug": "darksiders-ii-deathinitive-edition-ps4-ps5",
+      "title": "Darksiders II Deathinitive Edition PS4/PS5",
+      "description": "Смерть не знает пощады: в Darksiders II Deathinitive Edition вы отправитесь в масштабное приключение за одного из четырёх всадников, чтобы сражаться с целыми армиями и исследовать миры за пределами рая и ада.\n\nВас ждёт огромный открытый мир, акробатические перемещения и десятки побочных заданий. Подбирайте оружие и доспехи, развивайте навыки и создавайте свой стиль боя.\n\nDeathinitive Edition предлагает графику в 4K, улучшенные освещение и тени с трассировкой лучей, а также быструю загрузку. Стиль Джо Мэда и множество комбинаций снаряжения добавляют приключению собственный характер.",
+      "image_url": "https://static.tildacdn.com/stor6338-6235-4663-b039-653138336439/24397673.jpg",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202409/1714/a534b51b91666f0d080741bc41e46718a0bf46afed6e9ec0.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202409/1714/a38d8c56112f9654d02288f81864cdc73785d754e38de9fd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202409/1714/8ec435ca76422be7efe22ffaaae3b29ca6ccfd0141b3d8fc.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202409/1714/56fc5af6bfeb4e45293fd0ff235796e180ae3e39039e830a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202409/1714/e1b961d8d20daaa9b882505e6b09568f00713e2b2b1b5a1a.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202409/1714/05577ca7242e5f1c69dd7c998ddb29a758c87642a376d811.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202409/1714/b400403e1919b2f3a348bbef7c0a13bc706638e2059419d0.jpg"
+      ],
+      "release_date": "15/10/2024",
+      "publisher": "THQ NORDIC GMBH",
+      "platforms": "PS4, PS5",
+      "voice": "Русский, Английский",
+      "text_translation": "Русский, Английский",
+      "rating": 4.38,
+      "store_url": "https://store.playstation.com/en-tr/concept/231670",
+      "tilda_uid": "244188140882",
+      "sku": "",
+      "external_id": "FTa2H7IJctB8OnX0mBr6",
+      "url": "https://arenapsgm.ru/tproduct/244188140882-darksiders-ii-deathinitive-edition-ps4-ps5",
+      "expires_at": "2027-01-03T02:00:00Z",
+      "published_at": "2027-01-02T02:03:07Z",
+      "prices": {
+        "p2": {
+          "7": 200,
+          "14": 300,
+          "21": 400,
+          "28": 500
+        },
+        "p3": {
+          "7": 300,
+          "14": 400,
+          "21": 500,
+          "28": 600
+        }
+      },
+      "prices_p2": {
+        "7": 200,
+        "14": 300,
+        "21": 400,
+        "28": 500
+      },
+      "p3_extra": 100,
+      "is_game_day": true,
+      "short_description": "В Darksiders II Deathinitive Edition вы сыграете за всадника Смерть, сразитесь с армиями и исследуете миры за пределами рая и ада.\n\nВас ждут открытый мир, акробатика, побочные задания и гибкая настройка героя. Издание предлагает графику в 4K, улучшенные освещение и тени с трассировкой лучей, а также быструю загрузку."
+    }
+  ],
+  "history": [
     {
       "slug": "lego-marvel-super-heroes-2-ps4-ps5",
       "title": "LEGO Marvel Super Heroes 2 PS4/PS5",
@@ -48,34 +101,31 @@
       "sku": "",
       "external_id": "4NFjKb8n8HZGEz7bU2XL",
       "url": "https://arenapsgm.ru/tproduct/654040771342-lego-marvel-super-heroes-2-ps4-ps5",
-      "expires_at": "2027-01-02T02:00:00Z",
       "published_at": "2027-01-01T02:03:03Z",
       "prices": {
         "p2": {
-          "7": 200,
-          "14": 300,
-          "21": 400,
-          "28": 500
+          "7": 250,
+          "14": 400,
+          "21": 700,
+          "28": 800
         },
         "p3": {
-          "7": 300,
-          "14": 400,
-          "21": 500,
-          "28": 600
+          "7": 350,
+          "14": 500,
+          "21": 800,
+          "28": 900
         }
       },
       "prices_p2": {
-        "7": 200,
-        "14": 300,
-        "21": 400,
-        "28": 500
+        "7": 250,
+        "14": 400,
+        "21": 700,
+        "28": 800
       },
       "p3_extra": 100,
-      "is_game_day": true,
+      "is_game_day": false,
       "short_description": "В LEGO Marvel Super Heroes 2 соберите команду героев и злодеев Marvel, чтобы сразиться с Кангом Завоевателем.\n\nИсследуйте Хронополис, где соседствуют Древний Египет, Дикий Запад, Сакаар и Нью-Йорк 2099 года. Играйте за десятки персонажей, перемещайтесь во времени и сражайтесь с близкими на аренах и в испытаниях."
-    }
-  ],
-  "history": [
+    },
     {
       "slug": "the-crew-2-gold-edition-ps4-ps5",
       "title": "The Crew 2 Gold Edition PS4/PS5",
@@ -2971,56 +3021,6 @@
       "p3_extra": 100,
       "is_game_day": false,
       "short_description": "Почувствуйте настоящую связь человека и существа в уникальном приключении от создателей Shadow of the Colossus. Вместе с Трико вы преодолеете сложные головоломки и откроете тайны древнего мира, переживая трогательное путешествие, где дружба - главная сила."
-    },
-    {
-      "slug": "hunt-call-of-the-wild-ps4-ps5",
-      "title": "Hunt Call of the wild PS4/PS5",
-      "description": "Охота, как она никогда не была - реальная, живая, с дыханием природы.  \nВ Hunt: Call of the Wild вы вступаете в открытый мир, где каждый биом - от лесов до холмистых равнин - по-настоящему чувствуется. Погода меняется, солнце заходит, ветер дует… и животные ведут себя как настоящие.  \n\nВыбираете оружие, снаряжение, стратегию - всё зависит от дичи. Зайцы, лоси, медведи - каждый вид уникален. Умение подстраиваться под их поведение становится ключом к успеху.  \n\nИгра растёт вместе с вами: обновления, новые зоны, охотничьи укрытия и дома для трофеев появляются регулярно - потому что игроки голосуют за то, что им нужно.  \n\nС друзьями - на сетке до 8 человек. Делитесь стратегиями, соревнуйтесь или просто наслаждайтесь моментом. Каждый выстрел - часть чего-то большего.",
-      "image_url": "https://static.tildacdn.com/stor3436-3464-4238-b961-633832333830/4c31c39c08f97f56cb51c8a24ab6b09f.jpg",
-      "screenshots": [
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/2014/cfef223ea369b50c391a6cbc6ac3e2d310daad1ad6675404.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/2014/bebcfa43ec46fd2d5796743ae1ad36682f15c46d22b523bb.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/2014/560fe7ffdaa7e186fc4f0dd979ff3d3eac298dd450234938.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/2014/57524f0d18e8c1be1e70658d9805619689762c14ddda81bf.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/2014/75f173abd605f7842fefc1658a6fa71d0db4b0c4a62eea58.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/2014/f982964ebc302fce21aad95a0859b163d3c561a7b01019e6.jpg",
-        "https://image.api.playstation.com/vulcan/ap/rnd/202406/2014/3af3e0d15965880ff7b3ca33999723db553f4ab437f5a145.jpg"
-      ],
-      "release_date": "2/10/2017",
-      "publisher": "Avalanche Studios Group AB",
-      "platforms": "PS4",
-      "voice": "Английский",
-      "text_translation": "Английский",
-      "rating": 4.3,
-      "store_url": "https://store.playstation.com/en-tr/concept/228868",
-      "tilda_uid": "434696440152",
-      "sku": "",
-      "external_id": "a4NiHBKG5fFELKENzxNv",
-      "url": "http://arenapsgm.ru/tproduct/434696440152-hunt-call-of-the-wild-ps4ps5",
-      "published_at": "2026-11-09T02:02:43Z",
-      "prices": {
-        "p2": {
-          "7": 250,
-          "14": 400,
-          "21": 700,
-          "28": 800
-        },
-        "p3": {
-          "7": 350,
-          "14": 500,
-          "21": 800,
-          "28": 900
-        }
-      },
-      "prices_p2": {
-        "7": 250,
-        "14": 400,
-        "21": 700,
-        "28": 800
-      },
-      "p3_extra": 100,
-      "is_game_day": false,
-      "short_description": "Охота в реальности - в Hunt: Call of the Wild.  \nПогода, животные и биомы живут настоящим дыханием. Игроки голосуют за развитие - и игра растёт вместе с вами."
     }
   ]
 }
