@@ -1,14 +1,14 @@
 {
   "version": 1,
   "source": "popular_games_10d.json ∩ rent_catalog",
-  "built_date_msk": "2027-01-01",
-  "updated_at": "2027-01-01T03:00:22.717865+03:00",
+  "built_date_msk": "2027-01-02",
+  "updated_at": "2027-01-02T03:00:06.191892+03:00",
   "days": 10,
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "pct": 16,
+      "pct": 18,
       "title": "EA SPORTS FC 27 PS5",
       "title_src": "EA SPORTS FC 27 PS5",
       "slug": "ea-sports-fc-27",
@@ -18,7 +18,17 @@
     },
     {
       "rank": 2,
-      "pct": 12,
+      "pct": 17,
+      "title": "UFC 6 PS5",
+      "title_src": "UFC 6 PS5",
+      "slug": "ufc-6",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/83baec5746075ec3e379c096dfe68111095c91cb7139a633.png",
+      "price_min": 392,
+      "price_day": 392
+    },
+    {
+      "rank": 3,
+      "pct": 10,
       "title": "Call of Duty: Black Ops PS4/PS5",
       "title_src": "Call of Duty: Black Ops 6 PS4/PS5",
       "slug": "call-of-duty-black-ops",
@@ -27,8 +37,8 @@
       "price_day": 359
     },
     {
-      "rank": 3,
-      "pct": 12,
+      "rank": 4,
+      "pct": 10,
       "title": "Call of Duty: Modern Warfare 4 PS5",
       "title_src": "Call of Duty: Modern Warfare 4 PS5",
       "slug": "call-of-duty-modern-warfare-4",
@@ -37,8 +47,8 @@
       "price_day": 874
     },
     {
-      "rank": 4,
-      "pct": 12,
+      "rank": 5,
+      "pct": 10,
       "title": "007 First Light PS5",
       "title_src": "007 First Light PS5",
       "slug": "007-first-light",
@@ -47,8 +57,18 @@
       "price_day": 392
     },
     {
-      "rank": 5,
-      "pct": 8,
+      "rank": 6,
+      "pct": 7,
+      "title": "Grand Theft Auto VI PS5",
+      "title_src": "Grand Theft Auto VI PS5",
+      "slug": "grand-theft-auto-vi",
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/c9f078c260d79339cb581054ce5ca49f2b56ab943d1beb20.png",
+      "price_min": 2898,
+      "price_day": 2898
+    },
+    {
+      "rank": 7,
+      "pct": 7,
       "title": "Cyberpunk 2077 PS4/PS5",
       "title_src": "Cyberpunk 2077 PS4/PS5",
       "slug": "cyberpunk-2077",
@@ -57,8 +77,8 @@
       "price_day": 280
     },
     {
-      "rank": 6,
-      "pct": 8,
+      "rank": 8,
+      "pct": 7,
       "title": "Black Myth: Wukong PS5",
       "title_src": "Black Myth: Wukong PS5",
       "slug": "black-myth-wukong",
@@ -67,8 +87,8 @@
       "price_day": 399
     },
     {
-      "rank": 7,
-      "pct": 8,
+      "rank": 9,
+      "pct": 7,
       "title": "GTA 5 PS4/PS5",
       "title_src": "GTA 5 PS4/PS5",
       "slug": "grand-theft-auto-v-playstation-5",
@@ -77,34 +97,14 @@
       "price_day": 280
     },
     {
-      "rank": 8,
-      "pct": 8,
-      "title": "Call of Duty: Modern Warfare II PS4/PS5",
-      "title_src": "Call of Duty: Modern Warfare II PS4/PS5",
-      "slug": "call-of-duty-modern-warfare-ii",
-      "image_url": "https://static.tildacdn.com/stor3036-6230-4931-b263-636631623364/60345488.jpg",
-      "price_min": 287,
-      "price_day": 287
-    },
-    {
-      "rank": 9,
-      "pct": 8,
+      "rank": 10,
+      "pct": 7,
       "title": "Mafia: Trilogy PS4",
       "title_src": "Mafia: Trilogy PS4",
       "slug": "mafia-trilogy",
       "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202307/1422/cc8f9a5fea22800aaeed6c8b38032fcc94ab2c0c57a6746e.png",
       "price_min": 231,
       "price_day": 231
-    },
-    {
-      "rank": 10,
-      "pct": 8,
-      "title": "CONTROL Resonant PS5",
-      "title_src": "CONTROL Resonant PS5",
-      "slug": "control-resonant",
-      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/9fedf57ea1649249a0e3ac24770ea9afa6f4bfa795b5fd05.png",
-      "price_min": 392,
-      "price_day": 392
     }
   ]
 }
