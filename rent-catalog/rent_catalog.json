@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "catalog_id": "2027-01-01T23:19:09Z",
-  "generated_at": "2027-01-01T23:24:16Z",
-  "count": 11796,
+  "catalog_id": "2027-01-02T00:32:02Z",
+  "generated_at": "2027-01-02T00:32:37Z",
+  "count": 11797,
   "items": [
     {
       "id": "grand-theft-auto-vi",
@@ -72,7 +72,7 @@
       "seo_title": "Grand Theft Auto VI PS5 аренда игры",
       "seo_descr": "Аренда Grand Theft Auto VI на PS5. Standard Edition, П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2027-01-01T23:19:09Z",
+      "catalog_added_at": "2027-01-02T00:32:02Z",
       "rent_days": [
         1,
         7,
@@ -154,7 +154,7 @@
       "seo_title": "Grand Theft Auto VI: Ultimate Edition PS5 аренда",
       "seo_descr": "Аренда Grand Theft Auto VI Ultimate Edition на PS5. П2 и П3.",
       "external_id": "",
-      "catalog_added_at": "2027-01-01T23:19:09Z",
+      "catalog_added_at": "2027-01-02T00:32:02Z",
       "rent_days": [
         1,
         7,
@@ -4353,6 +4353,73 @@
       "seo_descr": "Аренда For Research Purposes PS5 на PlayStation.",
       "external_id": "",
       "catalog_added_at": "2027-01-01T00:37:27Z"
+    },
+    {
+      "id": "dungeon-quest",
+      "slug": "dungeon-quest",
+      "sku": "rent-dungeon-quest",
+      "title": "Dungeon Quest PS5",
+      "platform": "PS5",
+      "prices": {
+        "p2": {
+          "1": 697,
+          "7": 739,
+          "14": 827,
+          "21": 944,
+          "28": 1078,
+          "56": 1940
+        },
+        "p3": {
+          "1": 899,
+          "7": 1092,
+          "14": 1292,
+          "21": 1728,
+          "28": 1933,
+          "56": 3479
+        }
+      },
+      "prices_p2": {
+        "1": 697,
+        "7": 739,
+        "14": 827,
+        "21": 944,
+        "28": 1078,
+        "56": 1940
+      },
+      "prices_p3": {
+        "1": 899,
+        "7": 1092,
+        "14": 1292,
+        "21": 1728,
+        "28": 1933,
+        "56": 3479
+      },
+      "price_min": 697,
+      "lang_label": "Английский",
+      "genre": "Приключение",
+      "categories": [],
+      "publisher": "WENDELL JANIO ANDRADE BEZERRA DESENVOLVIMENTO DE SOFTWARE LTDA",
+      "voice": "Английский",
+      "text_translation": "Английский",
+      "rating": 5.0,
+      "release_date": "01.01.2027",
+      "is_preorder": false,
+      "is_new": true,
+      "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/60008bea0cc2dd23988c1b4812de9b0900bd9dd173d7d7a0.png",
+      "screenshots": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/826c3ce06a7680d749c86bafa5c6765c420bea95cfe2c847.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/edd9fbf18e098bfd1a94139e5fa8358cd10cf9c1ed73febd.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/dbee307a27467a31fd456b2a7d03e361f62fb01bcf5b7643.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/e547c5ab13f6ba0415738825bd6e25b72f86e3e7607ff09d.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/7a74598823bc29ebf1aad79e6e101c5ad8eb8c53e96122f9.jpg",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202611/0711/35aec8325c495659bb2a9b6729b099871b091335f5f630be.jpg"
+      ],
+      "store_url": "https://store.playstation.com/en-tr/concept/10021090",
+      "description": "Dungeon Quest - мрачное фэнтези-приключение, где подземелья скрывают опасных врагов и ценные находки.\n\nОтправляйтесь навстречу испытаниям, исследуйте лабиринты и сражайтесь, чтобы добраться до новых тайн.",
+      "seo_title": "Dungeon Quest PS5 — аренда игры",
+      "seo_descr": "Аренда Dungeon Quest PS5 на PlayStation.",
+      "external_id": "",
+      "catalog_added_at": "2027-01-02T00:27:24Z"
     },
     {
       "id": "tilesmith",
